@@ -1,434 +1,434 @@
 {
-  "date": "2026-11-27",
-  "graded_at": "2026-11-28T05:52:19.686Z",
+  "date": "2026-11-28",
+  "graded_at": "2026-11-29T05:52:35.007Z",
   "picks": [
     {
       "sport": "soccer",
-      "league": "A-League",
-      "home_team": "Macarthur",
-      "away_team": "Melbourne City",
-      "kickoff_local": "08:40",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.25",
-      "confidence": 72,
-      "analysis": "Recent meetings have been open, including a 6-2 Macarthur win in January, and City are slight favourites away. Two goals is a low bar.",
+      "league": "Bundesliga",
+      "home_team": "Hamburger SV",
+      "away_team": "Bayern Munich",
+      "kickoff_local": "14:30",
+      "market": "Away result + total",
+      "pick": "2X And TO (1.5)",
+      "odds": "1.15",
+      "confidence": 85,
+      "analysis": "Bayern are 1.25 to win and Hamburg have lost four of their last five. Bayern avoiding defeat in a game with two or more goals is the strong angle.",
       "id": "s1",
       "result": {
-        "status": "won",
-        "final_score": "2-0",
-        "note": "Macarthur won 2-0, two goals cleared Over 1.5"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Saudi Pro League",
-      "home_team": "Al-Ittihad",
-      "away_team": "NEOM",
-      "kickoff_local": "17:30",
-      "market": "Total",
-      "pick": "Under (3.5)",
-      "odds": "1.43",
-      "confidence": 68,
-      "analysis": "Fourth hosts fifth and NEOM concede only about a goal a game. A tight match with three goals or fewer is the likeliest outcome.",
-      "id": "s2",
-      "result": {
-        "status": "won",
-        "final_score": "1-0",
-        "note": "Al-Ittihad edged it 1-0, only one goal"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Eredivisie",
-      "home_team": "Groningen",
-      "away_team": "Willem II",
-      "kickoff_local": "19:00",
-      "market": "Home result + total",
-      "pick": "W1 And TO (1.5)",
-      "odds": "1.62",
-      "confidence": 66,
-      "analysis": "Willem II are bottom without a win and have conceded 19 in their last five. Groningen are clear favourites at home.",
-      "id": "s3",
-      "result": {
         "status": "lost",
-        "final_score": "1-1",
-        "note": "Draw, so no home win"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "home_team": "Werder Bremen",
-      "away_team": "Borussia Monchengladbach",
-      "kickoff_local": "19:30",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.38",
-      "confidence": 72,
-      "analysis": "Bremen are sixth and unbeaten in their last five at home (14 goals scored), while bottom side Gladbach have lost four of five away.",
-      "id": "s4",
-      "result": {
-        "status": "won",
-        "final_score": "3-3",
-        "note": "Bremen avoided defeat in a six-goal draw"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Venezia",
-      "away_team": "Bologna",
-      "kickoff_local": "19:45",
-      "market": "Away result + total",
-      "pick": "2X And TU (3.5)",
-      "odds": "1.60",
-      "confidence": 64,
-      "analysis": "Bologna have won four of five and Venezia are bottom having scored only twice in five games. Bologna should avoid defeat in a modest-scoring match.",
-      "id": "s5",
-      "result": {
-        "status": "won",
         "final_score": "0-0",
-        "note": "Goalless draw: Bologna did not lose and under 3.5"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Ligue 1",
-      "home_team": "Brest",
-      "away_team": "Paris FC",
-      "kickoff_local": "19:45",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.29",
-      "confidence": 70,
-      "analysis": "Second-placed Paris FC have scored 13 in their last five and sixth-placed Brest are in good form. Both sides should create chances.",
-      "id": "s6",
-      "result": {
-        "status": "lost",
-        "final_score": "1-0",
-        "note": "Brest won 1-0, only one goal"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Belgian Pro League",
-      "home_team": "OH Leuven",
-      "away_team": "Kortrijk",
-      "kickoff_local": "19:45",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.52",
-      "confidence": 68,
-      "analysis": "Leuven have won three of their last five, while bottom side Kortrijk have lost four of five and scored only twice.",
-      "id": "s7",
-      "result": {
-        "status": "won",
-        "final_score": "2-2",
-        "note": "Leuven drew 2-2, four goals"
+        "note": "Bayern avoided defeat but no goals, so Over 1.5 failed."
       }
     },
     {
       "sport": "soccer",
       "league": "Premier League",
-      "home_team": "Nottingham Forest",
-      "away_team": "Chelsea",
-      "kickoff_local": "20:00",
+      "home_team": "Manchester United",
+      "away_team": "Brentford",
+      "kickoff_local": "15:00",
       "market": "Total",
-      "pick": "Under (3.5)",
-      "odds": "1.43",
-      "confidence": 68,
-      "analysis": "Both teams have scored just four goals in their last five games and Chelsea are missing Joao Pedro and Reece James.",
-      "id": "s8",
+      "pick": "Over (1.5)",
+      "odds": "1.17",
+      "confidence": 80,
+      "analysis": "United have conceded 14 in their last five and Brentford usually score. Two goals at Old Trafford looks very likely.",
+      "id": "s2",
       "result": {
-        "status": "lost",
-        "final_score": "3-2",
-        "note": "Forest won 3-2, five goals went over 3.5"
+        "status": "won",
+        "final_score": "0-4",
+        "note": "Brentford won 4-0 at Old Trafford; four goals."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "home_team": "Rangers",
+      "away_team": "Falkirk",
+      "kickoff_local": "15:00",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.45",
+      "confidence": 70,
+      "analysis": "Rangers are unbeaten in their last six league games and Falkirk arrive on a winning run, which points to an open game with Rangers avoiding defeat.",
+      "id": "s3",
+      "result": {
+        "status": "won",
+        "final_score": "2-1",
+        "note": "Rangers came from behind to win 2-1; three goals."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Belgian Pro League",
+      "home_team": "Cercle Brugge",
+      "away_team": "KV Mechelen",
+      "kickoff_local": "17:15",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.20",
+      "confidence": 74,
+      "analysis": "Cercle have won four of their last five and their games have averaged three goals. Mechelen also score regularly.",
+      "id": "s4",
+      "result": {
+        "status": "won",
+        "final_score": "3-1",
+        "note": "Ngoura hat-trick as Cercle won 3-1; four goals."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Serie A",
+      "home_team": "Torino",
+      "away_team": "Lazio",
+      "kickoff_local": "17:00",
+      "market": "Away result + total",
+      "pick": "2X And TU (3.5)",
+      "odds": "1.55",
+      "confidence": 68,
+      "analysis": "League leaders Lazio are unbeaten in five while Torino have lost three of five. Serie A meetings between these sides tend to be tight.",
+      "id": "s5",
+      "result": {
+        "status": "won",
+        "final_score": "1-2",
+        "note": "Lazio won 2-1 in Turin; three goals, under 3.5."
       }
     },
     {
       "sport": "soccer",
       "league": "La Liga",
-      "home_team": "Levante",
-      "away_team": "Racing Santander",
-      "kickoff_local": "20:00",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.45",
-      "confidence": 64,
-      "analysis": "Bookmakers make Levante favourites at home and Racing's away games average over four goals (6 scored, 15 conceded in five).",
-      "id": "s9",
+      "home_team": "Elche",
+      "away_team": "Atletico Madrid",
+      "kickoff_local": "17:30",
+      "market": "Away result + total",
+      "pick": "2X And TU (3.5)",
+      "odds": "1.50",
+      "confidence": 70,
+      "analysis": "Atletico are clear favourites at 1.50 and their away games are usually controlled and low scoring.",
+      "id": "s6",
       "result": {
         "status": "lost",
-        "final_score": "1-3",
-        "note": "Racing won 3-1 away"
+        "final_score": "2-3",
+        "note": "Atletico won 3-2 but five goals broke Under 3.5."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Bundesliga",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Eintracht Frankfurt",
+      "kickoff_local": "17:30",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.42",
+      "confidence": 68,
+      "analysis": "Two attacking sides: the Over 1.5 line is just 1.09. Their recent meetings have been high scoring.",
+      "id": "s7",
+      "result": {
+        "status": "won",
+        "final_score": "2-2",
+        "note": "Thrilling 2-2 draw; four goals."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Eredivisie",
+      "home_team": "PSV Eindhoven",
+      "away_team": "Go Ahead Eagles",
+      "kickoff_local": "17:45",
+      "market": "At least one team will score",
+      "pick": "Over (1.5) - Yes",
+      "odds": "1.22",
+      "confidence": 78,
+      "analysis": "PSV have scored 18 in their last five and are 1.22 to win at home, so one team scoring two or more is very likely.",
+      "id": "s8",
+      "result": {
+        "status": "won",
+        "final_score": "4-0",
+        "note": "PSV scored four."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Serie A",
+      "home_team": "Inter Milan",
+      "away_team": "Genoa",
+      "kickoff_local": "19:45",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.25",
+      "confidence": 78,
+      "analysis": "Inter are 1.33 favourites at San Siro and Genoa have been scoring in good form, so two-plus goals with Inter avoiding defeat looks solid.",
+      "id": "s9",
+      "result": {
+        "status": "won",
+        "final_score": "4-0",
+        "note": "Inter won 4-0, Thuram scored twice."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Ligue 1",
+      "home_team": "Paris Saint-Germain",
+      "away_team": "Lorient",
+      "kickoff_local": "19:45",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.35",
+      "confidence": 76,
+      "analysis": "PSG have scored 17 in their last five and are 1.20 to win at home against Lorient.",
+      "id": "s10",
+      "result": {
+        "status": "won",
+        "final_score": "2-0",
+        "note": "PSG won 2-0."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "La Liga",
+      "home_team": "Real Madrid",
+      "away_team": "Alaves",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.25",
+      "confidence": 80,
+      "analysis": "Real Madrid have won five in a row with 16 goals scored and are as short as 1.12 to beat Alaves.",
+      "id": "s11",
+      "result": {
+        "status": "lost",
+        "final_score": "1-2",
+        "note": "Shock 2-1 Alaves win at the Bernabeu."
       }
     },
     {
       "sport": "soccer",
       "league": "Primeira Liga",
-      "home_team": "Maritimo",
-      "away_team": "Nacional",
-      "kickoff_local": "20:15",
-      "market": "Total",
-      "pick": "Under (3.5)",
-      "odds": "1.28",
-      "confidence": 72,
-      "analysis": "Two struggling attacks: Maritimo have three goals and Nacional four in their last five games. A low-scoring Madeira derby is expected.",
-      "id": "s10",
+      "home_team": "Vitoria Guimaraes",
+      "away_team": "Estrela Amadora",
+      "kickoff_local": "20:30",
+      "market": "Home result + total",
+      "pick": "1X And TU (3.5)",
+      "odds": "1.45",
+      "confidence": 68,
+      "analysis": "Vitoria are around 1.20 to avoid defeat at home and Estrela have lost three of their last five, while these meetings are rarely high scoring.",
+      "id": "s12",
       "result": {
         "status": "won",
-        "final_score": "1-2",
-        "note": "Nacional won 2-1, three goals stayed under 3.5"
+        "final_score": "1-1",
+        "note": "1-1 draw; home side avoided defeat, two goals."
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "New York Knicks",
-      "away_team": "Miami Heat",
-      "kickoff_local": "00:00",
+      "home_team": "Washington Wizards",
+      "away_team": "Orlando Magic",
+      "kickoff_local": "22:00",
       "market": "Moneyline",
-      "pick": "New York Knicks",
-      "odds": "1.59",
-      "confidence": 64,
-      "analysis": "The Knicks have won six straight and are 7-3 at home, while the Heat are 1-7 against the spread on the road.",
+      "pick": "Orlando Magic",
+      "odds": "1.56",
+      "confidence": 60,
+      "analysis": "Orlando are 3.5-point favourites even without Paolo Banchero, and Washington have a long injury list of their own.",
       "id": "n1",
       "result": {
-        "status": "lost",
-        "final_score": "105-108",
-        "note": "Heat won 108-105"
+        "status": "won",
+        "final_score": "91-116",
+        "note": "Magic routed the Wizards 116-91."
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Toronto Raptors",
+      "home_team": "Charlotte Hornets",
       "away_team": "Brooklyn Nets",
-      "kickoff_local": "00:30",
+      "kickoff_local": "23:00",
       "market": "Moneyline",
-      "pick": "Toronto Raptors",
-      "odds": "1.28",
-      "confidence": 70,
-      "analysis": "Projections give Toronto about a 78% chance at home against a weak Nets side.",
+      "pick": "Charlotte Hornets",
+      "odds": "1.41",
+      "confidence": 68,
+      "analysis": "Charlotte are 5.5-point home favourites and Brooklyn were beaten by 24 in Toronto last night.",
       "id": "n2",
       "result": {
-        "status": "won",
-        "final_score": "124-100",
-        "note": "Raptors won by 24"
+        "status": "lost",
+        "final_score": "116-118",
+        "note": "Nets edged the Hornets 118-116."
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Detroit Pistons",
-      "away_team": "Milwaukee Bucks",
-      "kickoff_local": "00:30",
+      "home_team": "Chicago Bulls",
+      "away_team": "Indiana Pacers",
+      "kickoff_local": "01:00",
       "market": "Moneyline",
-      "pick": "Detroit Pistons",
-      "odds": "1.27",
-      "confidence": 70,
-      "analysis": "Detroit are rated around 79% to win at home, with Giannis Antetokounmpo nursing a groin issue.",
+      "pick": "Chicago Bulls",
+      "odds": "1.68",
+      "confidence": 58,
+      "analysis": "Indiana are still without Tyrese Haliburton (hamstring), and Chicago are 2.5-point favourites at home.",
       "id": "n3",
       "result": {
         "status": "won",
-        "final_score": "113-98",
-        "note": "Pistons won by 15"
+        "final_score": "108-107",
+        "note": "Bulls rallied to win by one."
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Boston Celtics",
-      "away_team": "Atlanta Hawks",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Oklahoma City Thunder",
       "kickoff_local": "01:00",
       "market": "Moneyline",
-      "pick": "Boston Celtics",
-      "odds": "1.28",
-      "confidence": 72,
-      "analysis": "Boston are strong home favourites, with markets pricing them at about 78% and a 9.5-point spread.",
+      "pick": "Oklahoma City Thunder",
+      "odds": "1.18",
+      "confidence": 82,
+      "analysis": "The Thunder are 11.5-point favourites and Milwaukee lost by 15 in Detroit last night on the first night of a back-to-back.",
       "id": "n4",
       "result": {
         "status": "lost",
-        "final_score": "86-87",
-        "note": "Hawks won by one point"
+        "final_score": "119-111",
+        "note": "Bucks beat the Thunder 119-111."
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Phoenix Suns",
-      "away_team": "Dallas Mavericks",
-      "kickoff_local": "02:00",
+      "home_team": "Houston Rockets",
+      "away_team": "Philadelphia 76ers",
+      "kickoff_local": "01:30",
       "market": "Moneyline",
-      "pick": "Phoenix Suns",
-      "odds": "1.94",
-      "confidence": 55,
-      "analysis": "A close NBA Cup game; models lean to Phoenix at home (about 56%), with Dallas missing Dereck Lively II.",
+      "pick": "Houston Rockets",
+      "odds": "1.30",
+      "confidence": 72,
+      "analysis": "Philadelphia are on the second night of a back-to-back with Joel Embiid's status uncertain, and models give Houston about a 77% win chance.",
       "id": "n5",
       "result": {
-        "status": "lost",
-        "final_score": "109-113",
-        "note": "Mavericks won 113-109"
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Los Angeles Lakers",
-      "kickoff_local": "02:30",
-      "market": "Moneyline",
-      "pick": "San Antonio Spurs",
-      "odds": "1.50",
-      "confidence": 62,
-      "analysis": "The Spurs are 5.5-point home favourites and Austin Reaves has been battling a heel bruise for the Lakers.",
-      "id": "n6",
-      "result": {
         "status": "won",
-        "final_score": "99-96",
-        "note": "Spurs came back to win 99-96"
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Golden State Warriors",
-      "kickoff_local": "02:30",
-      "market": "Moneyline",
-      "pick": "Portland Trail Blazers",
-      "odds": "1.34",
-      "confidence": 70,
-      "analysis": "Golden State are without Stephen Curry, Jimmy Butler and Moses Moody, and models give Portland about a 72% chance at home.",
-      "id": "n7",
-      "result": {
-        "status": "won",
-        "final_score": "116-94",
-        "note": "Blazers won by 22"
+        "final_score": "131-93",
+        "note": "Rockets routed the 76ers."
       }
     }
   ],
   "summary": {
-    "won": 10,
-    "lost": 7,
+    "won": 12,
+    "lost": 5,
     "void": 0,
     "pending": 0,
     "total": 17,
-    "win_rate": 59
+    "win_rate": 71
   },
   "vip": {
     "legs": [
       {
-        "sport": "soccer",
-        "league": "Bundesliga",
-        "home_team": "Werder Bremen",
-        "away_team": "Borussia Monchengladbach",
-        "kickoff_local": "19:30",
-        "market": "Home result + total",
-        "pick": "1X And TO (1.5)",
-        "odds": "1.38",
-        "confidence": 72,
-        "analysis": "Bremen are sixth and unbeaten in their last five at home (14 goals scored), while bottom side Gladbach have lost four of five away.",
+        "sport": "nba",
+        "league": "NBA",
+        "home_team": "Milwaukee Bucks",
+        "away_team": "Oklahoma City Thunder",
+        "kickoff_local": "01:00",
+        "market": "Moneyline",
+        "pick": "Oklahoma City Thunder",
+        "odds": "1.18",
+        "confidence": 82,
+        "analysis": "The Thunder are 11.5-point favourites and Milwaukee lost by 15 in Detroit last night on the first night of a back-to-back.",
         "id": "v1",
         "result": {
-          "status": "won",
-          "final_score": "3-3",
-          "note": "Bremen avoided defeat, six goals"
+          "status": "lost",
+          "final_score": "119-111",
+          "note": "Bucks beat the Thunder 119-111."
         }
       },
       {
-        "sport": "soccer",
-        "league": "Primeira Liga",
-        "home_team": "Maritimo",
-        "away_team": "Nacional",
-        "kickoff_local": "20:15",
-        "market": "Total",
-        "pick": "Under (3.5)",
-        "odds": "1.28",
-        "confidence": 72,
-        "analysis": "Two struggling attacks: Maritimo have three goals and Nacional four in their last five games. A low-scoring Madeira derby is expected.",
+        "sport": "nba",
+        "league": "NBA",
+        "home_team": "Charlotte Hornets",
+        "away_team": "Brooklyn Nets",
+        "kickoff_local": "23:00",
+        "market": "Moneyline",
+        "pick": "Charlotte Hornets",
+        "odds": "1.41",
+        "confidence": 68,
+        "analysis": "Charlotte are 5.5-point home favourites and Brooklyn were beaten by 24 in Toronto last night.",
         "id": "v2",
         "result": {
-          "status": "won",
-          "final_score": "1-2",
-          "note": "Three goals, under 3.5"
+          "status": "lost",
+          "final_score": "116-118",
+          "note": "Nets edged the Hornets 118-116."
         }
       },
       {
         "sport": "soccer",
-        "league": "Eredivisie",
-        "home_team": "Groningen",
-        "away_team": "Willem II",
-        "kickoff_local": "19:00",
+        "league": "Serie A",
+        "home_team": "Inter Milan",
+        "away_team": "Genoa",
+        "kickoff_local": "19:45",
         "market": "Home result + total",
         "pick": "1X And TO (1.5)",
         "odds": "1.25",
-        "confidence": 66,
-        "analysis": "Groningen avoid defeat at home to the bottom side and the game has at least two goals.",
+        "confidence": 78,
+        "analysis": "Inter are 1.33 favourites at San Siro and Genoa have been scoring in good form, so two-plus goals with Inter avoiding defeat looks solid.",
         "id": "v3",
         "result": {
           "status": "won",
-          "final_score": "1-1",
-          "note": "Groningen drew, two goals"
+          "final_score": "4-0",
+          "note": "Inter won 4-0."
         }
       },
       {
         "sport": "soccer",
-        "league": "Premier League",
-        "home_team": "Nottingham Forest",
-        "away_team": "Chelsea",
+        "league": "La Liga",
+        "home_team": "Real Madrid",
+        "away_team": "Alaves",
         "kickoff_local": "20:00",
-        "market": "Total",
-        "pick": "Under (3.5)",
-        "odds": "1.43",
-        "confidence": 68,
-        "analysis": "Both teams have scored just four goals in their last five games and Chelsea are missing Joao Pedro and Reece James.",
+        "market": "Home result + total",
+        "pick": "W1 And TO (1.5)",
+        "odds": "1.25",
+        "confidence": 80,
+        "analysis": "Real Madrid have won five in a row with 16 goals scored and are as short as 1.12 to beat Alaves.",
         "id": "v4",
         "result": {
           "status": "lost",
-          "final_score": "3-2",
-          "note": "Five goals went over 3.5"
+          "final_score": "1-2",
+          "note": "Alaves won 2-1 at the Bernabeu."
         }
       },
       {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Boston Celtics",
-        "away_team": "Atlanta Hawks",
-        "kickoff_local": "01:00",
-        "market": "Moneyline",
-        "pick": "Boston Celtics",
-        "odds": "1.28",
-        "confidence": 72,
-        "analysis": "Boston are strong home favourites, with markets pricing them at about 78% and a 9.5-point spread.",
+        "sport": "soccer",
+        "league": "Bundesliga",
+        "home_team": "VfB Stuttgart",
+        "away_team": "Eintracht Frankfurt",
+        "kickoff_local": "17:30",
+        "market": "Total",
+        "pick": "Over (2.5)",
+        "odds": "1.42",
+        "confidence": 68,
+        "analysis": "Two attacking sides: the Over 1.5 line is just 1.09. Their recent meetings have been high scoring.",
         "id": "v5",
         "result": {
-          "status": "lost",
-          "final_score": "86-87",
-          "note": "Hawks won by one point"
+          "status": "won",
+          "final_score": "2-2",
+          "note": "2-2 draw; four goals."
         }
       },
       {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Portland Trail Blazers",
-        "away_team": "Golden State Warriors",
-        "kickoff_local": "02:30",
-        "market": "Moneyline",
-        "pick": "Portland Trail Blazers",
-        "odds": "1.34",
+        "sport": "soccer",
+        "league": "Scottish Premiership",
+        "home_team": "Rangers",
+        "away_team": "Falkirk",
+        "kickoff_local": "15:00",
+        "market": "Home result + total",
+        "pick": "1X And TO (1.5)",
+        "odds": "1.45",
         "confidence": 70,
-        "analysis": "Golden State are without Stephen Curry, Jimmy Butler and Moses Moody, and models give Portland about a 72% chance at home.",
+        "analysis": "Rangers are unbeaten in their last six league games and Falkirk arrive on a winning run, which points to an open game with Rangers avoiding defeat.",
         "id": "v6",
         "result": {
           "status": "won",
-          "final_score": "116-94",
-          "note": "Blazers won by 22"
+          "final_score": "2-1",
+          "note": "Rangers won 2-1."
         }
       }
     ],
-    "total_odds": 5.42,
+    "total_odds": 5.35,
     "status": "lost"
   }
 }
