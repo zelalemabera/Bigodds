@@ -1,380 +1,470 @@
 {
-  "date": "2026-11-30",
-  "graded_at": "2026-12-01T05:50:45.094Z",
+  "date": "2026-12-01",
+  "graded_at": "2026-12-02T05:54:05.493Z",
   "picks": [
     {
       "sport": "soccer",
-      "league": "Turkish Super Lig",
-      "home_team": "Goztepe",
-      "away_team": "Trabzonspor",
-      "kickoff_local": "16:00",
-      "market": "Away result + total",
-      "pick": "2X And TO (1.5)",
-      "odds": "1.55",
-      "confidence": 63,
-      "analysis": "Trabzonspor sit 2nd on 28 points against 9th-placed Goztepe, and previews expect an away win in a match with goals.",
+      "league": "DFB-Pokal",
+      "home_team": "Holstein Kiel",
+      "away_team": "FC Koln",
+      "kickoff_local": "17:00",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.28",
+      "confidence": 70,
+      "analysis": "Open cup tie between two attacking sides; two goals is a low bar in a knockout game that may go long.",
       "id": "s1",
       "result": {
-        "status": "lost",
-        "final_score": "0-1",
-        "note": "Trabzonspor won 0-1 but only one goal, so Over 1.5 failed."
+        "status": "won",
+        "final_score": "5-2",
+        "note": "Kiel beat Koln 5-2, seven goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Lecce",
-      "away_team": "Atalanta",
-      "kickoff_local": "17:30",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.25",
-      "confidence": 74,
-      "analysis": "Both teams to score is priced around 1.57 and over 2.5 around 1.63. Atalanta just drew 4-4 with Inter and Lecce have lost three home games in a row.",
+      "league": "DFB-Pokal",
+      "home_team": "Stuttgart",
+      "away_team": "Dynamo Dresden",
+      "kickoff_local": "17:00",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.55",
+      "confidence": 72,
+      "analysis": "Stuttgart are clear favourites at home against second-tier Dresden and should score more than once.",
       "id": "s2",
       "result": {
         "status": "won",
-        "final_score": "1-2",
-        "note": "Three goals, Over 1.5 landed."
+        "final_score": "2-1",
+        "note": "Stuttgart won 2-1 with three goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Turkish Super Lig",
-      "home_team": "Besiktas",
-      "away_team": "Galatasaray",
-      "kickoff_local": "18:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.20",
-      "confidence": 78,
-      "analysis": "Leaders Galatasaray have won five straight and Besiktas are 3rd. Bookmakers price over 2.5 at 1.50 and both teams to score at 1.40, so two goals is the safer line.",
+      "league": "DFB-Pokal",
+      "home_team": "Bayern Munich",
+      "away_team": "Hertha Berlin",
+      "kickoff_local": "19:45",
+      "market": "Home result + total",
+      "pick": "W1 And TO (2.5)",
+      "odds": "1.40",
+      "confidence": 80,
+      "analysis": "Bayern host second-tier Hertha in the last 16 and usually win these cup ties comfortably with plenty of goals.",
       "id": "s3",
       "result": {
         "status": "won",
-        "final_score": "1-1",
-        "note": "Derby ended 1-1, two goals."
+        "final_score": "6-1",
+        "note": "Bayern won 6-1, Pavlovic hat-trick"
       }
     },
     {
       "sport": "soccer",
-      "league": "Ekstraklasa",
-      "home_team": "Korona Kielce",
-      "away_team": "Cracovia",
-      "kickoff_local": "18:00",
+      "league": "DFB-Pokal",
+      "home_team": "Borussia Monchengladbach",
+      "away_team": "Darmstadt",
+      "kickoff_local": "19:45",
       "market": "Home result + total",
       "pick": "1X And TO (1.5)",
-      "odds": "1.65",
-      "confidence": 60,
-      "analysis": "Korona are favourites at about 2.10 (1X 1.32) and over 2.5 is priced 1.83 with both teams to score at 1.71. Cracovia have won one of their last five.",
+      "odds": "1.45",
+      "confidence": 68,
+      "analysis": "Gladbach have home advantage against second-tier Darmstadt and cup ties at Borussia-Park tend to be open.",
       "id": "s4",
       "result": {
         "status": "lost",
-        "final_score": "0-1",
-        "note": "Cracovia won away, so 1X failed."
+        "final_score": "1-2",
+        "note": "Darmstadt won 2-1 away"
       }
     },
     {
       "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Cagliari",
-      "away_team": "AC Milan",
-      "kickoff_local": "19:45",
-      "market": "Away result + total",
-      "pick": "2X And TO (1.5)",
-      "odds": "1.45",
-      "confidence": 69,
-      "analysis": "Milan are 4th and have won five of their last six; Cagliari have lost five of six and have several injuries. Milan win is priced about 1.73.",
+      "league": "Coppa Italia",
+      "home_team": "Inter Milan",
+      "away_team": "Genoa",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.30",
+      "confidence": 76,
+      "analysis": "Inter won 4-0 at Genoa on Saturday; even with rotation and Calhanoglu, Bastoni and Bonny out they should avoid defeat in a game with two or more goals.",
       "id": "s5",
       "result": {
         "status": "lost",
-        "final_score": "0-1",
-        "note": "Milan won but only one goal, Over 1.5 failed."
+        "final_score": "1-0",
+        "note": "Inter won 1-0, only one goal"
       }
     },
     {
       "sport": "soccer",
-      "league": "La Liga",
-      "home_team": "Espanyol",
-      "away_team": "Getafe",
+      "league": "Premier League",
+      "home_team": "Coventry City",
+      "away_team": "Ipswich Town",
       "kickoff_local": "20:00",
-      "market": "Home result + total",
-      "pick": "1X And TU (3.5)",
-      "odds": "1.55",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.33",
       "confidence": 64,
-      "analysis": "Getafe are in the relegation zone with a poor attack and a long run of away defeats. Under 2.5 is priced 1.57, so a tight home-or-draw result fits.",
+      "analysis": "Two struggling sides level on points; Coventry have a leaky defence after a 3-0 home loss to Leeds and Ipswich are fully fit.",
       "id": "s6",
       "result": {
         "status": "won",
-        "final_score": "0-0",
-        "note": "Goalless draw: 1X and under 3.5 both true."
+        "final_score": "2-0",
+        "note": "Coventry won 2-0, two goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Primeira Liga",
-      "home_team": "Benfica",
-      "away_team": "Famalicao",
-      "kickoff_local": "20:15",
-      "market": "Home result + total",
-      "pick": "W1 And TO (1.5)",
-      "odds": "1.35",
-      "confidence": 77,
-      "analysis": "Benfica are 2nd and priced 1.17 to win against 10th-placed Famalicao, with over 2.5 at 1.44.",
-      "id": "s7",
-      "result": {
-        "status": "won",
-        "final_score": "4-0",
-        "note": "Benfica won 4-0."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "home_team": "Casa Pia",
-      "away_team": "Sporting Braga",
-      "kickoff_local": "20:15",
+      "league": "Copa del Rey",
+      "home_team": "FC Cartagena",
+      "away_team": "Elche",
+      "kickoff_local": "19:00",
       "market": "Away result + total",
       "pick": "2X And TO (1.5)",
-      "odds": "1.50",
+      "odds": "1.65",
       "confidence": 62,
-      "analysis": "Braga are the stronger side and Casa Pia have a poor home run, so an away win or draw with at least two goals looks likely.",
-      "id": "s8",
+      "analysis": "LaLiga side Elche visit lower-division Cartagena in the second round and should avoid defeat in a game with two or more goals.",
+      "id": "s7",
       "result": {
-        "status": "won",
-        "final_score": "1-1",
-        "note": "Braga drew late, two goals: 2X and over 1.5 true."
+        "status": "lost",
+        "final_score": "4-3",
+        "note": "Cartagena came back to win 4-3"
       }
     },
     {
       "sport": "soccer",
-      "league": "Ecuador LigaPro",
-      "home_team": "Mushuc Runa",
-      "away_team": "Tecnico Universitario",
-      "kickoff_local": "20:30",
-      "market": "Total",
-      "pick": "Under (3.5)",
-      "odds": "1.25",
-      "confidence": 62,
-      "analysis": "A mid-table Ecuadorian clash at altitude in Ambato; these sides usually play cagey, low-scoring games.",
-      "id": "s9",
+      "league": "League One",
+      "home_team": "Cambridge United",
+      "away_team": "Leicester City",
+      "kickoff_local": "19:45",
+      "market": "Away result + total",
+      "pick": "2X And TO (1.5)",
+      "odds": "1.55",
+      "confidence": 68,
+      "analysis": "Leicester are unbeaten in five and the stronger squad; Cambridge are without Kaikai and both teams have been scoring.",
+      "id": "s8",
       "result": {
         "status": "lost",
-        "final_score": "1-3",
-        "note": "Four goals, Under 3.5 failed."
+        "final_score": "3-0",
+        "note": "Cambridge won 3-0"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Oxford United",
+      "away_team": "Sheffield Wednesday",
+      "kickoff_local": "19:45",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.50",
+      "confidence": 68,
+      "analysis": "Oxford are third and unbeaten in 12 league games, while Wednesday shipped four at Reading and have five players out.",
+      "id": "s9",
+      "result": {
+        "status": "won",
+        "final_score": "2-1",
+        "note": "Oxford won 2-1"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Blackpool",
+      "away_team": "Luton Town",
+      "kickoff_local": "19:45",
+      "market": "Away result + total",
+      "pick": "2X And TO (1.5)",
+      "odds": "1.65",
+      "confidence": 64,
+      "analysis": "Luton are on a nine-match unbeaten run and Blackpool are missing Casey and Yates.",
+      "id": "s10",
+      "result": {
+        "status": "won",
+        "final_score": "0-2",
+        "note": "Luton won 2-0 away"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Plymouth Argyle",
+      "away_team": "Bromley",
+      "kickoff_local": "19:45",
+      "market": "At least one team will score",
+      "pick": "Over (1.5) - Yes",
+      "odds": "1.40",
+      "confidence": 70,
+      "analysis": "Bromley have conceded 37 league goals, the most in the division, and Plymouth have Pepple back up front.",
+      "id": "s11",
+      "result": {
+        "status": "won",
+        "final_score": "2-2",
+        "note": "Both teams scored two"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Huddersfield Town",
+      "away_team": "Stevenage",
+      "kickoff_local": "19:45",
+      "market": "Home result + total",
+      "pick": "1X And TU (3.5)",
+      "odds": "1.45",
+      "confidence": 66,
+      "analysis": "Huddersfield are second and in good form, while Stevenage have drawn three of four; expect a controlled home game.",
+      "id": "s12",
+      "result": {
+        "status": "won",
+        "final_score": "1-0",
+        "note": "Huddersfield won 1-0"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Mansfield Town",
+      "away_team": "Stockport County",
+      "kickoff_local": "19:45",
+      "market": "Away result + total",
+      "pick": "2X And TO (1.5)",
+      "odds": "1.62",
+      "confidence": 64,
+      "analysis": "Leaders Stockport face a Mansfield side without a league win in November and missing the suspended Knoyle.",
+      "id": "s13",
+      "result": {
+        "status": "won",
+        "final_score": "0-2",
+        "note": "Stockport won 2-0 away"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Barnsley",
+      "away_team": "Wycombe Wanderers",
+      "kickoff_local": "19:45",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.30",
+      "confidence": 68,
+      "analysis": "Bottom side Barnsley have lost four straight and are short at the back, so goals are likely at Oakwell.",
+      "id": "s14",
+      "result": {
+        "status": "won",
+        "final_score": "2-2",
+        "note": "Four goals in a 2-2 draw"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Reading",
+      "away_team": "Doncaster Rovers",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.50",
+      "confidence": 68,
+      "analysis": "Reading won 4-1 at Sheffield Wednesday on Saturday and Doncaster are winless in four league games.",
+      "id": "s15",
+      "result": {
+        "status": "lost",
+        "final_score": "1-2",
+        "note": "Doncaster won 2-1 away"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Detroit Pistons",
-      "away_team": "Denver Nuggets",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Memphis Grizzlies",
       "kickoff_local": "00:00",
       "market": "Moneyline",
-      "pick": "Detroit Pistons",
-      "odds": "1.56",
-      "confidence": 61,
-      "analysis": "Detroit (12-6) are on a two-game win streak and models make them about 64% at home.",
+      "pick": "Philadelphia 76ers",
+      "odds": "1.48",
+      "confidence": 64,
+      "analysis": "Philadelphia are 16-5; Memphis are short-handed with Edey, Pippen Jr., Grant and Boozer all out.",
       "id": "n1",
       "result": {
         "status": "won",
-        "final_score": "112-99",
-        "note": "Pistons beat the Nuggets."
+        "final_score": "103-97",
+        "note": "76ers beat the Grizzlies 103-97"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Charlotte Hornets",
-      "away_team": "Washington Wizards",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Indiana Pacers",
       "kickoff_local": "00:00",
-      "market": "Spread",
-      "pick": "Washington Wizards +1",
-      "odds": "1.91",
-      "confidence": 55,
-      "analysis": "Charlotte (4-14) have lost seven straight and have two players out with hamstring strains; Washington only need to avoid losing by two.",
+      "market": "Moneyline",
+      "pick": "Cleveland Cavaliers",
+      "odds": "1.63",
+      "confidence": 58,
+      "analysis": "Cleveland are 7-4 at home and Indiana are 6-14, though Haliburton is expected back from injury.",
       "id": "n2",
       "result": {
         "status": "lost",
-        "final_score": "115-103",
-        "note": "Hornets won by 12, Wizards +1 failed."
+        "final_score": "107-124",
+        "note": "Pacers won 124-107"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Houston Rockets",
-      "away_team": "Los Angeles Lakers",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "Houston Rockets",
-      "odds": "1.50",
-      "confidence": 64,
-      "analysis": "Houston are 10-1 at home and on a three-game win streak; models make them about 67% favourites.",
-      "id": "n3",
-      "result": {
-        "status": "won",
-        "final_score": "110-105",
-        "note": "Rockets edged the Lakers."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Brooklyn Nets",
-      "away_team": "Oklahoma City Thunder",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "Oklahoma City Thunder",
-      "odds": "1.38",
-      "confidence": 72,
-      "analysis": "Brooklyn are 1-6 at home. Even with several injuries, OKC are 7.5-point favourites (moneyline -261).",
-      "id": "n4",
-      "result": {
-        "status": "won",
-        "final_score": "101-109",
-        "note": "Thunder won in Brooklyn."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "San Antonio Spurs",
+      "home_team": "Chicago Bulls",
+      "away_team": "New York Knicks",
       "kickoff_local": "01:00",
       "market": "Moneyline",
-      "pick": "San Antonio Spurs",
-      "odds": "1.12",
-      "confidence": 82,
-      "analysis": "San Antonio are 17-4 (8-1 away) and favoured by about 13.5 points against a 3-18 Milwaukee side.",
-      "id": "n5",
+      "pick": "New York Knicks",
+      "odds": "1.33",
+      "confidence": 74,
+      "analysis": "The Knicks are the better side and the Bulls are 3-6 at home with Norman Powell out.",
+      "id": "n3",
       "result": {
         "status": "lost",
-        "final_score": "132-125",
-        "note": "Bucks upset the Spurs without Wembanyama."
+        "final_score": "123-117",
+        "note": "Bulls beat the Knicks 123-117"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Sacramento Kings",
-      "away_team": "New Orleans Pelicans",
-      "kickoff_local": "03:00",
+      "home_team": "Phoenix Suns",
+      "away_team": "LA Clippers",
+      "kickoff_local": "02:00",
       "market": "Moneyline",
-      "pick": "New Orleans Pelicans",
-      "odds": "1.80",
-      "confidence": 55,
-      "analysis": "Sacramento are 2-16 and New Orleans (6-14) just won a close game, so the Pelicans are the better side.",
-      "id": "n6",
+      "pick": "Phoenix Suns",
+      "odds": "1.46",
+      "confidence": 72,
+      "analysis": "The Clippers are 0-10 on the road, on a seven-game losing run and without Bradley Beal.",
+      "id": "n4",
       "result": {
-        "status": "won",
-        "final_score": "105-113",
-        "note": "Pelicans won in Sacramento."
+        "status": "lost",
+        "final_score": "94-104",
+        "note": "Clippers won 104-94"
+      }
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Minnesota Timberwolves",
+      "kickoff_local": "04:00",
+      "market": "Moneyline",
+      "pick": "Portland Trail Blazers",
+      "odds": "1.71",
+      "confidence": 60,
+      "analysis": "Portland have won four straight and Minnesota are without Anthony Edwards and LaMelo Ball.",
+      "id": "n5",
+      "result": {
+        "status": "pending",
+        "final_score": "",
+        "note": "Final score not confirmed"
       }
     }
   ],
   "summary": {
-    "won": 9,
-    "lost": 6,
+    "won": 11,
+    "lost": 8,
     "void": 0,
-    "pending": 0,
-    "total": 15,
-    "win_rate": 60
+    "pending": 1,
+    "total": 20,
+    "win_rate": 58
   },
   "vip": {
     "legs": [
       {
         "sport": "soccer",
-        "league": "Primeira Liga",
-        "home_team": "Benfica",
-        "away_team": "Famalicao",
-        "kickoff_local": "20:15",
+        "league": "DFB-Pokal",
+        "home_team": "Bayern Munich",
+        "away_team": "Hertha Berlin",
+        "kickoff_local": "19:45",
         "market": "Home result + total",
-        "pick": "W1 And TO (1.5)",
-        "odds": "1.35",
-        "confidence": 77,
-        "analysis": "Benfica are heavy favourites at home and goals are expected.",
+        "pick": "W1 And TO (2.5)",
+        "odds": "1.40",
+        "confidence": 80,
+        "analysis": "Bayern host second-tier Hertha in the last 16 and usually win these cup ties comfortably with plenty of goals.",
         "id": "v1",
         "result": {
           "status": "won",
-          "final_score": "4-0",
-          "note": "Benfica won 4-0."
+          "final_score": "6-1",
+          "note": "Bayern won 6-1"
         }
       },
       {
         "sport": "soccer",
-        "league": "Turkish Super Lig",
-        "home_team": "Besiktas",
-        "away_team": "Galatasaray",
-        "kickoff_local": "18:00",
-        "market": "Total",
-        "pick": "Over (1.5)",
-        "odds": "1.20",
-        "confidence": 78,
-        "analysis": "An open derby between two top-three sides is expected to have goals.",
+        "league": "Coppa Italia",
+        "home_team": "Inter Milan",
+        "away_team": "Genoa",
+        "kickoff_local": "20:00",
+        "market": "Home result + total",
+        "pick": "1X And TO (1.5)",
+        "odds": "1.30",
+        "confidence": 76,
+        "analysis": "Inter won 4-0 at Genoa on Saturday; even with rotation and Calhanoglu, Bastoni and Bonny out they should avoid defeat in a game with two or more goals.",
         "id": "v2",
         "result": {
-          "status": "won",
-          "final_score": "1-1",
-          "note": "Two goals in the derby."
+          "status": "lost",
+          "final_score": "1-0",
+          "note": "Inter won 1-0, only one goal"
         }
       },
       {
-        "sport": "soccer",
-        "league": "Serie A",
-        "home_team": "Cagliari",
-        "away_team": "AC Milan",
-        "kickoff_local": "19:45",
-        "market": "Away result + total",
-        "pick": "2X And TO (1.5)",
-        "odds": "1.45",
-        "confidence": 69,
-        "analysis": "Milan are in form against a struggling Cagliari.",
+        "sport": "nba",
+        "league": "NBA",
+        "home_team": "Chicago Bulls",
+        "away_team": "New York Knicks",
+        "kickoff_local": "01:00",
+        "market": "Moneyline",
+        "pick": "New York Knicks",
+        "odds": "1.33",
+        "confidence": 74,
+        "analysis": "The Knicks are the better side and the Bulls are 3-6 at home with Norman Powell out.",
         "id": "v3",
         "result": {
           "status": "lost",
-          "final_score": "0-1",
-          "note": "Only one goal, Over 1.5 failed."
+          "final_score": "123-117",
+          "note": "Bulls beat the Knicks"
         }
       },
       {
         "sport": "nba",
         "league": "NBA",
-        "home_team": "Brooklyn Nets",
-        "away_team": "Oklahoma City Thunder",
-        "kickoff_local": "00:30",
+        "home_team": "Phoenix Suns",
+        "away_team": "LA Clippers",
+        "kickoff_local": "02:00",
         "market": "Moneyline",
-        "pick": "Oklahoma City Thunder",
-        "odds": "1.38",
+        "pick": "Phoenix Suns",
+        "odds": "1.46",
         "confidence": 72,
-        "analysis": "Brooklyn are 1-6 at home.",
+        "analysis": "The Clippers are 0-10 on the road, on a seven-game losing run and without Bradley Beal.",
         "id": "v4",
         "result": {
-          "status": "won",
-          "final_score": "101-109",
-          "note": "Thunder won."
+          "status": "lost",
+          "final_score": "94-104",
+          "note": "Clippers won 104-94"
         }
       },
       {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Houston Rockets",
-        "away_team": "Los Angeles Lakers",
-        "kickoff_local": "00:30",
-        "market": "Moneyline",
-        "pick": "Houston Rockets",
-        "odds": "1.50",
-        "confidence": 64,
-        "analysis": "Houston are 10-1 at home.",
+        "sport": "soccer",
+        "league": "League One",
+        "home_team": "Plymouth Argyle",
+        "away_team": "Bromley",
+        "kickoff_local": "19:45",
+        "market": "At least one team will score",
+        "pick": "Over (1.5) - Yes",
+        "odds": "1.40",
+        "confidence": 70,
+        "analysis": "Bromley have conceded 37 league goals, the most in the division, and Plymouth have Pepple back up front.",
         "id": "v5",
         "result": {
           "status": "won",
-          "final_score": "110-105",
-          "note": "Rockets won."
+          "final_score": "2-2",
+          "note": "Both teams scored two"
         }
       }
     ],
-    "total_odds": 4.86,
+    "total_odds": 4.95,
     "status": "lost"
   }
 }
