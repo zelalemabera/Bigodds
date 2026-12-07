@@ -1,4 +1,4 @@
-import { DATA_URL, DEMO } from "./config";
+import { BEST_URL, DATA_URL, DEMO } from "./config";
 import { samplePredictions, sampleResults } from "./sampleData";
 
 const ukDate = (offset = 0) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date(Date.now() + offset * 864e5));
@@ -37,4 +37,22 @@ export async function fetchResults() {
   const d = await getJson("yesterday.json");
   if (!d) return { status: 200, data: { none: true } };
   return { status: 200, data: d };
+}
+
+// Best Selection: picks Zol adds by hand. Never throws: if the list can't be loaded the tab simply stays hidden.
+export async function fetchBest() {
+  if (DEMO) {
+    const d = samplePredictions(ukDate(0));
+    return { status: 200, data: { demo: true, picks: d.picks.slice(0, 3).map((p) => ({ ...p, id: `b-${p.id}`, date: ukDate(0) })) } };
+  }
+  try {
+    const r = await fetch(`${BEST_URL}?t=${Math.floor(Date.now() / 60000)}`);
+    if (!r.ok) return { status: 200, data: { picks: [] } };
+    const d = await r.json();
+    const today = ukDate(0);
+    const picks = (Array.isArray(d.picks) ? d.picks : []).filter((p) => !p.date || p.date >= today);
+    return { status: 200, data: { picks } };
+  } catch {
+    return { status: 200, data: { picks: [] } };
+  }
 }

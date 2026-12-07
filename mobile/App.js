@@ -10,9 +10,12 @@ import { Inter_500Medium } from "@expo-google-fonts/inter/500Medium";
 import { Inter_600SemiBold } from "@expo-google-fonts/inter/600SemiBold";
 import { JetBrainsMono_700Bold } from "@expo-google-fonts/jetbrains-mono/700Bold";
 import { C, F } from "./src/theme";
-import { fetchPredictions, fetchResults, fetchVip } from "./src/api";
+import { fetchBest, fetchPredictions, fetchResults, fetchVip } from "./src/api";
 import { AdBanner, AdOverlayHost, initAds, maybeShowInterstitial, showRewarded } from "./src/ads";
 import { DEMO } from "./src/config";
+
+const ukDate = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+const fmtDay = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
 
 const fmtDate = (iso) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short", timeZone: "UTC" });
@@ -44,9 +47,15 @@ export default function App() {
   const [filter, setFilter] = useState("all");
   const [today, reloadToday] = useFeed(fetchPredictions);
   const [results, reloadResults] = useFeed(fetchResults);
+  const [best, reloadBest] = useFeed(fetchBest);
+  const hasBest = !!best.data?.picks?.length;
   const [vip, setVip] = useState({ unlockedFor: null, data: null, busy: false, msg: null });
 
   useEffect(() => { initAds(); }, []);
+  // Keep the Best Selection list fresh while the app is open.
+  useEffect(() => { const t = setInterval(reloadBest, 5 * 60000); return () => clearInterval(t); }, [reloadBest]);
+  // If the last hand-picked tip is removed, fall back to the normal tips.
+  useEffect(() => { if (tab === "best" && !hasBest && !best.loading) setTab("today"); }, [tab, hasBest, best.loading]);
 
   const openTab = (t) => {
     if (t === "results" && tab !== "results") maybeShowInterstitial();
@@ -69,7 +78,8 @@ export default function App() {
   if (!fontsLoaded) return <View style={{ flex: 1, backgroundColor: C.bg }} />;
 
   const feed = tab === "results" ? results : today;
-  const refresh = tab === "results" ? reloadResults : reloadToday;
+  const refresh = tab === "results" ? reloadResults : () => { reloadToday(); reloadBest(); };
+  const tabs = [["today", "Today"], ...(hasBest ? [["best", "Best Selection"]] : []), ["vip", "VIP"], ["results", "Results"]];
   const vipUnlocked = vip.data && vip.unlockedFor === today.data?.date;
 
   return (
@@ -78,13 +88,13 @@ export default function App() {
       <SafeAreaView style={s.root} edges={["top", "left", "right", "bottom"]}>
         <Header demo={DEMO || feed.data?.demo} />
         <View style={s.tabs}>
-          {[["today", "Today"], ["vip", "VIP"], ["results", "Results"]].map(([k, label]) => (
-            <Pressable key={k} onPress={() => openTab(k)} style={[s.tab, tab === k && s.tabOn]}>
-              <Text style={[s.tabText, tab === k && s.tabTextOn, k === "vip" && { color: C.gold }]}>{k === "vip" ? "★ " : ""}{label}</Text>
+          {tabs.map(([k, label]) => (
+            <Pressable key={k} onPress={() => openTab(k)} style={[s.tab, k === "best" && { flex: 1.7 }, tab === k && s.tabOn]}>
+              <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} style={[s.tabText, tab === k && s.tabTextOn, k === "vip" && { color: C.gold }, k === "best" && { color: C.accent }]}>{k === "vip" ? "★ " : ""}{label}</Text>
             </Pressable>
           ))}
         </View>
-        {tab !== "vip" && (
+        {tab !== "vip" && tab !== "best" && (
           <View style={s.chips}>
             {[["all", "All"], ["soccer", "⚽ Soccer"], ["nba", "🏀 NBA"]].map(([k, label]) => (
               <Pressable key={k} onPress={() => setFilter(k)} style={[s.chip, filter === k && s.chipOn]}>
@@ -99,6 +109,7 @@ export default function App() {
           refreshControl={<RefreshControl refreshing={false} onRefresh={refresh} tintColor={C.accent} colors={[C.accent]} />}
         >
           {tab === "today" && <TodayView feed={today} filter={filter} />}
+          {tab === "best" && hasBest && <BestView picks={best.data.picks} />}
           {tab === "vip" && <VipView vip={vip} unlocked={vipUnlocked} today={today.data} onUnlock={unlockVip} />}
           {tab === "results" && <ResultsView feed={results} filter={filter} />}
           <Footer />
@@ -150,7 +161,7 @@ function Ticket({ p, showResult }) {
       <View style={s.tTop}>
         <View style={s.meta}>
           <Text style={s.metaText} numberOfLines={1}><Text style={{ color: C.court }}>{p.sport === "nba" ? "NBA" : "SOCCER"}</Text> · {String(p.league).toUpperCase()}</Text>
-          <Text style={s.metaText}>{p.kickoff_local} UK</Text>
+          <Text style={s.metaText}>{p.date && p.date !== ukDate() ? `${fmtDay(p.date)} · ` : ""}{p.kickoff_local} UK</Text>
         </View>
         <Text style={s.team}>{p.home_team}</Text>
         <Text style={s.vs}>vs</Text>
@@ -178,10 +189,12 @@ function Ticket({ p, showResult }) {
         </View>
       ) : (
         <View style={{ paddingHorizontal: 14, paddingBottom: 14, gap: 8 }}>
-          <View style={s.confRow}>
-            <View style={s.bar}><View style={[s.barFill, { width: `${p.confidence}%` }]} /></View>
-            <Text style={s.confText}>{p.confidence}% confidence</Text>
-          </View>
+          {p.confidence ? (
+            <View style={s.confRow}>
+              <View style={s.bar}><View style={[s.barFill, { width: `${p.confidence}%` }]} /></View>
+              <Text style={s.confText}>{p.confidence}% confidence</Text>
+            </View>
+          ) : null}
           {p.analysis ? <Text style={s.why}>{p.analysis}</Text> : null}
         </View>
       )}
@@ -228,6 +241,28 @@ function TodayView({ feed, filter }) {
       {d.stale ? <StateBox title="Today's tips are on their way" text="New tips are published every morning at about 6 AM UK time. Below are the latest ones." /> : null}
       <Notice />
       {d.picks.length ? <PickList picks={d.picks} filter={filter} /> : <StateBox title="No games found today" text="Check back tomorrow." />}
+    </>
+  );
+}
+
+function BestView({ picks }) {
+  const out = [];
+  let day = null;
+  for (const p of picks) {
+    if (p.date && p.date !== day) {
+      day = p.date;
+      out.push(<SectionHead key={`d-${day}`} label={(day === ukDate() ? "TODAY" : fmtDay(day)).toUpperCase()} />);
+    }
+    out.push(<Ticket key={p.id} p={p} />);
+  }
+  return (
+    <>
+      <View style={s.bestHead}>
+        <Text style={s.bestTitle}>BEST SELECTION</Text>
+        <Text style={s.vipText}>Our hand-picked selections · {picks.length} {picks.length === 1 ? "pick" : "picks"}</Text>
+      </View>
+      <Notice />
+      {out}
     </>
   );
 }
@@ -389,6 +424,8 @@ const s = StyleSheet.create({
   vipTotalVal: { fontFamily: F.mono, fontSize: 34, color: C.gold },
   vipResult: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 10, padding: 12, borderRadius: 12, borderWidth: 1, backgroundColor: C.surface },
   vipResultTitle: { flex: 1, fontFamily: F.display, fontSize: 15, letterSpacing: 0.8, color: C.gold },
+  bestHead: { alignItems: "center", gap: 4, padding: 16, borderRadius: 14, backgroundColor: C.surface, borderWidth: 1, borderColor: "#6b3a1a" },
+  bestTitle: { fontFamily: F.displayX, fontSize: 24, letterSpacing: 1, color: C.accent, textAlign: "center" },
   footer: { paddingTop: 8 },
   footerText: { fontFamily: F.body, fontSize: 12, lineHeight: 18, color: C.muted },
 });
