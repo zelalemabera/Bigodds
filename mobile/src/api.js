@@ -46,7 +46,7 @@ export async function fetchBest() {
     return { status: 200, data: { demo: true, picks: d.picks.slice(0, 3).map((p) => ({ ...p, id: `b-${p.id}`, date: ukDate(0) })) } };
   }
   try {
-    const r = await fetch(`${BEST_URL}?t=${Math.floor(Date.now() / 60000)}`);
+    const r = await fetch(`${BEST_URL}?t=${Math.floor(Date.now() / 300000)}`);
     if (!r.ok) return { status: 200, data: { picks: [] } };
     const d = await r.json();
     const today = ukDate(0);
