@@ -40,6 +40,9 @@
   .row { display:flex; gap:8px; align-items:center; }
   .hidden { display:none; }
   .hint { color:var(--muted); font-size:13px; }
+  #preview { background:var(--s2); border-radius:8px; padding:10px 12px; font-size:14px; color:var(--muted); }
+  #preview:empty { display:none; }
+  #preview b { color:var(--accent); }
   @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -63,52 +66,35 @@
   <section id="app" class="hidden">
     <form id="form" class="card" autocomplete="off">
       <div class="grid">
-        <div>
-          <label for="sport">Sport</label>
-          <select id="sport"><option value="soccer">Soccer</option><option value="nba">NBA</option></select>
-        </div>
-        <div>
+        <div class="full">
           <label for="league">League</label>
-          <input id="league" list="leagues" required placeholder="Premier League" />
-          <datalist id="leagues">
-            <option>Premier League</option><option>Championship</option><option>La Liga</option><option>Serie A</option>
-            <option>Bundesliga</option><option>Ligue 1</option><option>Eredivisie</option><option>Primeira Liga</option>
-            <option>Scottish Premiership</option><option>Champions League</option><option>Europa League</option>
-            <option>Conference League</option><option>FA Cup</option><option>NBA</option>
-          </datalist>
+          <select id="league"></select>
         </div>
-        <div>
-          <label for="home">Home team</label>
-          <input id="home" required />
+        <div class="full" id="matchBox">
+          <label for="match">Match</label>
+          <select id="match"><option value="">Choose a league first</option></select>
+          <div class="hint" style="margin-top:6px"><a href="#" id="manualLink" style="color:var(--court)">Match not listed? Add it by hand</a></div>
         </div>
-        <div>
-          <label for="away">Away team</label>
-          <input id="away" required />
+        <div class="full hidden" id="manualBox">
+          <div class="grid">
+            <div><label for="home">Home team</label><input id="home" /></div>
+            <div><label for="away">Away team</label><input id="away" /></div>
+            <div><label for="date">Date <em>(UK)</em></label><input id="date" type="date" /></div>
+            <div><label for="time">Kickoff <em>(UK time)</em></label><input id="time" type="time" /></div>
+            <div><label for="mpick">Prediction</label><input id="mpick" placeholder="Over 2.5" /></div>
+            <div><label for="modds">Odds</label><input id="modds" inputmode="decimal" placeholder="1.85" /></div>
+          </div>
+          <div class="hint" style="margin-top:6px"><a href="#" id="autoLink" style="color:var(--court)">Back to the match list</a></div>
         </div>
-        <div>
-          <label for="date">Date <em>(UK)</em></label>
-          <input id="date" type="date" required />
+        <div id="codeBox">
+          <label for="code">Prediction</label>
+          <select id="code"></select>
         </div>
-        <div>
-          <label for="time">Kickoff <em>(UK time)</em></label>
-          <input id="time" type="time" required />
+        <div id="lineBox">
+          <label for="line">Line</label>
+          <input id="line" inputmode="decimal" value="1.5" />
         </div>
-        <div>
-          <label for="market">Market</label>
-          <input id="market" list="markets" placeholder="Total" />
-          <datalist id="markets">
-            <option>Match result</option><option>Double chance</option><option>Total</option><option>Both teams to score</option>
-            <option>Home result + total</option><option>Away result + total</option><option>Handicap</option><option>Moneyline</option>
-          </datalist>
-        </div>
-        <div>
-          <label for="pick">Prediction</label>
-          <input id="pick" required placeholder="Over 2.5" />
-        </div>
-        <div>
-          <label for="odds">Odds</label>
-          <input id="odds" inputmode="decimal" placeholder="1.85" />
-        </div>
+        <div class="full" id="preview"></div>
         <div>
           <label for="conf">Confidence % <em>(optional)</em></label>
           <input id="conf" type="number" min="1" max="100" placeholder="75" />
@@ -136,15 +122,16 @@
 const $ = (id) => document.getElementById(id);
 const ukToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
 let password = localStorage.getItem("bo_pw") || "";
-let picks = [];
-let editing = null;
+let picks = [], fixturesList = [], editing = null, manual = false;
+
+const SOCCER = [["1","Home win"],["X","Draw"],["2","Away win"],["1X","1X (home or draw)"],["X2","X2 (away or draw)"],["12","12 (no draw)"],
+  ["O","Over (goals)"],["U","Under (goals)"],["BTTS_Y","Both teams to score: Yes"],["BTTS_N","Both teams to score: No"],
+  ["1_O","Home win + Over"],["1X_O","1X + Over"],["1X_U","1X + Under"],["2_O","Away win + Over"],["X2_O","X2 + Over"],["X2_U","X2 + Under"]];
+const NBA = [["1","Home win"],["2","Away win"],["O","Over (points)"],["U","Under (points)"]];
+const LINE_CODES = ["O","U","1_O","1X_O","1X_U","2_O","X2_O","X2_U"];
 
 async function call(payload) {
-  const r = await fetch("/api/picks", {
-    method: "POST",
-    headers: { "content-type": "application/json", "x-admin-password": password },
-    body: JSON.stringify(payload),
-  });
+  const r = await fetch("/api/picks", { method: "POST", headers: { "content-type": "application/json", "x-admin-password": password }, body: JSON.stringify(payload) });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) throw Object.assign(new Error(d.error || `Error ${r.status}`), { status: r.status });
   return d;
@@ -153,21 +140,68 @@ async function call(payload) {
 async function unlock() {
   $("loginMsg").textContent = "";
   try {
-    const d = await call({ action: "list" });
+    const [d, l] = await Promise.all([call({ action: "list" }), call({ action: "leagues" })]);
     localStorage.setItem("bo_pw", password);
-    $("login").classList.add("hidden");
-    $("app").classList.remove("hidden");
-    picks = d.picks; render();
+    $("login").classList.add("hidden"); $("app").classList.remove("hidden");
+    $("league").innerHTML = l.leagues.map((x) => `<option>${esc(x)}</option>`).join("");
+    picks = d.picks; render(); await loadFixtures();
   } catch (e) {
     if (e.status === 401) localStorage.removeItem("bo_pw");
     $("login").classList.remove("hidden");
-    $("loginMsg").className = "msg err";
-    $("loginMsg").textContent = e.message;
+    $("loginMsg").className = "msg err"; $("loginMsg").textContent = e.message;
   }
 }
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmtDay = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+const isNba = () => $("league").value === "NBA";
+
+function setCodes() {
+  const keep = $("code").value;
+  $("code").innerHTML = (isNba() ? NBA : SOCCER).map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
+  if ([...$("code").options].some((o) => o.value === keep)) $("code").value = keep;
+  showLine();
+}
+function showLine() {
+  const need = LINE_CODES.includes($("code").value) && !manual;
+  $("lineBox").classList.toggle("hidden", !need);
+}
+
+async function loadFixtures(selectId) {
+  setCodes();
+  $("match").innerHTML = "<option>Loading matches…</option>"; $("preview").textContent = "";
+  try {
+    fixturesList = (await call({ action: "fixtures", league: $("league").value })).fixtures;
+  } catch (e) { fixturesList = []; }
+  $("match").innerHTML = fixturesList.length
+    ? fixturesList.map((f) => `<option value="${f.id}">${esc(fmtDay(f.date))} ${esc(f.kickoff_local)} · ${esc(f.home_team)} vs ${esc(f.away_team)}${f.odds ? "" : " (no odds yet)"}</option>`).join("")
+    : '<option value="">No upcoming matches found in the next 8 days</option>';
+  if (selectId && fixturesList.some((f) => f.id === selectId)) $("match").value = selectId;
+  if (isNba()) { const f = cur(); if (f?.odds?.total?.line) $("line").value = f.odds.total.line; } else if (Number($("line").value) > 10) $("line").value = "1.5";
+  preview();
+}
+const cur = () => fixturesList.find((f) => f.id === $("match").value);
+
+let pt;
+function preview() {
+  clearTimeout(pt);
+  if (manual) { $("preview").textContent = ""; return; }
+  const f = cur(); if (!f) { $("preview").textContent = ""; return; }
+  pt = setTimeout(async () => {
+    try {
+      const { pick } = await call({ action: "quote", pick: { league: $("league").value, event_id: f.id, code: $("code").value, line: $("line").value } });
+      $("preview").innerHTML = `${esc(pick.home_team)} vs ${esc(pick.away_team)} · ${esc(fmtDay(pick.date))} ${esc(pick.kickoff_local)} UK<br>${esc(pick.pick)} · odds <b>${pick.odds ? esc(pick.odds) : "not available"}</b>`;
+    } catch (e) { $("preview").textContent = e.message; }
+  }, 250);
+}
+
+function setManual(on) {
+  manual = on;
+  $("manualBox").classList.toggle("hidden", !on);
+  $("matchBox").classList.toggle("hidden", on);
+  $("codeBox").classList.toggle("hidden", on);
+  showLine(); preview();
+}
 
 function render() {
   const today = ukToday();
@@ -187,26 +221,23 @@ function render() {
     </div>`).join("");
 }
 
-function fill(p) {
-  $("sport").value = p?.sport || "soccer";
-  $("league").value = p?.league || "";
-  $("home").value = p?.home_team || "";
-  $("away").value = p?.away_team || "";
-  $("date").value = p?.date || ukToday();
-  $("time").value = p?.kickoff_local || "";
-  $("market").value = p?.market || "";
-  $("pick").value = p?.pick || "";
-  $("odds").value = p?.odds || "";
-  $("conf").value = p?.confidence || "";
-  $("note").value = p?.analysis || "";
-}
-
-function setEditing(p) {
+async function setEditing(p) {
   editing = p ? p.id : null;
-  fill(p);
   $("saveBtn").textContent = p ? "Save changes" : "Add to Best Selection";
   $("cancelEdit").classList.toggle("hidden", !p);
-  if (p) window.scrollTo({ top: 0, behavior: "smooth" });
+  $("conf").value = p?.confidence || ""; $("note").value = p?.analysis || "";
+  if (!p) return;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  $("league").value = p.league;
+  if (p.event_id) {
+    setManual(false);
+    await loadFixtures(p.event_id);
+    $("code").value = p.code; if (p.line != null) $("line").value = p.line; showLine();
+    if ($("match").value === p.event_id) return preview();
+  }
+  setManual(true);
+  $("home").value = p.home_team; $("away").value = p.away_team; $("date").value = p.date; $("time").value = p.kickoff_local;
+  $("mpick").value = p.pick; $("modds").value = p.odds || "";
 }
 
 $("list").addEventListener("click", async (e) => {
@@ -215,41 +246,44 @@ $("list").addEventListener("click", async (e) => {
   if (!del) return;
   e.target.disabled = true; e.target.textContent = "Deleting…";
   try { picks = (await call({ action: "delete", id: del })).picks; render(); }
-  catch (err) { e.target.disabled = false; e.target.textContent = "Delete"; alertMsg(err.message, true); }
+  catch (err) { e.target.disabled = false; e.target.textContent = "Delete"; msg(err.message, true); }
 });
 
-function alertMsg(text, isErr) { $("formMsg").className = "msg " + (isErr ? "err" : "ok"); $("formMsg").textContent = text; }
+function msg(text, isErr) { $("formMsg").className = "msg " + (isErr ? "err" : "ok"); $("formMsg").textContent = text; }
 
 $("form").addEventListener("submit", async (e) => {
   e.preventDefault();
-  const pick = {
-    id: editing || undefined,
-    sport: $("sport").value, league: $("league").value, home_team: $("home").value, away_team: $("away").value,
-    date: $("date").value, kickoff_local: $("time").value, market: $("market").value, pick: $("pick").value,
-    odds: $("odds").value.replace(",", "."), confidence: $("conf").value, analysis: $("note").value,
-  };
+  const base = { id: editing || undefined, league: $("league").value, confidence: $("conf").value, analysis: $("note").value };
+  const pick = manual
+    ? { ...base, sport: isNba() ? "nba" : "soccer", home_team: $("home").value, away_team: $("away").value, date: $("date").value, kickoff_local: $("time").value, market: "", pick: $("mpick").value, odds: $("modds").value.replace(",", ".") }
+    : { ...base, event_id: $("match").value, code: $("code").value, line: $("line").value };
+  if (!manual && !pick.event_id) return msg("Choose a match.", true);
   $("saveBtn").disabled = true;
   try {
     picks = (await call({ action: editing ? "update" : "add", pick })).picks;
     render();
-    alertMsg(editing ? "Saved." : `Added ${pick.home_team} vs ${pick.away_team}.`);
-    const keep = { sport: pick.sport, league: pick.league, date: pick.date };
-    setEditing(null);
-    $("sport").value = keep.sport; $("league").value = keep.league; $("date").value = keep.date;
-    $("home").focus();
+    const saved = picks.find((p) => p.id === editing) || picks.find((p) => manual ? p.home_team === pick.home_team : p.event_id === pick.event_id);
+    msg(editing ? "Saved." : `Added${saved ? ` ${saved.home_team} vs ${saved.away_team}${saved.odds ? ` @ ${saved.odds}` : ""}` : ""}.`);
+    editing = null; $("saveBtn").textContent = "Add to Best Selection"; $("cancelEdit").classList.add("hidden");
+    $("conf").value = ""; $("note").value = "";
+    if (manual) { ["home","away","time","mpick","modds"].forEach((id) => ($(id).value = "")); }
   } catch (err) {
-    alertMsg(err.message, true);
+    msg(err.message, true);
     if (err.status === 401) { localStorage.removeItem("bo_pw"); location.reload(); }
   } finally { $("saveBtn").disabled = false; }
 });
 
-$("cancelEdit").onclick = () => setEditing(null);
-$("sport").onchange = () => { if ($("sport").value === "nba" && !$("league").value) $("league").value = "NBA"; };
+$("league").onchange = () => loadFixtures();
+$("match").onchange = () => { if (isNba()) { const f = cur(); if (f?.odds?.total?.line) $("line").value = f.odds.total.line; } preview(); };
+$("code").onchange = () => { showLine(); preview(); };
+$("line").oninput = preview;
+$("manualLink").onclick = (e) => { e.preventDefault(); $("date").value = $("date").value || ukToday(); setManual(true); };
+$("autoLink").onclick = (e) => { e.preventDefault(); setManual(false); };
+$("cancelEdit").onclick = () => { setEditing(null); setManual(false); };
 $("loginBtn").onclick = () => { password = $("pw").value; unlock(); };
 $("pw").addEventListener("keydown", (e) => { if (e.key === "Enter") $("loginBtn").click(); });
 $("logout").onclick = () => { localStorage.removeItem("bo_pw"); location.reload(); };
 
-fill(null);
 if (password) unlock();
 </script>
 </body>

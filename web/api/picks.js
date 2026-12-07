@@ -5,8 +5,13 @@
 //   { action: "add", pick: {...} }   add one pick
 //   { action: "update", pick: {...} } replace the pick with the same id
 //   { action: "delete", id }         remove one pick
+//   { action: "fixtures", league }   upcoming matches for the form's match list
+//   { action: "quote", pick }        preview the prediction label and odds
+// A pick with event_id + code gets its date, UK kickoff, teams and odds filled in from the fixture feed.
 // Picks are stored as one JSON file in Vercel Blob (BLOB_READ_WRITE_TOKEN is added when the store is connected).
 import { get, put } from "@vercel/blob";
+import { LEAGUES, fixture, fixtures } from "../lib/espn.js";
+import { quote } from "../lib/markets.js";
 import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 
 const FILE = "best/picks.json";
@@ -45,7 +50,7 @@ const byKickoff = (a, b) => `${a.date} ${a.kickoff_local}`.localeCompare(`${b.da
 
 const str = (v, max = 120) => String(v ?? "").trim().slice(0, max);
 
-function clean(input, id) {
+function clean(input, id, extra = {}) {
   const p = {
     id: id || str(input.id, 40) || randomUUID().slice(0, 8),
     sport: input.sport === "nba" ? "nba" : "soccer",
@@ -59,6 +64,7 @@ function clean(input, id) {
     odds: str(input.odds, 10),
     analysis: str(input.analysis, 400),
   };
+  if (extra.event_id) Object.assign(p, { event_id: extra.event_id, code: extra.code, ...(extra.line != null && extra.line !== "" ? { line: Number(extra.line) } : {}) });
   const conf = Number(input.confidence);
   if (input.confidence !== "" && input.confidence != null && Number.isFinite(conf)) p.confidence = Math.max(1, Math.min(100, Math.round(conf)));
   const names = { home_team: "home team", away_team: "away team", league: "league", pick: "prediction" };
@@ -69,6 +75,19 @@ function clean(input, id) {
   if (missing.length) throw Object.assign(new Error(`Please fill in: ${missing.join(", ")}`), { status: 400 });
   return p;
 }
+
+// Fill teams, date, kickoff and odds from the fixture feed.
+async function auto(input, id) {
+  const fx = await fixture(str(input.league, 60), str(input.event_id, 20));
+  if (!fx) throw Object.assign(new Error("That match is no longer listed (it may have started). Pick another or add it manually."), { status: 404 });
+  const q = quote(fx, str(input.code, 10), input.line);
+  return clean({
+    ...input, id, sport: fx.sport, league: fx.league, home_team: fx.home_team, away_team: fx.away_team,
+    date: fx.date, kickoff_local: fx.kickoff_local, market: q.market, pick: q.pick, odds: q.odds,
+  }, id, { event_id: fx.id, code: str(input.code, 10), line: input.line });
+}
+
+const build = (input, id) => (input.event_id ? auto(input, id) : clean(input, id));
 
 function passwordOk(given) {
   const want = process.env.ADMIN_PASSWORD;
@@ -109,11 +128,19 @@ export default async function handler(req, res) {
     switch (b.action) {
       case "list":
         return res.status(200).json({ picks: picks.sort(byKickoff) });
+      case "leagues":
+        return res.status(200).json({ leagues: Object.keys(LEAGUES) });
+      case "fixtures":
+        return res.status(200).json({ fixtures: await fixtures(str(b.league, 60)) });
+      case "quote": {
+        const p = await build(b.pick || {}, "preview");
+        return res.status(200).json({ pick: p });
+      }
       case "add":
-        picks.push(clean(b.pick || {}, randomUUID().slice(0, 8)));
+        picks.push(await build(b.pick || {}, randomUUID().slice(0, 8)));
         break;
       case "update": {
-        const p = clean(b.pick || {});
+        const p = await build(b.pick || {}, str(b.pick?.id, 40));
         if (!picks.some((x) => x.id === p.id)) return res.status(404).json({ error: "Pick not found." });
         picks = picks.map((x) => (x.id === p.id ? p : x));
         break;
