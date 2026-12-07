@@ -1,0 +1,10 @@
+{
+  "name": "bigodds-picks",
+  "private": true,
+  "type": "module",
+  "description": "Form + API for Zol's own Best Selection picks shown in the Big Odds app",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "engines": { "node": ">=20" }
+}
