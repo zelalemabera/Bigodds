@@ -91,7 +91,7 @@
           <select id="code"></select>
         </div>
         <div id="lineBox">
-          <label for="line">Line</label>
+          <label for="line">Line <em>(handicap: e.g. -5.5 or +5.5)</em></label>
           <input id="line" inputmode="decimal" value="1.5" />
         </div>
         <div class="full" id="preview"></div>
@@ -127,8 +127,8 @@ let picks = [], fixturesList = [], editing = null, manual = false;
 const SOCCER = [["1","Home win"],["X","Draw"],["2","Away win"],["1X","1X (home or draw)"],["X2","X2 (away or draw)"],["12","12 (no draw)"],
   ["O","Over (goals)"],["U","Under (goals)"],["BTTS_Y","Both teams to score: Yes"],["BTTS_N","Both teams to score: No"],
   ["1_O","Home win + Over"],["1X_O","1X + Over"],["1X_U","1X + Under"],["2_O","Away win + Over"],["X2_O","X2 + Over"],["X2_U","X2 + Under"]];
-const NBA = [["1","Home win"],["2","Away win"],["O","Over (points)"],["U","Under (points)"]];
-const LINE_CODES = ["O","U","1_O","1X_O","1X_U","2_O","X2_O","X2_U"];
+const NBA = [["1","Home win"],["2","Away win"],["H1","Home handicap"],["H2","Away handicap"],["O","Over (points)"],["U","Under (points)"]];
+const LINE_CODES = ["H1","H2","O","U","1_O","1X_O","1X_U","2_O","X2_O","X2_U"];
 
 async function call(payload) {
   const r = await fetch("/api/picks", { method: "POST", headers: { "content-type": "application/json", "x-admin-password": password }, body: JSON.stringify(payload) });
@@ -162,6 +162,13 @@ function setCodes() {
   if ([...$("code").options].some((o) => o.value === keep)) $("code").value = keep;
   showLine();
 }
+function nbaDefaultLine() {
+  const f = cur(), c = $("code").value, o = f?.odds;
+  if (!isNba() || !o) return;
+  if ((c === "O" || c === "U") && o.total?.line) $("line").value = o.total.line;
+  if (c === "H1" && o.spread) $("line").value = o.spread.home_line;
+  if (c === "H2" && o.spread) $("line").value = o.spread.away_line;
+}
 function showLine() {
   const need = LINE_CODES.includes($("code").value) && !manual;
   $("lineBox").classList.toggle("hidden", !need);
@@ -177,7 +184,7 @@ async function loadFixtures(selectId) {
     ? fixturesList.map((f) => `<option value="${f.id}">${esc(fmtDay(f.date))} ${esc(f.kickoff_local)} · ${esc(f.home_team)} vs ${esc(f.away_team)}${f.odds ? "" : " (no odds yet)"}</option>`).join("")
     : '<option value="">No upcoming matches found in the next 8 days</option>';
   if (selectId && fixturesList.some((f) => f.id === selectId)) $("match").value = selectId;
-  if (isNba()) { const f = cur(); if (f?.odds?.total?.line) $("line").value = f.odds.total.line; } else if (Number($("line").value) > 10) $("line").value = "1.5";
+  if (isNba()) nbaDefaultLine(); else if (Math.abs(Number($("line").value)) > 10 || Number($("line").value) <= 0) $("line").value = "1.5";
   preview();
 }
 const cur = () => fixturesList.find((f) => f.id === $("match").value);
@@ -274,8 +281,8 @@ $("form").addEventListener("submit", async (e) => {
 });
 
 $("league").onchange = () => loadFixtures();
-$("match").onchange = () => { if (isNba()) { const f = cur(); if (f?.odds?.total?.line) $("line").value = f.odds.total.line; } preview(); };
-$("code").onchange = () => { showLine(); preview(); };
+$("match").onchange = () => { nbaDefaultLine(); preview(); };
+$("code").onchange = () => { nbaDefaultLine(); showLine(); preview(); };
 $("line").oninput = preview;
 $("manualLink").onclick = (e) => { e.preventDefault(); $("date").value = $("date").value || ukToday(); setManual(true); };
 $("autoLink").onclick = (e) => { e.preventDefault(); setManual(false); };

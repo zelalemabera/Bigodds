@@ -26,6 +26,8 @@ export const NBA_MARKETS = {
   "2": { market: "Moneyline", label: () => "Away win" },
   "O": { market: "Total points", label: (l) => `Over ${l}`, line: true },
   "U": { market: "Total points", label: (l) => `Under ${l}`, line: true },
+  "H1": { market: "Handicap", label: (l, f) => `${f.home_team} ${l > 0 ? "+" : ""}${l}`, line: true },
+  "H2": { market: "Handicap", label: (l, f) => `${f.away_team} ${l > 0 ? "+" : ""}${l}`, line: true },
 };
 
 const pois = (k, l) => { let p = Math.exp(-l); for (let i = 1; i <= k; i++) p *= l / i; return p; };
@@ -74,7 +76,7 @@ export function quote(fx, code, lineIn) {
   if (!M) throw Object.assign(new Error("Choose a prediction."), { status: 400 });
   const line = M.line ? Number(lineIn) : null;
   if (M.line && !Number.isFinite(line)) throw Object.assign(new Error("Enter the goal/points line, e.g. 2.5."), { status: 400 });
-  const res = { market: M.market, pick: M.label(line), odds: "" };
+  const res = { market: M.market, pick: M.label(line, fx), odds: "" };
   const o = fx.odds;
   if (!o) return res;
 
@@ -87,11 +89,22 @@ export function quote(fx, code, lineIn) {
     if (v) return { ...res, odds: fmt(v) };
   }
 
+  const ncdf = (z) => 0.5 * (1 + Math.tanh(0.7978845608 * (z + 0.044715 * z ** 3)));
+  if (nba && (code === "H1" || code === "H2")) {
+    const sp = o.spread;
+    if (!sp) return res;
+    const exact = code === "H1" ? sp.home_line === line && sp.home : sp.away_line === line && sp.away;
+    if (exact) return { ...res, odds: fmt(exact) };
+    // Home winning margin ~ Normal(-home_line, 12 points).
+    const mu = -sp.home_line, sd = 12;
+    const p = code === "H1" ? 1 - ncdf((-line - mu) / sd) : ncdf((line - mu) / sd);
+    return { ...res, odds: fmt(price(p)) };
+  }
   if (nba) {
     // Other NBA total lines: normal approximation around the bookmaker's line (sd about 18 points).
     if ((code === "O" || code === "U") && o.total?.line) {
       const z = (line - o.total.line) / 18;
-      const cdf = 0.5 * (1 + Math.tanh(0.7978845608 * (z + 0.044715 * z ** 3)));
+      const cdf = ncdf(z);
       return { ...res, odds: fmt(price(code === "O" ? 1 - cdf : cdf)) };
     }
     return res;
