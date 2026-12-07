@@ -95,7 +95,7 @@ export default async function handler(req, res) {
     if (req.method === "GET") {
       const today = ukDate(0);
       const picks = (await readAll()).filter((p) => p.date >= today).sort(byKickoff);
-      res.setHeader("Cache-Control", "public, max-age=0, s-maxage=60, stale-while-revalidate=60");
+      res.setHeader("Cache-Control", "public, max-age=0, s-maxage=300, stale-while-revalidate=600");
       return res.status(200).json({ date: today, timezone: "Europe/London", picks });
     }
     if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
