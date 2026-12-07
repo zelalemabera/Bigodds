@@ -45,7 +45,12 @@ function oddsOf(comp) {
   const line = Number(o.overUnder);
   const over = dec(o.total?.over?.close?.odds ?? o.total?.over?.open?.odds ?? o.overOdds);
   const under = dec(o.total?.under?.close?.odds ?? o.total?.under?.open?.odds ?? o.underOdds);
-  const out = { home, away, draw, total: Number.isFinite(line) ? { line, over, under } : null };
+  const ps = o.pointSpread || {};
+  const hl = Number(ps.home?.close?.line ?? ps.home?.open?.line);
+  const spread = Number.isFinite(hl)
+    ? { home_line: hl, home: dec(ps.home?.close?.odds ?? ps.home?.open?.odds), away_line: Number(ps.away?.close?.line ?? ps.away?.open?.line ?? -hl), away: dec(ps.away?.close?.odds ?? ps.away?.open?.odds) }
+    : null;
+  const out = { home, away, draw, total: Number.isFinite(line) ? { line, over, under } : null, spread };
   return out.home || out.away || out.total ? out : null;
 }
 
