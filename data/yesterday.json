@@ -1,398 +1,380 @@
 {
-  "date": "2026-12-07",
-  "graded_at": "2026-12-08T05:51:43.426Z",
+  "date": "2026-12-08",
+  "graded_at": "2026-12-09T05:50:59.369Z",
   "picks": [
     {
       "sport": "soccer",
-      "league": "La Liga",
-      "home_team": "Sevilla",
-      "away_team": "Malaga",
+      "league": "Champions League",
+      "home_team": "Villarreal",
+      "away_team": "Sabah",
+      "kickoff_local": "17:45",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.30",
+      "confidence": 78,
+      "analysis": "Villarreal are 1.19 to win and Over 2.5 is 1.22. Sabah have lost four of their last five and concede 2.8 goals a game.",
+      "id": "s1",
+      "result": {
+        "status": "won",
+        "final_score": "4-2",
+        "note": "Villarreal won with 6 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Viking",
+      "away_team": "Feyenoord",
+      "kickoff_local": "17:45",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.35",
+      "confidence": 68,
+      "analysis": "Viking have scored 10 in three European home games and Feyenoord have lost four of five league-phase games with defensive injuries. Both teams to score is 1.33.",
+      "id": "s2",
+      "result": {
+        "status": "won",
+        "final_score": "3-2",
+        "note": "5 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Bayern Munich",
+      "away_team": "Slavia Prague",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.20",
+      "confidence": 80,
+      "analysis": "Bayern are 1.14 to win and unbeaten in 40 home league-phase and group games, even without Kane. Slavia have one point from five games.",
+      "id": "s3",
+      "result": {
+        "status": "lost",
+        "final_score": "3-5",
+        "note": "Slavia Prague won away"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Barcelona",
+      "away_team": "Manchester City",
+      "kickoff_local": "20:00",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.25",
+      "confidence": 74,
+      "analysis": "Barcelona have won five in a row, scoring freely, and City have drawn four of five. Over 2.5 is priced around 1.25.",
+      "id": "s4",
+      "result": {
+        "status": "won",
+        "final_score": "2-1",
+        "note": "3 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Manchester United",
+      "away_team": "RB Leipzig",
+      "kickoff_local": "20:00",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.30",
+      "confidence": 72,
+      "analysis": "United have conceded 10 in their last four and Leipzig lost both European away games 4-1. Both teams to score is 1.33.",
+      "id": "s5",
+      "result": {
+        "status": "lost",
+        "final_score": "1-1",
+        "note": "Only 2 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Roma",
+      "away_team": "Sporting CP",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.25",
+      "confidence": 70,
+      "analysis": "Roma are 1.50 to win at home and have scored 12 in this campaign. Over 2.5 is 1.40, so two goals looks likely.",
+      "id": "s6",
+      "result": {
+        "status": "lost",
+        "final_score": "0-0",
+        "note": "No goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Aston Villa",
+      "away_team": "PSG",
+      "kickoff_local": "20:00",
+      "market": "Away result + total",
+      "pick": "2X And TO (1.5)",
+      "odds": "1.45",
+      "confidence": 66,
+      "analysis": "PSG are unbeaten in 15 Champions League games with 22 goals in five. Villa have lost their last two European games and miss Onana.",
+      "id": "s7",
+      "result": {
+        "status": "won",
+        "final_score": "1-1",
+        "note": "Draw with 2 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "AEK Athens",
+      "away_team": "Galatasaray",
+      "kickoff_local": "20:00",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.22",
+      "confidence": 72,
+      "analysis": "AEK concede 2.4 a game and Galatasaray average 2.2 goals with three straight European wins. Over 2.5 is 1.57.",
+      "id": "s8",
+      "result": {
+        "status": "won",
+        "final_score": "3-3",
+        "note": "6 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Champions League",
+      "home_team": "Napoli",
+      "away_team": "Club Brugge",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.42",
+      "confidence": 64,
+      "analysis": "Napoli are 1.85 to win a must-win home game. Over 2.5 is 1.40, though Napoli miss De Bruyne and Lobotka.",
+      "id": "s9",
+      "result": {
+        "status": "won",
+        "final_score": "2-1",
+        "note": "Napoli won with 3 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Championship",
+      "home_team": "West Ham United",
+      "away_team": "Middlesbrough",
+      "kickoff_local": "20:00",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.25",
+      "confidence": 70,
+      "analysis": "Over 2.5 is 1.57 and both teams to score is about 1.45. West Ham are without Bowen and Fabianski.",
+      "id": "s10",
+      "result": {
+        "status": "won",
+        "final_score": "0-2",
+        "note": "2 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Championship",
+      "home_team": "QPR",
+      "away_team": "Wolves",
+      "kickoff_local": "19:45",
+      "market": "Away result + total",
+      "pick": "2X And TU (3.5)",
+      "odds": "1.55",
+      "confidence": 62,
+      "analysis": "Leaders Wolves are unbeaten in five and 2.20 to win. QPR are winless in three, and Under 2.5 is 2.00 so a big total is unlikely.",
+      "id": "s11",
+      "result": {
+        "status": "won",
+        "final_score": "0-1",
+        "note": "Wolves won, 1 goal"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Championship",
+      "home_team": "Birmingham City",
+      "away_team": "Watford",
       "kickoff_local": "20:00",
       "market": "Home result + total",
       "pick": "1X And TO (1.5)",
       "odds": "1.38",
-      "confidence": 74,
-      "analysis": "Fifth-placed Sevilla host bottom side Malaga, who have lost four league games in a row. Sevilla are around 1.43 to win and have scored 12 in their last two games.",
-      "id": "s1",
+      "confidence": 68,
+      "analysis": "Birmingham are 1.53 to win and Watford are winless in five. Over 2.5 is 1.66.",
+      "id": "s12",
       "result": {
         "status": "won",
-        "final_score": "6-1",
-        "note": "Sevilla won and the game had 7 goals."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Fiorentina",
-      "away_team": "Cagliari",
-      "kickoff_local": "19:45",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.27",
-      "confidence": 72,
-      "analysis": "Fiorentina's games average 3.6 goals over their last five and Cagliari concede 1.8 a game. Over 2.5 is priced near 1.71, so two goals looks likely.",
-      "id": "s2",
-      "result": {
-        "status": "won",
-        "final_score": "3-1",
-        "note": "Four goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Venezia",
-      "away_team": "Sassuolo",
-      "kickoff_local": "17:30",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.30",
-      "confidence": 70,
-      "analysis": "Two bottom-three sides with leaky defences: Sassuolo have conceded 31 in 13. Bookmakers have both teams to score as a strong favourite.",
-      "id": "s3",
-      "result": {
-        "status": "won",
-        "final_score": "2-1",
-        "note": "Three goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "home_team": "Hibernian",
-      "away_team": "Rangers",
-      "kickoff_local": "20:00",
-      "market": "Away result + total",
-      "pick": "2X And TO (1.5)",
-      "odds": "1.50",
-      "confidence": 70,
-      "analysis": "Rangers have won five league games in a row and sit second, while Hibs have lost nine. Over 2.5 is a strong favourite, so the goals part looks safe.",
-      "id": "s4",
-      "result": {
-        "status": "won",
-        "final_score": "1-2",
-        "note": "Rangers won and the game had 3 goals."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "home_team": "Alverca",
-      "away_team": "Moreirense",
-      "kickoff_local": "20:15",
-      "market": "Home result + total",
-      "pick": "1X And TU (3.5)",
-      "odds": "1.33",
-      "confidence": 70,
-      "analysis": "Alverca or draw is about 1.25 and neither side scores much: Alverca average 0.6 goals in their last five and Moreirense 1.0. Under 2.5 is the bookmaker favourite.",
-      "id": "s5",
-      "result": {
-        "status": "lost",
-        "final_score": "4-2",
-        "note": "Alverca won but 6 goals went over 3.5."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Turkish Super Lig",
-      "home_team": "Kasimpasa",
-      "away_team": "Goztepe",
-      "kickoff_local": "17:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.28",
-      "confidence": 73,
-      "analysis": "Kasimpasa have scored 11 in six home games and Goztepe have scored freely away. Six of the last seven meetings went over 2.5, the last one 3-3.",
-      "id": "s6",
-      "result": {
-        "status": "won",
-        "final_score": "1-1",
-        "note": "Two goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Segunda Division",
-      "home_team": "Burgos",
-      "away_team": "Cadiz",
-      "kickoff_local": "15:15",
-      "market": "Total",
-      "pick": "Under (3.5)",
-      "odds": "1.24",
-      "confidence": 76,
-      "analysis": "Burgos have conceded only two in their last four home league games and the four meetings between these sides have been tight. Under 3.5 is a short price.",
-      "id": "s7",
-      "result": {
-        "status": "lost",
-        "final_score": "4-3",
-        "note": "Seven goals, a 95th-minute winner for Burgos."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Segunda Division",
-      "home_team": "Cordoba",
-      "away_team": "Las Palmas",
-      "kickoff_local": "17:30",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.35",
-      "confidence": 70,
-      "analysis": "Cordoba are around 1.75 to win, have won five of seven at home and their recent home games are high scoring. Over 2.5 is priced near 1.44.",
-      "id": "s8",
-      "result": {
-        "status": "won",
-        "final_score": "4-1",
-        "note": "Cordoba won with 5 goals."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Danish Superliga",
-      "home_team": "Viborg",
-      "away_team": "Sonderjyske",
-      "kickoff_local": "18:00",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.32",
-      "confidence": 74,
-      "analysis": "Third-placed Viborg are 1.45 to beat 12th-placed Sonderjyske, who are winless in seven away league games and have conceded 36.",
-      "id": "s9",
-      "result": {
-        "status": "won",
-        "final_score": "2-0",
-        "note": "Viborg won with 2 goals."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "AFC Champions League Elite",
-      "home_team": "Al Hilal",
-      "away_team": "Al Ain",
-      "kickoff_local": "18:15",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.30",
-      "confidence": 74,
-      "analysis": "Al Hilal have five wins and a draw from six home meetings with Al Ain, and these sides average three goals a game. Al Hilal are around 1.47 to win.",
-      "id": "s10",
-      "result": {
-        "status": "lost",
-        "final_score": "1-0",
-        "note": "Al Hilal won but only 1 goal."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Ligue 2",
-      "home_team": "Rodez",
-      "away_team": "Reims",
-      "kickoff_local": "19:45",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.32",
-      "confidence": 70,
-      "analysis": "Rodez have the worst defence in Ligue 2 and their games average 3.4 goals. Reims carry the league's top scorer in Yaya Fofana and both teams scored in nine of their 13 games.",
-      "id": "s11",
-      "result": {
-        "status": "lost",
-        "final_score": "0-1",
-        "note": "Reims won 1-0, only 1 goal."
+        "final_score": "3-3",
+        "note": "Draw with 6 goals"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Indiana Pacers",
-      "away_team": "Miami Heat",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Boston Celtics",
       "kickoff_local": "00:00",
-      "market": "Spread",
-      "pick": "Miami Heat +1.5",
-      "odds": "1.91",
-      "confidence": 58,
-      "analysis": "The line is close to a pick'em, but projection models make Miami clear favourites. Taking the points covers a narrow Heat loss.",
+      "market": "Moneyline",
+      "pick": "Boston Celtics",
+      "odds": "1.62",
+      "confidence": 60,
+      "analysis": "NBA Cup semi-final. Boston (15-8) have won three straight and are 4-point favourites.",
       "id": "n1",
       "result": {
-        "status": "lost",
-        "final_score": "138-110",
-        "note": "Pacers won by 28."
+        "status": "won",
+        "final_score": "97-111",
+        "note": "Celtics won by 14"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Toronto Raptors",
-      "away_team": "Charlotte Hornets",
-      "kickoff_local": "00:30",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "kickoff_local": "02:30",
       "market": "Moneyline",
-      "pick": "Toronto Raptors",
-      "odds": "1.48",
-      "confidence": 66,
-      "analysis": "Toronto are 5.5-point home favourites and models give them about a 63% chance. Charlotte have struggled on the road.",
+      "pick": "San Antonio Spurs",
+      "odds": "1.32",
+      "confidence": 72,
+      "analysis": "NBA Cup semi-final. The 19-5 Spurs are 7.5-point favourites and beat Dallas in the quarter-final.",
       "id": "n2",
       "result": {
         "status": "won",
-        "final_score": "117-111",
-        "note": "Raptors won by 6."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Chicago Bulls",
-      "away_team": "Brooklyn Nets",
-      "kickoff_local": "01:00",
-      "market": "Moneyline",
-      "pick": "Chicago Bulls",
-      "odds": "1.66",
-      "confidence": 62,
-      "analysis": "Chicago are 3.5-point favourites at home against a Brooklyn side still in rebuild, with models giving them about 62%.",
-      "id": "n3",
-      "result": {
-        "status": "lost",
-        "final_score": "91-118",
-        "note": "Nets won by 27."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "Golden State Warriors",
-      "kickoff_local": "01:00",
-      "market": "Spread",
-      "pick": "New Orleans Pelicans +3.5",
-      "odds": "1.91",
-      "confidence": 57,
-      "analysis": "Golden State are only 11-10 and play on the road; a projection model has New Orleans winning at home, so the points look valuable.",
-      "id": "n4",
-      "result": {
-        "status": "won",
-        "final_score": "119-120",
-        "note": "Pelicans lost by 1, covered +3.5."
+        "final_score": "91-109",
+        "note": "Spurs won by 18"
       }
     }
   ],
   "summary": {
-    "won": 9,
-    "lost": 6,
+    "won": 11,
+    "lost": 3,
     "void": 0,
     "pending": 0,
-    "total": 15,
-    "win_rate": 60
+    "total": 14,
+    "win_rate": 79
   },
   "vip": {
     "legs": [
       {
         "sport": "soccer",
-        "league": "Segunda Division",
-        "home_team": "Burgos",
-        "away_team": "Cadiz",
-        "kickoff_local": "15:15",
-        "market": "Total",
-        "pick": "Under (3.5)",
-        "odds": "1.24",
-        "confidence": 76,
-        "analysis": "Burgos have conceded only two in their last four home league games and the four meetings between these sides have been tight. Under 3.5 is a short price.",
+        "league": "Champions League",
+        "home_team": "Bayern Munich",
+        "away_team": "Slavia Prague",
+        "kickoff_local": "20:00",
+        "market": "Home result + total",
+        "pick": "W1 And TO (1.5)",
+        "odds": "1.20",
+        "confidence": 80,
+        "analysis": "Bayern are 1.14 to win and unbeaten in 40 home league-phase and group games, even without Kane. Slavia have one point from five games.",
         "id": "v1",
         "result": {
           "status": "lost",
-          "final_score": "4-3",
-          "note": "Seven goals, over 3.5."
+          "final_score": "3-5",
+          "note": "Slavia Prague won away"
         }
       },
       {
         "sport": "soccer",
-        "league": "Turkish Super Lig",
-        "home_team": "Kasimpasa",
-        "away_team": "Goztepe",
-        "kickoff_local": "17:00",
-        "market": "Total",
-        "pick": "Over (1.5)",
-        "odds": "1.28",
-        "confidence": 73,
-        "analysis": "Kasimpasa have scored 11 in six home games and Goztepe have scored freely away. Six of the last seven meetings went over 2.5, the last one 3-3.",
+        "league": "Champions League",
+        "home_team": "Villarreal",
+        "away_team": "Sabah",
+        "kickoff_local": "17:45",
+        "market": "Home result + total",
+        "pick": "W1 And TO (1.5)",
+        "odds": "1.30",
+        "confidence": 78,
+        "analysis": "Villarreal are 1.19 to win and Over 2.5 is 1.22. Sabah have lost four of their last five and concede 2.8 goals a game.",
         "id": "v2",
         "result": {
           "status": "won",
-          "final_score": "1-1",
-          "note": "Two goals in the game."
+          "final_score": "4-2",
+          "note": "Villarreal won with 6 goals"
         }
       },
       {
         "sport": "soccer",
-        "league": "Danish Superliga",
-        "home_team": "Viborg",
-        "away_team": "Sonderjyske",
-        "kickoff_local": "18:00",
-        "market": "Home result + total",
-        "pick": "1X And TO (1.5)",
-        "odds": "1.32",
+        "league": "Champions League",
+        "home_team": "Barcelona",
+        "away_team": "Manchester City",
+        "kickoff_local": "20:00",
+        "market": "Total",
+        "pick": "Over (2.5)",
+        "odds": "1.25",
         "confidence": 74,
-        "analysis": "Third-placed Viborg are 1.45 to beat 12th-placed Sonderjyske, who are winless in seven away league games and have conceded 36.",
+        "analysis": "Barcelona have won five in a row, scoring freely, and City have drawn four of five. Over 2.5 is priced around 1.25.",
         "id": "v3",
         "result": {
           "status": "won",
-          "final_score": "2-0",
-          "note": "Viborg won with 2 goals."
+          "final_score": "2-1",
+          "note": "3 goals"
         }
       },
       {
         "sport": "soccer",
-        "league": "La Liga",
-        "home_team": "Sevilla",
-        "away_team": "Malaga",
+        "league": "Champions League",
+        "home_team": "Manchester United",
+        "away_team": "RB Leipzig",
         "kickoff_local": "20:00",
-        "market": "Home result + total",
-        "pick": "1X And TO (1.5)",
-        "odds": "1.38",
-        "confidence": 74,
-        "analysis": "Fifth-placed Sevilla host bottom side Malaga, who have lost four league games in a row. Sevilla are around 1.43 to win and have scored 12 in their last two games.",
+        "market": "Total",
+        "pick": "Over (2.5)",
+        "odds": "1.30",
+        "confidence": 72,
+        "analysis": "United have conceded 10 in their last four and Leipzig lost both European away games 4-1. Both teams to score is 1.33.",
         "id": "v4",
         "result": {
-          "status": "won",
-          "final_score": "6-1",
-          "note": "Sevilla won and the game had 7 goals."
+          "status": "lost",
+          "final_score": "1-1",
+          "note": "Only 2 goals"
         }
       },
       {
         "sport": "soccer",
-        "league": "AFC Champions League Elite",
-        "home_team": "Al Hilal",
-        "away_team": "Al Ain",
-        "kickoff_local": "18:15",
-        "market": "Home result + total",
-        "pick": "1X And TO (1.5)",
-        "odds": "1.30",
-        "confidence": 74,
-        "analysis": "Al Hilal have five wins and a draw from six home meetings with Al Ain, and these sides average three goals a game. Al Hilal are around 1.47 to win.",
+        "league": "Champions League",
+        "home_team": "Aston Villa",
+        "away_team": "PSG",
+        "kickoff_local": "20:00",
+        "market": "Away result + total",
+        "pick": "2X And TO (1.5)",
+        "odds": "1.45",
+        "confidence": 66,
+        "analysis": "PSG are unbeaten in 15 Champions League games with 22 goals in five. Villa have lost their last two European games and miss Onana.",
         "id": "v5",
         "result": {
-          "status": "lost",
-          "final_score": "1-0",
-          "note": "Al Hilal won but only 1 goal."
+          "status": "won",
+          "final_score": "1-1",
+          "note": "Draw with 2 goals"
         }
       },
       {
         "sport": "nba",
         "league": "NBA",
-        "home_team": "Toronto Raptors",
-        "away_team": "Charlotte Hornets",
-        "kickoff_local": "00:30",
+        "home_team": "Memphis Grizzlies",
+        "away_team": "San Antonio Spurs",
+        "kickoff_local": "02:30",
         "market": "Moneyline",
-        "pick": "Toronto Raptors",
-        "odds": "1.48",
-        "confidence": 66,
-        "analysis": "Toronto are 5.5-point home favourites and models give them about a 63% chance. Charlotte have struggled on the road.",
+        "pick": "San Antonio Spurs",
+        "odds": "1.32",
+        "confidence": 72,
+        "analysis": "NBA Cup semi-final. The 19-5 Spurs are 7.5-point favourites and beat Dallas in the quarter-final.",
         "id": "v6",
         "result": {
           "status": "won",
-          "final_score": "117-111",
-          "note": "Raptors won by 6."
+          "final_score": "91-109",
+          "note": "Spurs won by 18"
         }
       }
     ],
-    "total_odds": 5.56,
+    "total_odds": 4.85,
     "status": "lost"
   }
 }
