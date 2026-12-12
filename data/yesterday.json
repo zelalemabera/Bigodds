@@ -1,506 +1,326 @@
 {
-  "date": "2026-12-10",
-  "graded_at": "2026-12-11T05:56:12.582Z",
+  "date": "2026-12-11",
+  "graded_at": "2026-12-12T05:55:37.021Z",
   "picks": [
     {
       "sport": "soccer",
       "league": "Saudi Pro League",
-      "home_team": "Al Diriyah",
-      "away_team": "Al-Fayha",
-      "kickoff_local": "17:30",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.20",
-      "confidence": 70,
-      "analysis": "Al-Fayha's last five games averaged four goals and Al Diriyah concede almost two a game. Both teams to score is 1.67.",
+      "home_team": "Al Qadsiah",
+      "away_team": "Al Fateh",
+      "kickoff_local": "11:40",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.30",
+      "confidence": 74,
+      "analysis": "Al Qadsiah have won four of their last five and Al Fateh have lost four of five. Over 2.5 goals is only 1.20.",
       "id": "s1",
       "result": {
         "status": "won",
-        "final_score": "1-1",
-        "note": "Two goals, over 1.5 landed."
+        "final_score": "2-1",
+        "note": "Al Qadsiah won 2-1, three goals."
       }
     },
     {
       "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "AZ Alkmaar",
-      "away_team": "Sturm Graz",
-      "kickoff_local": "17:45",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.25",
-      "confidence": 74,
-      "analysis": "AZ have scored 15 in their last five and are 1.36 favourites. Sturm Graz have lost four of their last five.",
-      "id": "s2",
-      "result": {
-        "status": "lost",
-        "final_score": "1-0",
-        "note": "AZ won but only one goal was scored."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "Hapoel Beer Sheva",
-      "away_team": "Juventus",
-      "kickoff_local": "17:45",
+      "league": "Saudi Pro League",
+      "home_team": "Al Kholood",
+      "away_team": "Al Hilal",
+      "kickoff_local": "14:50",
       "market": "Away result + total",
       "pick": "2X And TO (1.5)",
       "odds": "1.20",
       "confidence": 78,
-      "analysis": "Juventus average 2.8 goals over their last five and are 1.25 to win. Hapoel have won just one of their last five.",
-      "id": "s3",
-      "result": {
-        "status": "won",
-        "final_score": "1-5",
-        "note": "Juventus won with six goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "Marseille",
-      "away_team": "Celta Vigo",
-      "kickoff_local": "17:45",
-      "market": "Home result + total",
-      "pick": "1X And TU (3.5)",
-      "odds": "1.65",
-      "confidence": 64,
-      "analysis": "Marseille have won four of five with tight scorelines, while Celta have lost five in a row. Under 3.5 is 1.33.",
-      "id": "s4",
-      "result": {
-        "status": "won",
-        "final_score": "1-1",
-        "note": "Draw with two goals, both parts landed."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Conference League",
-      "home_team": "Riga",
-      "away_team": "Atalanta",
-      "kickoff_local": "17:45",
-      "market": "Away result + total",
-      "pick": "2X And TO (1.5)",
-      "odds": "1.30",
-      "confidence": 72,
-      "analysis": "Atalanta are unbeaten in five and average 2.4 goals; they are 1.60 to win. Over 1.5 is 1.17.",
-      "id": "s5",
-      "result": {
-        "status": "won",
-        "final_score": "1-6",
-        "note": "Atalanta won easily with seven goals."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Conference League",
-      "home_team": "Getafe",
-      "away_team": "Inter Club d'Escaldes",
-      "kickoff_local": "17:45",
-      "market": "Home result + total",
-      "pick": "1X And TU (3.5)",
-      "odds": "1.50",
-      "confidence": 68,
-      "analysis": "Getafe are 1.18 favourites but have struggled for goals lately. Under 3.5 is 1.44, so a controlled home result looks likely.",
-      "id": "s6",
-      "result": {
-        "status": "lost",
-        "final_score": "4-1",
-        "note": "Getafe won but five goals went over 3.5."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "AC Milan",
-      "away_team": "Sunderland",
-      "kickoff_local": "20:00",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.50",
-      "confidence": 68,
-      "analysis": "Milan have won five straight, scoring 13. Sunderland have one win in five and Over 1.5 is 1.28.",
-      "id": "s7",
-      "result": {
-        "status": "won",
-        "final_score": "3-0",
-        "note": "Milan won with three goals."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "Benfica",
-      "away_team": "OFI",
-      "kickoff_local": "20:00",
-      "market": "Total",
-      "pick": "Over (2.5)",
-      "odds": "1.25",
-      "confidence": 72,
-      "analysis": "Benfica have won all five recent home games with a 14-2 goal record and are 1.12 to win.",
-      "id": "s8",
-      "result": {
-        "status": "won",
-        "final_score": "6-1",
-        "note": "Seven goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "Bayer Leverkusen",
-      "away_team": "Besiktas",
-      "kickoff_local": "20:00",
-      "market": "Total",
-      "pick": "Over (2.5)",
-      "odds": "1.40",
-      "confidence": 68,
-      "analysis": "Both sides are scoring freely (15 and 16 goals in five). Besiktas miss Vlahovic but just beat Samsunspor 6-2.",
-      "id": "s9",
-      "result": {
-        "status": "won",
-        "final_score": "4-0",
-        "note": "Four goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Europa League",
-      "home_team": "Real Sociedad",
-      "away_team": "Torreense",
-      "kickoff_local": "20:00",
-      "market": "Total",
-      "pick": "Over (2.5)",
-      "odds": "1.33",
-      "confidence": 68,
-      "analysis": "Real Sociedad have conceded 16 in five straight defeats, and Torreense games are also open. The home side are still 1.20 favourites.",
-      "id": "s10",
-      "result": {
-        "status": "won",
-        "final_score": "3-2",
-        "note": "Five goals in the game."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Conference League",
-      "home_team": "Brighton",
-      "away_team": "Monaco",
-      "kickoff_local": "20:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.17",
-      "confidence": 68,
-      "analysis": "Monaco average two goals a game in a five-match unbeaten run. Brighton won 4-0 in their last Conference League home game.",
-      "id": "s11",
+      "analysis": "Al Hilal are unbeaten in five with 2.6 points a game. Bookmakers price Al Hilal -1 at just 1.28.",
+      "id": "s2",
       "result": {
         "status": "won",
         "final_score": "2-2",
-        "note": "Four goals in the game."
+        "note": "Al Hilal drew 2-2, four goals."
       }
     },
     {
       "sport": "soccer",
-      "league": "Conference League",
-      "home_team": "Hearts",
-      "away_team": "Borac Banja Luka",
-      "kickoff_local": "20:00",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
+      "league": "Saudi Pro League",
+      "home_team": "Al Ittihad",
+      "away_team": "Al Ahli",
+      "kickoff_local": "17:30",
+      "market": "At least one team will score",
+      "pick": "Over (1.5) - Yes",
       "odds": "1.25",
       "confidence": 74,
-      "analysis": "Hearts have scored 22 in their last five and are 1.44 to win. Borac have conceded in four of their last five.",
-      "id": "s12",
+      "analysis": "Jeddah derby with Al Ahli winning four of their last five. Over 3.5 goals is 2.20 and a 3-1 away win is the forecast.",
+      "id": "s3",
       "result": {
         "status": "lost",
-        "final_score": "1-0",
-        "note": "Hearts won but only one goal was scored."
+        "final_score": "1-1",
+        "note": "Neither side scored twice."
       }
     },
     {
       "sport": "soccer",
-      "league": "Conference League",
-      "home_team": "Sint-Truiden",
-      "away_team": "Ajax",
-      "kickoff_local": "20:00",
+      "league": "Bundesliga",
+      "home_team": "Hamburger SV",
+      "away_team": "Schalke 04",
+      "kickoff_local": "19:30",
       "market": "Total",
       "pick": "Over (1.5)",
-      "odds": "1.17",
-      "confidence": 74,
-      "analysis": "Ajax have scored 17 in five and Sint-Truiden's last five games produced 20 goals. Both teams to score is 1.50.",
-      "id": "s13",
+      "odds": "1.27",
+      "confidence": 72,
+      "analysis": "Schalke have lost four of five and concede 2.6 goals a game. Over 2.5 is around 1.70.",
+      "id": "s4",
       "result": {
         "status": "won",
-        "final_score": "2-0",
-        "note": "Two goals, over 1.5 landed."
+        "final_score": "1-3",
+        "note": "Four goals in Schalke's 3-1 away win."
       }
     },
     {
       "sport": "soccer",
-      "league": "League One",
-      "home_team": "Leicester City",
-      "away_team": "Sheffield Wednesday",
+      "league": "Serie A",
+      "home_team": "Udinese",
+      "away_team": "Frosinone",
+      "kickoff_local": "19:45",
+      "market": "At least one team will score",
+      "pick": "Over (1.5) - Yes",
+      "odds": "1.30",
+      "confidence": 72,
+      "analysis": "Udinese have conceded 26 in 13 games and Frosinone have scored 28. Over 2.5 is 1.48 and both teams to score 1.40.",
+      "id": "s5",
+      "result": {
+        "status": "won",
+        "final_score": "2-3",
+        "note": "Both sides scored 2+."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Ligue 1",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "kickoff_local": "19:45",
+      "market": "Away result + total",
+      "pick": "2X And TU (3.5)",
+      "odds": "1.50",
+      "confidence": 66,
+      "analysis": "Auxerre are winless in five and score just 0.6 goals a game. Toulouse or draw is 1.25 and only one of the last four meetings had over 2.5 goals.",
+      "id": "s6",
+      "result": {
+        "status": "won",
+        "final_score": "1-1",
+        "note": "Toulouse drew, two goals."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Belgian Pro League",
+      "home_team": "Genk",
+      "away_team": "OH Leuven",
+      "kickoff_local": "19:45",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.40",
+      "confidence": 72,
+      "analysis": "Genk have taken 2.6 points a game at home and are 1.57 to win. Their last game ended 3-3 and over 1.5 is 1.17.",
+      "id": "s7",
+      "result": {
+        "status": "lost",
+        "final_score": "0-2",
+        "note": "Genk lost at home."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "La Liga",
+      "home_team": "Elche",
+      "away_team": "Sevilla",
       "kickoff_local": "20:00",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.38",
-      "confidence": 70,
-      "analysis": "Leicester are 1.73 favourites with three wins in five. Over 1.5 is 1.14 and 1X is 1.22.",
-      "id": "s14",
+      "market": "Away result + total",
+      "pick": "2X And TO (1.5)",
+      "odds": "1.55",
+      "confidence": 67,
+      "analysis": "Elche have lost four of their last five while Sevilla are unbeaten in five. Sevilla or draw is 1.25.",
+      "id": "s8",
       "result": {
-        "status": "won",
-        "final_score": "2-0",
-        "note": "Leicester won with two goals."
+        "status": "lost",
+        "final_score": "0-0",
+        "note": "Goalless draw."
       }
     },
     {
       "sport": "soccer",
-      "league": "Copa Chile",
-      "home_team": "Colo Colo",
-      "away_team": "O'Higgins",
-      "kickoff_local": "21:00",
-      "market": "Home result + total",
-      "pick": "1X And TO (1.5)",
-      "odds": "1.35",
-      "confidence": 70,
-      "analysis": "Colo Colo won 5-2 away in the first meeting last week and average 2.4 goals. O'Higgins concede 2.4 a game.",
-      "id": "s15",
+      "league": "Championship",
+      "home_team": "Bolton Wanderers",
+      "away_team": "Wrexham",
+      "kickoff_local": "20:00",
+      "market": "Total",
+      "pick": "Under (3.5)",
+      "odds": "1.30",
+      "confidence": 72,
+      "analysis": "Wrexham are unbeaten in five and concede just 0.4 goals a game. Over 2.5 is out at 1.83.",
+      "id": "s9",
       "result": {
         "status": "won",
-        "final_score": "3-0",
-        "note": "Colo Colo won with three goals."
+        "final_score": "1-0",
+        "note": "Only one goal."
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "home_team": "Academico Viseu",
+      "away_team": "Arouca",
+      "kickoff_local": "20:15",
+      "market": "Total",
+      "pick": "Under (3.5)",
+      "odds": "1.25",
+      "confidence": 74,
+      "analysis": "Two struggling sides with one win each in five. Under 2.5 is the favourite at 1.75-1.82.",
+      "id": "s10",
+      "result": {
+        "status": "won",
+        "final_score": "1-1",
+        "note": "Two goals."
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Washington Wizards",
-      "away_team": "Indiana Pacers",
-      "kickoff_local": "00:00",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Boston Celtics",
+      "kickoff_local": "01:00",
       "market": "Moneyline",
-      "pick": "Indiana Pacers",
-      "odds": "1.49",
-      "confidence": 66,
-      "analysis": "Indiana have won three straight with high scoring, while Washington are 3-7 at home and missing four players.",
+      "pick": "San Antonio Spurs",
+      "odds": "1.69",
+      "confidence": 62,
+      "analysis": "NBA Cup final in Indianapolis. Wembanyama has scored 40 and 35 in the knockout games and the Spurs are 20-5; Harper is day to day.",
       "id": "n1",
       "result": {
         "status": "lost",
-        "final_score": "106-105",
-        "note": "Wizards edged it by one point."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Charlotte Hornets",
-      "away_team": "New York Knicks",
-      "kickoff_local": "00:00",
-      "market": "Moneyline",
-      "pick": "New York Knicks",
-      "odds": "1.56",
-      "confidence": 64,
-      "analysis": "The Knicks are -178 favourites and models give them about a 67% chance of winning in Charlotte.",
-      "id": "n2",
-      "result": {
-        "status": "won",
-        "final_score": "103-114",
-        "note": "Knicks won by 11."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Orlando Magic",
-      "away_team": "Chicago Bulls",
-      "kickoff_local": "00:00",
-      "market": "Moneyline",
-      "pick": "Orlando Magic",
-      "odds": "1.30",
-      "confidence": 66,
-      "analysis": "Orlando are on a four-game winning streak and -334 favourites. Chicago have lost two straight and are without Caleb Wilson.",
-      "id": "n3",
-      "result": {
-        "status": "lost",
-        "final_score": "101-106",
-        "note": "Bulls won in Orlando."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "Toronto Raptors",
-      "kickoff_local": "01:00",
-      "market": "Moneyline",
-      "pick": "Toronto Raptors",
-      "odds": "1.36",
-      "confidence": 68,
-      "analysis": "Milwaukee are 5-19 and without Myles Turner. Toronto are -277 even with Leonard and Barrett out.",
-      "id": "n4",
-      "result": {
-        "status": "won",
-        "final_score": "119-130",
-        "note": "Raptors won by 11."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Phoenix Suns",
-      "away_team": "Oklahoma City Thunder",
-      "kickoff_local": "02:00",
-      "market": "Moneyline",
-      "pick": "Oklahoma City Thunder",
-      "odds": "1.65",
-      "confidence": 58,
-      "analysis": "OKC are -154 favourites in Phoenix, where the 10-12 Suns have been inconsistent.",
-      "id": "n5",
-      "result": {
-        "status": "won",
-        "final_score": "104-123",
-        "note": "Thunder won by 19."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "LA Clippers",
-      "away_team": "Houston Rockets",
-      "kickoff_local": "03:30",
-      "market": "Moneyline",
-      "pick": "Houston Rockets",
-      "odds": "1.27",
-      "confidence": 72,
-      "analysis": "Houston are -364 favourites and 9.5-point road favourites against the Clippers.",
-      "id": "n6",
-      "result": {
-        "status": "won",
-        "final_score": "104-119",
-        "note": "Rockets won by 15."
+        "final_score": "84-94",
+        "note": "Celtics won the NBA Cup final."
       }
     }
   ],
   "summary": {
-    "won": 16,
-    "lost": 5,
+    "won": 7,
+    "lost": 4,
     "void": 0,
     "pending": 0,
-    "total": 21,
-    "win_rate": 76
+    "total": 11,
+    "win_rate": 64
   },
   "vip": {
     "legs": [
       {
         "sport": "soccer",
-        "league": "Europa League",
-        "home_team": "Hapoel Beer Sheva",
-        "away_team": "Juventus",
-        "kickoff_local": "17:45",
+        "league": "Saudi Pro League",
+        "home_team": "Al Kholood",
+        "away_team": "Al Hilal",
+        "kickoff_local": "14:50",
         "market": "Away result + total",
         "pick": "2X And TO (1.5)",
         "odds": "1.20",
         "confidence": 78,
-        "analysis": "Juventus are in strong scoring form and 1.25 to win.",
+        "analysis": "Al Hilal are unbeaten in five with 2.6 points a game. Bookmakers price Al Hilal -1 at just 1.28.",
         "id": "v1",
         "result": {
           "status": "won",
-          "final_score": "1-5",
-          "note": "Juventus won with six goals in the game."
+          "final_score": "2-2",
+          "note": "Al Hilal drew 2-2, four goals."
         }
       },
       {
         "sport": "soccer",
-        "league": "Europa League",
-        "home_team": "AZ Alkmaar",
-        "away_team": "Sturm Graz",
-        "kickoff_local": "17:45",
+        "league": "Belgian Pro League",
+        "home_team": "Genk",
+        "away_team": "OH Leuven",
+        "kickoff_local": "19:45",
         "market": "Home result + total",
         "pick": "1X And TO (1.5)",
-        "odds": "1.25",
-        "confidence": 74,
-        "analysis": "AZ score freely at home against a Sturm side with four defeats in five.",
+        "odds": "1.40",
+        "confidence": 72,
+        "analysis": "Genk have taken 2.6 points a game at home and are 1.57 to win. Their last game ended 3-3 and over 1.5 is 1.17.",
         "id": "v2",
         "result": {
           "status": "lost",
-          "final_score": "1-0",
-          "note": "AZ won but only one goal was scored."
+          "final_score": "0-2",
+          "note": "Genk lost at home."
         }
       },
       {
         "sport": "soccer",
-        "league": "Conference League",
-        "home_team": "Riga",
-        "away_team": "Atalanta",
-        "kickoff_local": "17:45",
-        "market": "Away result + total",
-        "pick": "2X And TO (1.5)",
-        "odds": "1.30",
-        "confidence": 72,
-        "analysis": "Atalanta are unbeaten in five and average 2.4 goals.",
+        "league": "Primeira Liga",
+        "home_team": "Academico Viseu",
+        "away_team": "Arouca",
+        "kickoff_local": "20:15",
+        "market": "Total",
+        "pick": "Under (3.5)",
+        "odds": "1.25",
+        "confidence": 74,
+        "analysis": "Two struggling sides with one win each in five. Under 2.5 is the favourite at 1.75-1.82.",
         "id": "v3",
         "result": {
           "status": "won",
-          "final_score": "1-6",
-          "note": "Atalanta won easily with seven goals."
+          "final_score": "1-1",
+          "note": "Two goals."
         }
       },
       {
         "sport": "soccer",
-        "league": "League One",
-        "home_team": "Leicester City",
-        "away_team": "Sheffield Wednesday",
-        "kickoff_local": "20:00",
-        "market": "Home result + total",
-        "pick": "1X And TO (1.5)",
-        "odds": "1.38",
-        "confidence": 70,
-        "analysis": "Leicester are strong favourites and Over 1.5 is 1.14.",
+        "league": "Saudi Pro League",
+        "home_team": "Al Ittihad",
+        "away_team": "Al Ahli",
+        "kickoff_local": "17:30",
+        "market": "At least one team will score",
+        "pick": "Over (1.5) - Yes",
+        "odds": "1.25",
+        "confidence": 74,
+        "analysis": "Jeddah derby with Al Ahli winning four of their last five. Over 3.5 goals is 2.20 and a 3-1 away win is the forecast.",
         "id": "v4",
         "result": {
-          "status": "won",
-          "final_score": "2-0",
-          "note": "Leicester won with two goals."
+          "status": "lost",
+          "final_score": "1-1",
+          "note": "Neither side scored twice."
         }
       },
       {
         "sport": "nba",
         "league": "NBA",
-        "home_team": "Washington Wizards",
-        "away_team": "Indiana Pacers",
-        "kickoff_local": "00:00",
+        "home_team": "San Antonio Spurs",
+        "away_team": "Boston Celtics",
+        "kickoff_local": "01:00",
         "market": "Moneyline",
-        "pick": "Indiana Pacers",
-        "odds": "1.49",
-        "confidence": 66,
-        "analysis": "Indiana are on a three-game winning streak against a short-handed Wizards side.",
+        "pick": "San Antonio Spurs",
+        "odds": "1.69",
+        "confidence": 62,
+        "analysis": "NBA Cup final in Indianapolis. Wembanyama has scored 40 and 35 in the knockout games and the Spurs are 20-5; Harper is day to day.",
         "id": "v5",
         "result": {
           "status": "lost",
-          "final_score": "106-105",
-          "note": "Wizards edged it by one point."
+          "final_score": "84-94",
+          "note": "Celtics won 94-84."
         }
       },
       {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "LA Clippers",
-        "away_team": "Houston Rockets",
-        "kickoff_local": "03:30",
-        "market": "Moneyline",
-        "pick": "Houston Rockets",
-        "odds": "1.27",
-        "confidence": 72,
-        "analysis": "Houston are -364 favourites on the road.",
+        "sport": "soccer",
+        "league": "Saudi Pro League",
+        "home_team": "Al Qadsiah",
+        "away_team": "Al Fateh",
+        "kickoff_local": "11:40",
+        "market": "Home result + total",
+        "pick": "W1 And TO (1.5)",
+        "odds": "1.30",
+        "confidence": 74,
+        "analysis": "Al Qadsiah have won four of their last five and Al Fateh have lost four of five. Over 2.5 goals is only 1.20.",
         "id": "v6",
         "result": {
           "status": "won",
-          "final_score": "104-119",
-          "note": "Rockets won by 15."
+          "final_score": "2-1",
+          "note": "Al Qadsiah won 2-1."
         }
       }
     ],
-    "total_odds": 5.09,
+    "total_odds": 5.77,
     "status": "lost"
   }
 }
