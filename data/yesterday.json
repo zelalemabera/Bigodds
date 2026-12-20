@@ -1,488 +1,416 @@
 {
-  "date": "2026-12-18",
-  "graded_at": "2026-12-19T05:56:21.031Z",
+  "date": "2026-12-19",
+  "graded_at": "2026-12-20T05:56:18.968Z",
   "picks": [
     {
       "sport": "soccer",
-      "league": "Bundesliga",
-      "home_team": "Bayern Munich",
-      "away_team": "Werder Bremen",
-      "kickoff_local": "19:30",
+      "league": "Premier League",
+      "home_team": "Brentford",
+      "away_team": "Newcastle United",
+      "kickoff_local": "12:30",
       "market": "Home result + total",
-      "pick": "W1 And TO (1.5)",
-      "odds": "1.42",
-      "confidence": 70,
-      "analysis": "Bayern are around 1.33 to win despite Kane and Kimmich missing. Werder have lost their last two league games, conceding five.",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.45",
+      "confidence": 63,
+      "analysis": "Brentford are unbeaten in five and sit fifth, and are 1.25 to avoid defeat. Over 2.5 is 1.62 and the last meeting finished 3-2.",
       "id": "s1",
       "result": {
-        "status": "won",
-        "final_score": "2-0",
-        "note": "Bayern won 2-0, two goals"
+        "status": "lost",
+        "final_score": "1-4",
+        "note": "Newcastle won away"
       }
     },
     {
       "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Lecce",
-      "away_team": "Inter Milan",
-      "kickoff_local": "19:45",
-      "market": "Away result + total",
-      "pick": "2X And TO (1.5)",
-      "odds": "1.27",
-      "confidence": 77,
-      "analysis": "Inter are 1.29 favourites away at Lecce. Lecce rarely keep Inter quiet, so two or more goals with Inter avoiding defeat looks solid.",
+      "league": "Premier League",
+      "home_team": "Manchester City",
+      "away_team": "Hull City",
+      "kickoff_local": "15:00",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.30",
+      "confidence": 74,
+      "analysis": "City are 1.22 to win and average 2.4 goals a game. Hull are in good form but face a big step up at the Etihad.",
       "id": "s2",
       "result": {
         "status": "won",
-        "final_score": "1-5",
-        "note": "Inter won 5-1 away"
+        "final_score": "2-1",
+        "note": "City won and 3 goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Serie A",
-      "home_team": "Frosinone",
-      "away_team": "Lazio",
+      "league": "Premier League",
+      "home_team": "Liverpool",
+      "away_team": "Tottenham Hotspur",
       "kickoff_local": "17:30",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.28",
-      "confidence": 75,
-      "analysis": "Lazio have won 8 of their last 10 league games and Frosinone scored three at Udinese. The last meeting finished 3-2.",
+      "market": "Home result + total",
+      "pick": "1X And TO (1.5)",
+      "odds": "1.45",
+      "confidence": 62,
+      "analysis": "Liverpool are 1.25 to avoid defeat at Anfield. Spurs are without Simons, Odobert and Mudryk, and BTTS is priced at 1.60.",
       "id": "s3",
       "result": {
         "status": "won",
-        "final_score": "2-6",
-        "note": "Eight goals"
+        "final_score": "2-1",
+        "note": "Liverpool won, Gakpo double"
       }
     },
     {
       "sport": "soccer",
-      "league": "Championship",
-      "home_team": "West Bromwich Albion",
-      "away_team": "Sheffield United",
-      "kickoff_local": "20:00",
+      "league": "Bundesliga",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "kickoff_local": "14:30",
       "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.33",
-      "confidence": 70,
-      "analysis": "West Brom are 1.86 favourites at home and Championship Friday games between these two have tended to be open.",
+      "pick": "Over (2.5)",
+      "odds": "1.22",
+      "confidence": 75,
+      "analysis": "Leverkusen average 3.2 goals a game and Frankfurt 2.4. Both concede around 1.4, so goals at both ends look likely.",
       "id": "s4",
       "result": {
         "status": "won",
-        "final_score": "2-0",
-        "note": "Two goals"
+        "final_score": "4-1",
+        "note": "5 goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Super Lig",
-      "home_team": "Kasimpasa",
-      "away_team": "Fenerbahce",
-      "kickoff_local": "17:00",
-      "market": "Away result + total",
-      "pick": "2X And TO (1.5)",
-      "odds": "1.35",
-      "confidence": 72,
-      "analysis": "Fenerbahce are 1.45 to win in Istanbul and Kasimpasa concede plenty at home. Expect goals with the visitors unbeaten.",
+      "league": "Bundesliga",
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "kickoff_local": "17:30",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.30",
+      "confidence": 69,
+      "analysis": "Leipzig have scored 36 in 13 games and BTTS is just 1.30. Dortmund are missing 11 players, including Kobel and Emre Can.",
       "id": "s5",
       "result": {
         "status": "lost",
-        "final_score": "0-0",
-        "note": "Goalless draw, no total over 1.5"
+        "final_score": "2-0",
+        "note": "Only 2 goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Super Lig",
-      "home_team": "Amed SK",
-      "away_team": "Goztepe",
-      "kickoff_local": "17:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.33",
-      "confidence": 67,
-      "analysis": "A close game in the market (2.10 / 3.40 / 3.00) between two sides who both create chances. Two goals is the safer angle.",
+      "league": "La Liga",
+      "home_team": "Barcelona",
+      "away_team": "Real Sociedad",
+      "kickoff_local": "20:00",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.18",
+      "confidence": 80,
+      "analysis": "Barcelona have won five in a row and score 3.4 a game. They are 1.12 to win and Over 2.5 is 1.13 despite missing Yamal and Pedri.",
       "id": "s6",
       "result": {
         "status": "won",
         "final_score": "3-0",
-        "note": "Three goals"
+        "note": "Barcelona won, 3 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Serie A",
+      "home_team": "AC Milan",
+      "away_team": "Como",
+      "kickoff_local": "17:00",
+      "market": "Total",
+      "pick": "Under (3.5)",
+      "odds": "1.35",
+      "confidence": 70,
+      "analysis": "Milan concede only 0.6 a game and Como's games average two goals. Both sides have key attackers missing, including Kean.",
+      "id": "s7",
+      "result": {
+        "status": "won",
+        "final_score": "1-1",
+        "note": "2 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Serie A",
+      "home_team": "Roma",
+      "away_team": "Juventus",
+      "kickoff_local": "19:45",
+      "market": "Total",
+      "pick": "Under (3.5)",
+      "odds": "1.33",
+      "confidence": 70,
+      "analysis": "A tight big game with Roma scoring 1.4 and conceding 1.0 a game. Under 2.5 is 2.17, so four or more goals looks unlikely.",
+      "id": "s8",
+      "result": {
+        "status": "won",
+        "final_score": "0-3",
+        "note": "3 goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Super Lig",
+      "home_team": "Galatasaray",
+      "away_team": "Alanyaspor",
+      "kickoff_local": "16:00",
+      "market": "Home result + total",
+      "pick": "W1 And TO (1.5)",
+      "odds": "1.32",
+      "confidence": 72,
+      "analysis": "The leaders have won seven straight home league games and the last seven meetings. Alanyaspor are winless in nine.",
+      "id": "s9",
+      "result": {
+        "status": "lost",
+        "final_score": "1-1",
+        "note": "Galatasaray drew"
       }
     },
     {
       "sport": "soccer",
       "league": "Eredivisie",
-      "home_team": "Telstar",
-      "away_team": "Willem II",
-      "kickoff_local": "19:00",
+      "home_team": "FC Utrecht",
+      "away_team": "Heerenveen",
+      "kickoff_local": "20:00",
       "market": "Total",
       "pick": "Under (3.5)",
-      "odds": "1.30",
-      "confidence": 70,
-      "analysis": "Willem II have scored and conceded only four in their last five. Telstar's attack has also gone quiet, scoring five in five.",
-      "id": "s7",
-      "result": {
-        "status": "won",
-        "final_score": "2-0",
-        "note": "Two goals, under 3.5"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Belgian Pro League",
-      "home_team": "Antwerp",
-      "away_team": "OH Leuven",
-      "kickoff_local": "19:45",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.30",
-      "confidence": 70,
-      "analysis": "Over 2.5 landed in four of Antwerp's last five, with both teams scoring in four. OH Leuven arrive in good form, scoring eight in five.",
-      "id": "s8",
-      "result": {
-        "status": "lost",
-        "final_score": "1-0",
-        "note": "Only one goal"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Coupe de France",
-      "home_team": "Nice",
-      "away_team": "Toulouse",
-      "kickoff_local": "17:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.33",
-      "confidence": 67,
-      "analysis": "An all-Ligue 1 cup tie that must produce a winner. Both sides have attacking quality and extra time adds to the goal chances.",
-      "id": "s9",
-      "result": {
-        "status": "won",
-        "final_score": "3-1",
-        "note": "Four goals"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Coupe de France",
-      "home_team": "Oberlauterbach",
-      "away_team": "Strasbourg",
-      "kickoff_local": "19:45",
-      "market": "Away result + total",
-      "pick": "W2 And TO (1.5)",
-      "odds": "1.22",
-      "confidence": 82,
-      "analysis": "Oberlauterbach play in the sixth tier (Regional 2). Strasbourg should win comfortably and score more than once.",
+      "odds": "1.68",
+      "confidence": 62,
+      "analysis": "Utrecht have tightened up at the back and Heerenveen have one of the best defences in the league. Under 3.5 is 1.68 at Bet365.",
       "id": "s10",
       "result": {
         "status": "won",
-        "final_score": "0-8",
-        "note": "Strasbourg won 8-0"
+        "final_score": "0-0",
+        "note": "No goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Coupe de France",
-      "home_team": "Pontarlier",
-      "away_team": "Saint-Etienne",
-      "kickoff_local": "20:00",
-      "market": "Away result + total",
-      "pick": "W2 And TO (1.5)",
-      "odds": "1.55",
-      "confidence": 66,
-      "analysis": "Pontarlier are in National 2, three levels below Saint-Etienne. The visitors should win, though the cup pitch can slow them down.",
+      "league": "Scottish Premiership",
+      "home_team": "Hibernian",
+      "away_team": "St Johnstone",
+      "kickoff_local": "15:00",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.25",
+      "confidence": 74,
+      "analysis": "St Johnstone have conceded 33 goals but scored seven at Dundee United. Over 2.5 is 4/6, so two goals looks a safe line.",
       "id": "s11",
       "result": {
         "status": "won",
-        "final_score": "1-2",
-        "note": "Saint-Etienne won 2-1"
+        "final_score": "2-2",
+        "note": "4 goals"
       }
     },
     {
       "sport": "soccer",
       "league": "Coupe de France",
-      "home_team": "Stade Bordelais",
-      "away_team": "Lorient",
-      "kickoff_local": "19:45",
+      "home_team": "Saint-Pierre Milizac",
+      "away_team": "Paris Saint-Germain",
+      "kickoff_local": "20:00",
       "market": "Away result + total",
-      "pick": "W2 And TO (1.5)",
-      "odds": "1.40",
-      "confidence": 72,
-      "analysis": "Stade Bordelais are a regional side up against Ligue 1 Lorient, who have kept two straight clean sheets.",
+      "pick": "W2 And TO (2.5)",
+      "odds": "1.30",
+      "confidence": 74,
+      "analysis": "PSG face an amateur side and are expected to win comfortably, with a 0-4 widely tipped. The artificial pitch is the only worry.",
       "id": "s12",
       "result": {
         "status": "won",
-        "final_score": "1-5",
-        "note": "Lorient won 5-1"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Saudi Pro League",
-      "home_team": "Al Taawoun",
-      "away_team": "Al Faisaly",
-      "kickoff_local": "14:45",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.22",
-      "confidence": 74,
-      "analysis": "Both sides score regularly and the market makes two goals about 82% likely.",
-      "id": "s13",
-      "result": {
-        "status": "won",
-        "final_score": "2-0",
-        "note": "Two goals"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Saudi Pro League",
-      "home_team": "Al Khaleej",
-      "away_team": "Al Diriyah",
-      "kickoff_local": "13:00",
-      "market": "Home result + total",
-      "pick": "1X And TU (3.5)",
-      "odds": "1.65",
-      "confidence": 62,
-      "analysis": "Al Khaleej are unbeaten in five at home and Al Diriyah have one win in their last five. 1X is priced at 1.50 and goals have been modest.",
-      "id": "s14",
-      "result": {
-        "status": "lost",
-        "final_score": "1-5",
-        "note": "Al Diriyah won 5-1"
+        "final_score": "0-6",
+        "note": "PSG won, 6 goals"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Boston Celtics",
-      "away_team": "Utah Jazz",
-      "kickoff_local": "00:30",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Portland Trail Blazers",
+      "kickoff_local": "23:00",
       "market": "Moneyline",
-      "pick": "Boston Celtics",
-      "odds": "1.14",
-      "confidence": 84,
-      "analysis": "Boston are 19-8 and 12.5-point favourites at home. Utah are 7-21 and on a three-game losing streak.",
+      "pick": "Portland Trail Blazers",
+      "odds": "1.56",
+      "confidence": 57,
+      "analysis": "Portland are -179 favourites. Charlotte are without Coby White and Kon Knueppel, though Portland also have a long injury list.",
       "id": "n1",
       "result": {
         "status": "won",
-        "final_score": "144-129",
-        "note": "Celtics won"
+        "final_score": "108-119",
+        "note": "Portland won in OT"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "San Antonio Spurs",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Orlando Magic",
+      "kickoff_local": "00:00",
+      "market": "Moneyline",
+      "pick": "Atlanta Hawks",
+      "odds": "1.58",
+      "confidence": 66,
+      "analysis": "Orlando are missing their top two scorers, Franz Wagner and Paolo Banchero. Atlanta are -172 at home.",
+      "id": "n2",
+      "result": {
+        "status": "won",
+        "final_score": "99-91",
+        "note": "Atlanta won"
+      }
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Dallas Mavericks",
       "away_team": "Chicago Bulls",
       "kickoff_local": "01:00",
       "market": "Moneyline",
-      "pick": "San Antonio Spurs",
-      "odds": "1.15",
-      "confidence": 82,
-      "analysis": "San Antonio are 23-5 and 11-3 at home, favoured by 13.5 even without Fox and Keldon Johnson.",
-      "id": "n2",
-      "result": {
-        "status": "lost",
-        "final_score": "107-111",
-        "note": "Bulls upset Spurs"
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Washington Wizards",
-      "away_team": "New York Knicks",
-      "kickoff_local": "00:00",
-      "market": "Moneyline",
-      "pick": "New York Knicks",
-      "odds": "1.39",
-      "confidence": 70,
-      "analysis": "New York are 7.5-point road favourites. Washington are missing three rotation players.",
+      "pick": "Dallas Mavericks",
+      "odds": "1.38",
+      "confidence": 64,
+      "analysis": "Dallas are -260 favourites at home. Chicago are coming off a big upset win in San Antonio the night before.",
       "id": "n3",
       "result": {
-        "status": "lost",
-        "final_score": "108-105",
-        "note": "Wizards beat Knicks"
+        "status": "won",
+        "final_score": "128-107",
+        "note": "Dallas won"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Miami Heat",
-      "away_team": "LA Clippers",
-      "kickoff_local": "01:00",
-      "market": "Moneyline",
-      "pick": "Miami Heat",
-      "odds": "1.27",
-      "confidence": 74,
-      "analysis": "Miami are 7-3 in their last ten while the Clippers are 1-9 and without Bradley Beal.",
+      "home_team": "Denver Nuggets",
+      "away_team": "Los Angeles Lakers",
+      "kickoff_local": "02:00",
+      "market": "Spread",
+      "pick": "Los Angeles Lakers +3.5",
+      "odds": "1.86",
+      "confidence": 58,
+      "analysis": "The Lakers won by 15 in Minnesota with Doncic scoring 42. Denver are still fitting in three new players after a trade.",
       "id": "n4",
       "result": {
         "status": "won",
-        "final_score": "117-106",
-        "note": "Heat won"
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "Phoenix Suns",
-      "kickoff_local": "01:00",
-      "market": "Moneyline",
-      "pick": "Phoenix Suns",
-      "odds": "1.41",
-      "confidence": 69,
-      "analysis": "Phoenix are 6.5-point favourites in Milwaukee. The Bucks are 5-23 and without Myles Turner.",
-      "id": "n5",
-      "result": {
-        "status": "won",
-        "final_score": "113-119",
-        "note": "Suns won in Milwaukee"
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Los Angeles Lakers",
-      "kickoff_local": "01:00",
-      "market": "Moneyline",
-      "pick": "Minnesota Timberwolves",
-      "odds": "1.80",
-      "confidence": 56,
-      "analysis": "Minnesota are small home favourites and Luka Doncic is questionable for the Lakers.",
-      "id": "n6",
-      "result": {
-        "status": "lost",
-        "final_score": "116-131",
-        "note": "Lakers won"
+        "final_score": "106-114",
+        "note": "Lakers won outright"
       }
     }
   ],
   "summary": {
-    "won": 14,
-    "lost": 6,
+    "won": 13,
+    "lost": 3,
     "void": 0,
     "pending": 0,
-    "total": 20,
-    "win_rate": 70
+    "total": 16,
+    "win_rate": 81
   },
   "vip": {
     "legs": [
       {
         "sport": "soccer",
-        "league": "Coupe de France",
-        "home_team": "Oberlauterbach",
-        "away_team": "Strasbourg",
-        "kickoff_local": "19:45",
-        "market": "Away result + total",
-        "pick": "W2 And TO (1.5)",
-        "odds": "1.22",
-        "confidence": 82,
-        "analysis": "Oberlauterbach play in the sixth tier (Regional 2). Strasbourg should win comfortably and score more than once.",
+        "league": "La Liga",
+        "home_team": "Barcelona",
+        "away_team": "Real Sociedad",
+        "kickoff_local": "20:00",
+        "market": "Home result + total",
+        "pick": "W1 And TO (1.5)",
+        "odds": "1.18",
+        "confidence": 80,
+        "analysis": "Barcelona have won five straight and score 3.4 a game.",
         "id": "v1",
         "result": {
           "status": "won",
-          "final_score": "0-8",
-          "note": "Strasbourg won 8-0"
-        }
-      },
-      {
-        "sport": "soccer",
-        "league": "Serie A",
-        "home_team": "Lecce",
-        "away_team": "Inter Milan",
-        "kickoff_local": "19:45",
-        "market": "Away result + total",
-        "pick": "2X And TO (1.5)",
-        "odds": "1.27",
-        "confidence": 77,
-        "analysis": "Inter are 1.29 favourites away at Lecce. Lecce rarely keep Inter quiet, so two or more goals with Inter avoiding defeat looks solid.",
-        "id": "v2",
-        "result": {
-          "status": "won",
-          "final_score": "1-5",
-          "note": "Inter won 5-1"
-        }
-      },
-      {
-        "sport": "soccer",
-        "league": "Serie A",
-        "home_team": "Frosinone",
-        "away_team": "Lazio",
-        "kickoff_local": "17:30",
-        "market": "Total",
-        "pick": "Over (1.5)",
-        "odds": "1.28",
-        "confidence": 75,
-        "analysis": "Lazio have won 8 of their last 10 league games and Frosinone scored three at Udinese. The last meeting finished 3-2.",
-        "id": "v3",
-        "result": {
-          "status": "won",
-          "final_score": "2-6",
-          "note": "Eight goals"
-        }
-      },
-      {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Washington Wizards",
-        "away_team": "New York Knicks",
-        "kickoff_local": "00:00",
-        "market": "Moneyline",
-        "pick": "New York Knicks",
-        "odds": "1.39",
-        "confidence": 70,
-        "analysis": "New York are 7.5-point road favourites. Washington are missing three rotation players.",
-        "id": "v4",
-        "result": {
-          "status": "lost",
-          "final_score": "108-105",
-          "note": "Knicks lost"
-        }
-      },
-      {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Milwaukee Bucks",
-        "away_team": "Phoenix Suns",
-        "kickoff_local": "01:00",
-        "market": "Moneyline",
-        "pick": "Phoenix Suns",
-        "odds": "1.41",
-        "confidence": 69,
-        "analysis": "Phoenix are 6.5-point favourites in Milwaukee. The Bucks are 5-23 and without Myles Turner.",
-        "id": "v5",
-        "result": {
-          "status": "won",
-          "final_score": "113-119",
-          "note": "Suns won"
+          "final_score": "3-0",
+          "note": "Barcelona won, 3 goals"
         }
       },
       {
         "sport": "soccer",
         "league": "Bundesliga",
-        "home_team": "Bayern Munich",
-        "away_team": "Werder Bremen",
-        "kickoff_local": "19:30",
+        "home_team": "Bayer Leverkusen",
+        "away_team": "Eintracht Frankfurt",
+        "kickoff_local": "14:30",
+        "market": "Total",
+        "pick": "Over (2.5)",
+        "odds": "1.22",
+        "confidence": 75,
+        "analysis": "Two of the Bundesliga's most attacking sides.",
+        "id": "v2",
+        "result": {
+          "status": "won",
+          "final_score": "4-1",
+          "note": "5 goals"
+        }
+      },
+      {
+        "sport": "soccer",
+        "league": "Premier League",
+        "home_team": "Manchester City",
+        "away_team": "Hull City",
+        "kickoff_local": "15:00",
         "market": "Home result + total",
         "pick": "W1 And TO (1.5)",
-        "odds": "1.42",
-        "confidence": 70,
-        "analysis": "Bayern are around 1.33 to win despite Kane and Kimmich missing. Werder have lost their last two league games, conceding five.",
+        "odds": "1.30",
+        "confidence": 74,
+        "analysis": "City are big favourites at home to a promoted side.",
+        "id": "v3",
+        "result": {
+          "status": "won",
+          "final_score": "2-1",
+          "note": "City won and 3 goals"
+        }
+      },
+      {
+        "sport": "soccer",
+        "league": "Scottish Premiership",
+        "home_team": "Hibernian",
+        "away_team": "St Johnstone",
+        "kickoff_local": "15:00",
+        "market": "Total",
+        "pick": "Over (1.5)",
+        "odds": "1.25",
+        "confidence": 74,
+        "analysis": "St Johnstone have conceded 33 league goals.",
+        "id": "v4",
+        "result": {
+          "status": "won",
+          "final_score": "2-2",
+          "note": "4 goals"
+        }
+      },
+      {
+        "sport": "nba",
+        "league": "NBA",
+        "home_team": "Dallas Mavericks",
+        "away_team": "Chicago Bulls",
+        "kickoff_local": "01:00",
+        "market": "Moneyline",
+        "pick": "Dallas Mavericks",
+        "odds": "1.38",
+        "confidence": 64,
+        "analysis": "Dallas at home against a Bulls side on a back-to-back.",
+        "id": "v5",
+        "result": {
+          "status": "won",
+          "final_score": "128-107",
+          "note": "Dallas won"
+        }
+      },
+      {
+        "sport": "nba",
+        "league": "NBA",
+        "home_team": "Atlanta Hawks",
+        "away_team": "Orlando Magic",
+        "kickoff_local": "00:00",
+        "market": "Moneyline",
+        "pick": "Atlanta Hawks",
+        "odds": "1.58",
+        "confidence": 66,
+        "analysis": "Orlando are without Wagner and Banchero.",
         "id": "v6",
         "result": {
           "status": "won",
-          "final_score": "2-0",
-          "note": "Bayern won 2-0"
+          "final_score": "99-91",
+          "note": "Atlanta won"
         }
       }
     ],
-    "total_odds": 5.52,
-    "status": "lost"
+    "total_odds": 5.1,
+    "status": "won"
   }
 }
