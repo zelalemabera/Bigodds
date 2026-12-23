@@ -303,19 +303,19 @@
       "analysis": "Golden State are 10-2 at home and favourites despite several absences; Dallas are without Kyrie Irving and P.J. Washington.",
       "id": "n3",
       "result": {
-        "status": "pending",
-        "final_score": "",
-        "note": "Final score not confirmed at update time"
+        "status": "lost",
+        "final_score": "118-128",
+        "note": "Mavericks won away"
       }
     }
   ],
   "summary": {
     "won": 11,
-    "lost": 4,
+    "lost": 5,
     "void": 1,
-    "pending": 1,
+    "pending": 0,
     "total": 17,
-    "win_rate": 73
+    "win_rate": 69
   },
   "vip": {
     "legs": [
