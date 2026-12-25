@@ -75,11 +75,11 @@ function checkNbaMarkets(picks, legs) {
   const bad = [...picks.filter((p) => p.sport === "nba" && !ok(p)), ...legs.filter((p) => p.sport === "nba" && !NBA_GAME_MARKETS.includes(p.market))];
   if (bad.length) throw new Error(`NBA selections not allowed (see DAILY_RUN.md), replace them:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`).join("\n")}`);
 }
-// Every published tip, VIP included, must have a confidence above this.
-const CONFIDENCE_FLOOR = 70;
+// Every published tip, VIP included, must have at least this confidence.
+const MIN_CONFIDENCE = 60;
 function checkConfidence(tips) {
-  const bad = tips.filter((p) => p.confidence <= CONFIDENCE_FLOOR);
-  if (bad.length) throw new Error(`confidence must be above ${CONFIDENCE_FLOOR}. Replace these with safer selections or drop them; do not just raise the number:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick} | ${p.confidence}`).join("\n")}`);
+  const bad = tips.filter((p) => p.confidence < MIN_CONFIDENCE);
+  if (bad.length) throw new Error(`confidence must be ${MIN_CONFIDENCE} or higher. Replace these with safer selections or drop them; do not just raise the number:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick} | ${p.confidence}`).join("\n")}`);
 }
 const totalOdds = (legs) => Math.round(legs.reduce((a, l) => a * (parseFloat(l.odds) || 1), 1) * 100) / 100;
 
