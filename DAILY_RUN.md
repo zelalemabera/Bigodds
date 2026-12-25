@@ -9,11 +9,15 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
    tip: `won`, `lost`, `void` (postponed/cancelled, or a whole-number total line landed exactly) or `pending`
    (only if you truly cannot confirm the result). Settle combined selections like "1X And TO (1.5)" as won only
    if both parts are true. "At least one team will score Over (1.5) - Yes" wins if either team scored 2 or more.
+   A late NBA game (03:00 UK tip-off or later) may still be playing: mark it `pending`, then before ending the run
+   check once more about an hour later and correct that tip and the summary in `data/yesterday.json`.
    Write `data/results-raw.json`:
    `[{"id":"s1","status":"won","final_score":"2-1","note":"short reason"}, ...]` with one entry per listed id
    (including the VIP ids `v1`, `v2`, ...).
 
-3. **Today's tips.** Use web search to find real soccer matches and NBA games played on today's UK date.
+3. **Today's tips.** Use web search to find real soccer matches played on today's UK date, and NBA games that
+   tip off between 06:00 UK time today and 06:00 tomorrow (this includes tonight's games after midnight).
+   Do not tip NBA games from before 06:00 today: they are already over and the previous run covered them.
    Never invent a fixture; only use games you found in your searches.
    - Soccer: between 10 and 15 tips, spread across many leagues, not only the Premier League. Look at the Premier
      League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Scottish Premiership,
@@ -43,6 +47,7 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
      "analysis":"One or two sentences explaining the tip."}],
     "vip":[same shape as picks]}
    ```
+   For a game after midnight tonight, also add `"date":"YYYY-MM-DD"` (tomorrow's UK date) so the app shows the day.
    `sport` is `soccer` or `nba`; `kickoff_local` is HH:MM UK time; `odds` is decimal odds as a string;
    `confidence` is 0-100.
 
