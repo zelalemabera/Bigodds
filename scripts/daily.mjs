@@ -25,7 +25,7 @@ function start() {
   if (prev && prev.date === yesterday) {
     const all = [...(prev.picks || []), ...(prev.vip?.legs || [])];
     console.log(`\nGRADE THESE ${all.length} TIPS from ${yesterday} -> write data/results-raw.json:`);
-    for (const p of all) console.log(`${p.id} | ${p.sport} | ${p.league} | ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`);
+    for (const p of all) console.log(`${p.id} | ${p.sport}${p.date ? ` ${p.date} ${p.kickoff_local}` : ""} | ${p.league} | ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`);
   } else if (prev && prev.date === today) {
     console.log("\ndata/today.json is already for today. Nothing to grade. You may still regenerate today's tips.");
   } else {
@@ -37,7 +37,10 @@ function cleanPick(p) {
   const req = ["sport", "league", "home_team", "away_team", "kickoff_local", "market", "pick", "odds", "confidence", "analysis"];
   for (const k of req) if (p[k] === undefined || p[k] === null) throw new Error(`tip missing "${k}": ${JSON.stringify(p)}`);
   const sport = String(p.sport).toLowerCase() === "nba" ? "nba" : "soccer";
+  // Optional: only for late games after midnight tonight (tomorrow's UK date).
+  if (p.date !== undefined && ![ukDate(0), ukDate(1)].includes(p.date)) throw new Error(`tip has a bad "date": ${JSON.stringify(p)}`);
   return {
+    ...(p.date ? { date: p.date } : {}),
     sport, league: String(p.league), home_team: String(p.home_team), away_team: String(p.away_team),
     kickoff_local: String(p.kickoff_local), market: String(p.market), pick: String(p.pick),
     odds: String(p.odds), confidence: Math.max(0, Math.min(100, Math.round(Number(p.confidence) || 0))),
