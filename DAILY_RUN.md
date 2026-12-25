@@ -9,6 +9,9 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
    tip: `won`, `lost`, `void` (postponed/cancelled, or a whole-number total line landed exactly) or `pending`
    (only if you truly cannot confirm the result). Settle combined selections like "1X And TO (1.5)" as won only
    if both parts are true. "At least one team will score Over (1.5) - Yes" wins if either team scored 2 or more.
+   Player tips (e.g. "Player rebounds: Bam Adebayo Over 7.5 rebounds"): settle from the game's box score, overtime included.
+   If the player did not play at all, the tip is `void`. Put the game score in `final_score` and the player's number in
+   `note`, e.g. "Adebayo had 11 rebounds". If you cannot find the box score, mark it `pending`; never guess.
    A late NBA game (03:00 UK tip-off or later) may still be playing: mark it `pending`, then before ending the run
    check once more about an hour later and correct that tip and the summary in `data/yesterday.json`.
    Write `data/results-raw.json`:
@@ -24,7 +27,9 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
      Belgian Pro League, Turkish Super Lig, MLS, Brazil, Argentina, Saudi Pro League, UEFA Champions League /
      Europa League / Conference League and cups. Use at least 4 different leagues when that many are playing.
      If fewer than 10 matches are played, give a tip for every one you find.
-   - NBA: between 5 and 8 tips. If fewer than 5 NBA games are played, give a tip for every game. If none, none.
+   - NBA game tips: between 5 and 8. If fewer than 5 NBA games are played, give a tip for every game. If none, none.
+   - NBA player tips: 3 to 6 more, IN ADDITION to the game tips (they do not count towards the 5 to 8). At most 2 per
+     game, each on a different player. If only one game is played, 2 is enough. If none, none.
    - Soccer markets: use ONLY these five, always as a single selection. Never combine a match result or double chance
      with a total (no "1X And TO (1.5)", "W1 And TU (3.5)" etc.), and no handicap or Draw No Bet. Write "market" and
      "pick" exactly as shown; `finish` rejects anything else.
@@ -40,9 +45,16 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
      of the five markets and no more than 4 tips from any one market. Pick the market that best suits each match.
      Favour the safer lines: most soccer tips should have odds between about 1.15 and 1.70.
      Use the bookmaker odds you find for that exact selection.
-   - NBA markets: Moneyline, Spread, Total points (unchanged).
+   - NBA game markets: Moneyline, Spread, Total points.
+   - NBA player markets: "Player points", "Player rebounds", "Player assists", "Player threes" and
+     "Player points + rebounds + assists". Write the pick as "<full name> Over|Under <line> <stat>", with the line always
+     ending in .5 and the stat worded as in the market: "Bam Adebayo Over 7.5 rebounds". A bookmaker's "8+" is "Over 7.5".
+     `finish` rejects any other NBA selection.
+     Use a real line and odds published for today's game; never make up a line. Check the player's season average, his
+     last few games and today's injury report. Skip anyone listed out, doubtful or questionable.
+     Say the average or recent form in "analysis".
    - Base tips on form, injuries, head-to-head and bookmaker odds.
-   - VIP: 5 or 6 of your safest selections (soccer legs use the same five markets), mixing soccer and NBA when NBA games exist, every leg a different game.
+   - VIP: 5 or 6 of your safest selections (NBA legs use game markets only, no player tips; soccer legs use the same five markets), mixing soccer and NBA when NBA games exist, every leg a different game.
      The legs' decimal odds multiplied together must be about 5 (between 4.5 and 6.5).
    Write `data/today-raw.json`:
    ```json

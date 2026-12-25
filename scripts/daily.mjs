@@ -59,6 +59,22 @@ function checkSoccerMarkets(tips) {
   const bad = tips.filter((p) => p.sport === "soccer" && !SOCCER_PICKS[p.market]?.test(p.pick));
   if (bad.length) throw new Error(`soccer selections not allowed (see DAILY_RUN.md), replace them:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`).join("\n")}`);
 }
+// NBA tips are game markets, or player over/unders on a .5 line written as "Bam Adebayo Over 7.5 rebounds".
+const NBA_GAME_MARKETS = ["Moneyline", "Spread", "Total points"];
+const NBA_PLAYER_STATS = {
+  "Player points": "points", "Player rebounds": "rebounds", "Player assists": "assists", "Player threes": "threes",
+  "Player points + rebounds + assists": "points + rebounds + assists",
+};
+const isPlayerTip = (p) => p.sport === "nba" && Object.hasOwn(NBA_PLAYER_STATS, p.market);
+function validPlayerPick(p) {
+  const m = /^\S.* (?:Over|Under) \d+\.5 (.+)$/.exec(p.pick);
+  return !!m && m[1] === NBA_PLAYER_STATS[p.market];
+}
+function checkNbaMarkets(picks, legs) {
+  const ok = (p) => NBA_GAME_MARKETS.includes(p.market) || (isPlayerTip(p) && validPlayerPick(p));
+  const bad = [...picks.filter((p) => p.sport === "nba" && !ok(p)), ...legs.filter((p) => p.sport === "nba" && !NBA_GAME_MARKETS.includes(p.market))];
+  if (bad.length) throw new Error(`NBA selections not allowed (see DAILY_RUN.md), replace them:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`).join("\n")}`);
+}
 const totalOdds = (legs) => Math.round(legs.reduce((a, l) => a * (parseFloat(l.odds) || 1), 1) * 100) / 100;
 
 function finish() {
@@ -99,6 +115,8 @@ function finish() {
   const picks = (raw.picks || []).map(cleanPick).map((p) => ({ ...p, id: p.sport === "nba" ? `n${++n}` : `s${++s}` }));
   const legs = (raw.vip || raw.vip_legs || []).map(cleanPick).map((p) => ({ ...p, id: `v${++v}` }));
   checkSoccerMarkets([...picks, ...legs]);
+  checkNbaMarkets(picks, legs);
+  const players = picks.filter(isPlayerTip).length;
   const t = { date: today, timezone: TZ, generated_at: new Date().toISOString(), picks, vip: { legs, total_odds: totalOdds(legs) } };
 
   // 3) keep only the two files
@@ -107,13 +125,14 @@ function finish() {
   write("yesterday.json", y);
 
   const leagues = new Set(picks.filter((p) => p.sport === "soccer").map((p) => p.league));
-  console.log(`today.json: ${s} soccer tips (${leagues.size} leagues), ${n} NBA tips, VIP ${legs.length} legs @ ${t.vip.total_odds}`);
+  console.log(`today.json: ${s} soccer tips (${leagues.size} leagues), ${n - players} NBA game tips, ${players} NBA player tips, VIP ${legs.length} legs @ ${t.vip.total_odds}`);
   console.log(`yesterday.json: ${y.none ? "no tips to grade" : `${y.summary.won} won, ${y.summary.lost} lost, ${y.summary.pending} pending, VIP ${y.vip?.status ?? "-"}`}`);
   const markets = {};
   for (const p of picks) if (p.sport === "soccer") markets[p.market] = (markets[p.market] || 0) + 1;
   console.log(`soccer markets: ${Object.entries(markets).map(([m, c]) => `${m} ${c}`).join(", ") || "-"}`);
   if (s >= 10 && (Object.keys(markets).length < 4 || Math.max(...Object.values(markets)) > 4)) console.log("WARNING: soccer tips need a better mix of markets (see DAILY_RUN.md).");
   if (s < 10) console.log("WARNING: fewer than 10 soccer tips.");
+  if (n && !players) console.log("WARNING: there are NBA games but no player tips.");
   if (legs.length < 5) console.log("WARNING: VIP has fewer than 5 legs.");
   if (legs.length && (t.vip.total_odds < 4 || t.vip.total_odds > 7)) console.log("WARNING: VIP total odds are far from 5.");
 }
