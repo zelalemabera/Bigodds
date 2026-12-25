@@ -44,6 +44,15 @@ function cleanPick(p) {
     analysis: String(p.analysis),
   };
 }
+// Soccer tips are goals only: no match result (W1, 1X, W2, 2X), alone or combined with a total.
+const SOCCER_PICKS = {
+  "Total": /^(Over|Under) \(\d+(\.\d+)?\)$/,
+  "At least one team will score": /^Over \(\d+(\.\d+)?\) - (Yes|No)$/,
+};
+function checkSoccerMarkets(tips) {
+  const bad = tips.filter((p) => p.sport === "soccer" && !SOCCER_PICKS[p.market]?.test(p.pick));
+  if (bad.length) throw new Error(`soccer selections not allowed (see DAILY_RUN.md), replace them:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`).join("\n")}`);
+}
 const totalOdds = (legs) => Math.round(legs.reduce((a, l) => a * (parseFloat(l.odds) || 1), 1) * 100) / 100;
 
 function finish() {
@@ -83,6 +92,7 @@ function finish() {
   let s = 0, n = 0, v = 0;
   const picks = (raw.picks || []).map(cleanPick).map((p) => ({ ...p, id: p.sport === "nba" ? `n${++n}` : `s${++s}` }));
   const legs = (raw.vip || raw.vip_legs || []).map(cleanPick).map((p) => ({ ...p, id: `v${++v}` }));
+  checkSoccerMarkets([...picks, ...legs]);
   const t = { date: today, timezone: TZ, generated_at: new Date().toISOString(), picks, vip: { legs, total_odds: totalOdds(legs) } };
 
   // 3) keep only the two files
