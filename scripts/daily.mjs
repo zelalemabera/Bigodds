@@ -47,10 +47,13 @@ function cleanPick(p) {
     analysis: String(p.analysis),
   };
 }
-// Soccer tips are goals only: no match result (W1, 1X, W2, 2X), alone or combined with a total.
+// Allowed soccer selections, one market per tip: a match result is never combined with a total.
 const SOCCER_PICKS = {
+  "Match result": /^(W1 \(home win\)|W2 \(away win\))$/,
+  "Double chance": /^(1X \(home or draw\)|X2 \(away or draw\)|12 \(no draw\))$/,
+  "Both teams to score": /^(Yes|No)$/,
+  "At least one team will score": /^Over \([12]\.5\) - (Yes|No)$/,
   "Total": /^(Over|Under) \(\d+(\.\d+)?\)$/,
-  "At least one team will score": /^Over \(\d+(\.\d+)?\) - (Yes|No)$/,
 };
 function checkSoccerMarkets(tips) {
   const bad = tips.filter((p) => p.sport === "soccer" && !SOCCER_PICKS[p.market]?.test(p.pick));
@@ -106,6 +109,10 @@ function finish() {
   const leagues = new Set(picks.filter((p) => p.sport === "soccer").map((p) => p.league));
   console.log(`today.json: ${s} soccer tips (${leagues.size} leagues), ${n} NBA tips, VIP ${legs.length} legs @ ${t.vip.total_odds}`);
   console.log(`yesterday.json: ${y.none ? "no tips to grade" : `${y.summary.won} won, ${y.summary.lost} lost, ${y.summary.pending} pending, VIP ${y.vip?.status ?? "-"}`}`);
+  const markets = {};
+  for (const p of picks) if (p.sport === "soccer") markets[p.market] = (markets[p.market] || 0) + 1;
+  console.log(`soccer markets: ${Object.entries(markets).map(([m, c]) => `${m} ${c}`).join(", ") || "-"}`);
+  if (s >= 10 && (Object.keys(markets).length < 4 || Math.max(...Object.values(markets)) > 4)) console.log("WARNING: soccer tips need a better mix of markets (see DAILY_RUN.md).");
   if (s < 10) console.log("WARNING: fewer than 10 soccer tips.");
   if (legs.length < 5) console.log("WARNING: VIP has fewer than 5 legs.");
   if (legs.length && (t.vip.total_odds < 4 || t.vip.total_odds > 7)) console.log("WARNING: VIP total odds are far from 5.");
