@@ -25,20 +25,24 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
      Europa League / Conference League and cups. Use at least 4 different leagues when that many are playing.
      If fewer than 10 matches are played, give a tip for every one you find.
    - NBA: between 5 and 8 tips. If fewer than 5 NBA games are played, give a tip for every game. If none, none.
-   - Soccer markets: use ONLY these two kinds of selection. Every soccer tip is about goals only. Never tip a match
-     result, alone or combined with a total (no W1, W2, 1X, 2X/X2, 1X2, Double Chance, handicap or Draw No Bet,
-     and no "1X And TO (1.5)"), and no BTTS:
-     1. **At least one team will score** - "At least one team scores Over (1.5) - Yes/No" (lines 1.5, 2.5, 3.5,
-        4.5). Yes = at least one of the two teams scores more than the line on its own (1.5 means one team scores 2+).
-     2. **Total goals** - "Over (X)" or "Under (X)" with X = 0.5, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5.
-        On a whole-number line (2, 3, 4, 5) a total exactly equal to the line is "void" (stake returned).
-     Put the market name in "market" ("At least one team will score" or "Total") and the exact selection in "pick",
-     e.g. "Over (1.5) - Yes" or "Under (3.5)". `finish` rejects any other soccer selection.
+   - Soccer markets: use ONLY these five, always as a single selection. Never combine a match result or double chance
+     with a total (no "1X And TO (1.5)", "W1 And TU (3.5)" etc.), and no handicap or Draw No Bet. Write "market" and
+     "pick" exactly as shown; `finish` rejects anything else.
+     | market | pick | wins when |
+     |---|---|---|
+     | `Match result` | `W1 (home win)` or `W2 (away win)` | that team wins; a draw loses |
+     | `Double chance` | `1X (home or draw)`, `X2 (away or draw)` or `12 (no draw)` | either named outcome happens |
+     | `Both teams to score` | `Yes` or `No` | Yes: both teams score. No: at least one team does not |
+     | `At least one team will score` | `Over (1.5) - Yes`, `Over (1.5) - No`, `Over (2.5) - Yes` or `Over (2.5) - No` | Yes: one team alone scores more than the line (1.5 means 2+, 2.5 means 3+). No: neither does |
+     | `Total` | `Over (X)` or `Under (X)`, X = 0.5, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5 | total goals over/under X; exactly X on a whole number is "void" |
+
+     Mix the markets: do not make the list mostly over/under. When 10 or more matches are available, use at least four
+     of the five markets and no more than 4 tips from any one market. Pick the market that best suits each match.
      Favour the safer lines: most soccer tips should have odds between about 1.15 and 1.70.
      Use the bookmaker odds you find for that exact selection.
    - NBA markets: Moneyline, Spread, Total points (unchanged).
    - Base tips on form, injuries, head-to-head and bookmaker odds.
-   - VIP: 5 or 6 of your safest selections (soccer legs use the same two selection types), mixing soccer and NBA when NBA games exist, every leg a different game.
+   - VIP: 5 or 6 of your safest selections (soccer legs use the same five markets), mixing soccer and NBA when NBA games exist, every leg a different game.
      The legs' decimal odds multiplied together must be about 5 (between 4.5 and 6.5).
    Write `data/today-raw.json`:
    ```json
