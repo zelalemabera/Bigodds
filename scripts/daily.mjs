@@ -75,6 +75,12 @@ function checkNbaMarkets(picks, legs) {
   const bad = [...picks.filter((p) => p.sport === "nba" && !ok(p)), ...legs.filter((p) => p.sport === "nba" && !NBA_GAME_MARKETS.includes(p.market))];
   if (bad.length) throw new Error(`NBA selections not allowed (see DAILY_RUN.md), replace them:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick}`).join("\n")}`);
 }
+// Every published tip, VIP included, must have a confidence above this.
+const CONFIDENCE_FLOOR = 70;
+function checkConfidence(tips) {
+  const bad = tips.filter((p) => p.confidence <= CONFIDENCE_FLOOR);
+  if (bad.length) throw new Error(`confidence must be above ${CONFIDENCE_FLOOR}. Replace these with safer selections or drop them; do not just raise the number:\n${bad.map((p) => `  ${p.home_team} vs ${p.away_team} | ${p.market}: ${p.pick} | ${p.confidence}`).join("\n")}`);
+}
 const totalOdds = (legs) => Math.round(legs.reduce((a, l) => a * (parseFloat(l.odds) || 1), 1) * 100) / 100;
 
 function finish() {
@@ -116,6 +122,7 @@ function finish() {
   const legs = (raw.vip || raw.vip_legs || []).map(cleanPick).map((p) => ({ ...p, id: `v${++v}` }));
   checkSoccerMarkets([...picks, ...legs]);
   checkNbaMarkets(picks, legs);
+  checkConfidence([...picks, ...legs]);
   const players = picks.filter(isPlayerTip).length;
   const t = { date: today, timezone: TZ, generated_at: new Date().toISOString(), picks, vip: { legs, total_odds: totalOdds(legs) } };
 

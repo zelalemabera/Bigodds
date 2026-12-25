@@ -22,6 +22,14 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
    tip off between 06:00 UK time today and 06:00 tomorrow (this includes tonight's games after midnight).
    Do not tip NBA games from before 06:00 today: they are already over and the previous run covered them.
    Never invent a fixture; only use games you found in your searches.
+   - **Confidence: every tip must be above 70, so 71 or more.** This covers soccer, NBA game, NBA player and VIP tips, and
+     `finish` rejects anything lower. `confidence` is your honest estimate of the chance the tip wins. Never raise the
+     number to get a tip through: choose a safer selection or line, or another match, or leave the tip out.
+     Check the estimate against the odds: 1 divided by the decimal odds is roughly the bookmaker's chance (1.40 is 71%,
+     1.60 is 63%), so tips above 70 normally have odds of about 1.40 or shorter. For longer odds, say in "analysis" what
+     specific evidence makes the tip better than the price.
+     This rule comes before every tip count, market mix and VIP odds target, here or in the task's own message. Search
+     more leagues and lines to reach those targets first; if you still can't, publish fewer tips.
    - Soccer: between 10 and 15 tips, spread across many leagues, not only the Premier League. Look at the Premier
      League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Scottish Premiership,
      Belgian Pro League, Turkish Super Lig, MLS, Brazil, Argentina, Saudi Pro League, UEFA Champions League /
@@ -43,19 +51,22 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
 
      Mix the markets: do not make the list mostly over/under. When 10 or more matches are available, use at least four
      of the five markets and no more than 4 tips from any one market. Pick the market that best suits each match.
-     Favour the safer lines: most soccer tips should have odds between about 1.15 and 1.70.
+     Favour the safer lines: most soccer tips should have odds between about 1.15 and 1.40.
      Use the bookmaker odds you find for that exact selection.
-   - NBA game markets: Moneyline, Spread, Total points.
+   - NBA game markets: Moneyline, Spread, Total points. The main spread and total are close to 50/50, so use a clear
+     favourite's moneyline or a published alternate line (e.g. a bigger points start, or a lower total to go over).
    - NBA player markets: "Player points", "Player rebounds", "Player assists", "Player threes" and
      "Player points + rebounds + assists". Write the pick as "<full name> Over|Under <line> <stat>", with the line always
      ending in .5 and the stat worded as in the market: "Bam Adebayo Over 7.5 rebounds". A bookmaker's "8+" is "Over 7.5".
      `finish` rejects any other NBA selection.
+     The main line is usually close to 50/50, so look for a published lower alternate line ("15+ points" is "Over 14.5").
      Use a real line and odds published for today's game; never make up a line. Check the player's season average, his
      last few games and today's injury report. Skip anyone listed out, doubtful or questionable.
      Say the average or recent form in "analysis".
    - Base tips on form, injuries, head-to-head and bookmaker odds.
    - VIP: 5 or 6 of your safest selections (NBA legs use game markets only, no player tips; soccer legs use the same five markets), mixing soccer and NBA when NBA games exist, every leg a different game.
      The legs' decimal odds multiplied together must be about 5 (between 4.5 and 6.5).
+     Six legs at about 1.31 each, or five at about 1.38, get there with every leg above 70.
    Write `data/today-raw.json`:
    ```json
    {"picks":[{"sport":"soccer","league":"Serie A","home_team":"","away_team":"","kickoff_local":"19:45",
@@ -65,7 +76,7 @@ from the `main` branch of this repo. All dates and times are UK time (Europe/Lon
    ```
    For a game after midnight tonight, also add `"date":"YYYY-MM-DD"` (tomorrow's UK date) so the app shows the day.
    `sport` is `soccer` or `nba`; `kickoff_local` is HH:MM UK time; `odds` is decimal odds as a string;
-   `confidence` is 0-100.
+   `confidence` is a whole number from 71 to 100.
 
 4. Run `node scripts/daily.mjs finish`. It builds the two app files and deletes everything else in `data/`.
    Fix any error it prints and run it again. Check its summary line for warnings.

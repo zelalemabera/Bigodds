@@ -17,7 +17,8 @@ sample-data.js        demo data
 Once a day (5:47 AM UK time) a scheduled Claude run in your Claude account:
 1. looks up the final scores of yesterday's tips and the VIP slip, and marks each won / lost / void,
 2. researches today's games with web search: 10-15 soccer tips across many leagues, 5-8 NBA tips (every game if
-   fewer than 5), plus a VIP accumulator of 5-6 legs with total odds of about 5,
+   fewer than 5), plus a VIP accumulator of 5-6 legs with total odds of about 5. Every tip must have a confidence
+   above 70%, even if that means fewer tips that day,
 3. writes `data/today.json` and `data/yesterday.json`, deletes everything older, and pushes to `main`.
 
 The app downloads those two files from GitHub, so there is no server and no API key. The repo must be public.
