@@ -238,6 +238,73 @@
       "analysis": "Denver just beat the Lakers by 22, while Golden State are without Jimmy Butler and Moses Moody and Stephen Curry is questionable.",
       "date": "2026-12-26",
       "id": "n5"
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "New York Knicks",
+      "away_team": "San Antonio Spurs",
+      "kickoff_local": "17:00",
+      "market": "Player points",
+      "pick": "Victor Wembanyama Over 29.5 points",
+      "odds": "1.79",
+      "confidence": 57,
+      "analysis": "Wembanyama averages 31.6 points this season, and the Spurs are without De'Aaron Fox and Keldon Johnson.",
+      "id": "n6"
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Boston Celtics",
+      "away_team": "Miami Heat",
+      "kickoff_local": "19:30",
+      "market": "Player rebounds",
+      "pick": "Bam Adebayo Over 7.5 rebounds",
+      "odds": "1.53",
+      "confidence": 61,
+      "analysis": "Adebayo averages 8.6 rebounds and has had at least eight in five of his last eight games.",
+      "id": "n7"
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Philadelphia 76ers",
+      "kickoff_local": "22:00",
+      "market": "Player points",
+      "pick": "LeBron James Over 18.5 points",
+      "odds": "1.82",
+      "confidence": 53,
+      "analysis": "James averages about 19 points and should get more of the ball with Joel Embiid out. He is listed as probable.",
+      "id": "n8"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "kickoff_local": "01:00",
+      "market": "Player points",
+      "pick": "Shai Gilgeous-Alexander Over 29.5 points",
+      "odds": "1.59",
+      "confidence": 60,
+      "analysis": "Gilgeous-Alexander averages 30.6 points and carries more of the scoring with Holmgren and Jalen Williams out.",
+      "id": "n9"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "kickoff_local": "03:30",
+      "market": "Player assists",
+      "pick": "Jamal Murray Under 6.5 assists",
+      "odds": "2.07",
+      "confidence": 51,
+      "analysis": "Murray had five assists against the Clippers on Monday and seven against the Lakers on Wednesday, so this is a close call at a good price.",
+      "id": "n10"
     }
   ],
   "vip": {
