@@ -1,452 +1,398 @@
 {
-  "date": "2026-12-23",
-  "graded_at": "2026-12-24T05:55:13.213Z",
+  "date": "2026-12-24",
+  "graded_at": "2026-12-25T05:55:48.560Z",
   "picks": [
     {
       "sport": "soccer",
       "league": "Indonesia Super League",
-      "home_team": "Persib Bandung",
-      "away_team": "Bhayangkara",
-      "kickoff_local": "12:00",
+      "home_team": "Borneo Samarinda",
+      "away_team": "Arema FC",
+      "kickoff_local": "08:30",
       "market": "Total",
       "pick": "Over (2.5)",
-      "odds": "1.55",
-      "confidence": 63,
-      "analysis": "Persib are unbeaten at home in 27 matches and won 6-3 at Arema recently; Bhayangkara have not won away in their last 10.",
+      "odds": "1.62",
+      "confidence": 60,
+      "analysis": "Arema's matches are open: they score about 1.9 and concede about 2.2 a game, and lost 6-3 to Persib last time out.",
       "id": "s1",
       "result": {
-        "status": "lost",
-        "final_score": "0-0",
-        "note": "Persib were held to a goalless draw."
+        "status": "won",
+        "final_score": "4-0",
+        "note": "Four goals"
       }
     },
     {
       "sport": "soccer",
       "league": "Turkish Cup",
-      "home_team": "Sivasspor",
-      "away_team": "Samsunspor",
-      "kickoff_local": "12:00",
+      "home_team": "Gaziantep FK",
+      "away_team": "Balikesirspor",
+      "kickoff_local": "10:00",
       "market": "Total",
       "pick": "Over (2.5)",
-      "odds": "1.60",
-      "confidence": 57,
-      "analysis": "Sivasspor have lost eight league games in a row and conceded ten in their last five; top-flight Samsunspor have scored 11 in their last five.",
+      "odds": "1.25",
+      "confidence": 74,
+      "analysis": "Gaziantep beat lower-division sides 4-0 and 6-0 in earlier rounds, and Balikesirspor have been scoring regularly too.",
       "id": "s2",
       "result": {
-        "status": "lost",
-        "final_score": "0-2",
-        "note": "Only two goals; Samsunspor went through."
+        "status": "won",
+        "final_score": "5-0",
+        "note": "Five goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Thai League",
-      "home_team": "Uthai Thani",
-      "away_team": "Buriram United",
+      "league": "Turkish Cup",
+      "home_team": "Keciorengucu",
+      "away_team": "Kocaelispor",
       "kickoff_local": "12:00",
       "market": "Total",
       "pick": "Over (1.5)",
-      "odds": "1.20",
-      "confidence": 77,
-      "analysis": "Buriram have won five of their last six away games, while Uthai Thani have won only once at home this season; the market makes two or more goals very likely.",
+      "odds": "1.19",
+      "confidence": 78,
+      "analysis": "Kocaelispor are unbeaten in ten, and Keciorengucu have scored in their last five home games.",
       "id": "s3",
       "result": {
         "status": "won",
-        "final_score": "1-1",
-        "note": "Two goals were enough for over 1.5."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Malaysia Super League",
-      "home_team": "Johor Darul Ta'zim",
-      "away_team": "Selangor",
-      "kickoff_local": "12:15",
-      "market": "Total",
-      "pick": "Over (2.5)",
-      "odds": "1.33",
-      "confidence": 72,
-      "analysis": "Johor have won all nine of their league matches and Selangor have won seven of their last ten, so there should be goals in this one.",
-      "id": "s4",
-      "result": {
-        "status": "won",
-        "final_score": "4-0",
-        "note": "Four goals, all for Johor."
+        "final_score": "2-4",
+        "note": "Six goals"
       }
     },
     {
       "sport": "soccer",
       "league": "UAE Pro League",
-      "home_team": "Ajman",
-      "away_team": "Al Wasl",
-      "kickoff_local": "15:35",
+      "home_team": "Al Nasr Dubai",
+      "away_team": "Khor Fakkan",
+      "kickoff_local": "12:50",
       "market": "Total",
       "pick": "Over (2.5)",
-      "odds": "1.34",
-      "confidence": 71,
-      "analysis": "Al Wasl are clear away favourites and in good form; bookmakers strongly expect at least three goals.",
-      "id": "s5",
+      "odds": "1.47",
+      "confidence": 66,
+      "analysis": "Khor Fakkan's games average about four goals and their last one finished 5-4; the market favours at least three here.",
+      "id": "s4",
       "result": {
         "status": "won",
-        "final_score": "2-2",
-        "note": "Four goals after a late Ajman equaliser."
+        "final_score": "3-1",
+        "note": "Four goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Greek Cup",
-      "home_team": "PAOK",
-      "away_team": "AE Larissa",
-      "kickoff_local": "17:00",
+      "league": "Tunisian Ligue 1",
+      "home_team": "Olympique Beja",
+      "away_team": "CS Sfaxien",
+      "kickoff_local": "13:00",
       "market": "Total",
-      "pick": "Over (2.5)",
-      "odds": "1.45",
-      "confidence": 65,
-      "analysis": "PAOK are heavy home favourites against lower-division Larissa and drew 2-2 in their last cup tie.",
+      "pick": "Under (2.5)",
+      "odds": "1.46",
+      "confidence": 68,
+      "analysis": "Sfaxien are unbeaten in ten and concede only 0.6 a game, while Beja score just 0.8 on average.",
+      "id": "s5",
+      "result": {
+        "status": "lost",
+        "final_score": "2-3",
+        "note": "Five goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Iran Pro League",
+      "home_team": "Paykan",
+      "away_team": "Sepahan",
+      "kickoff_local": "13:00",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.36",
+      "confidence": 68,
+      "analysis": "Six of third-placed Sepahan's last seven matches had at least three goals, so two is a comfortable target.",
       "id": "s6",
       "result": {
-        "status": "won",
-        "final_score": "4-0",
-        "note": "PAOK scored four."
+        "status": "lost",
+        "final_score": "0-0",
+        "note": "Goalless draw"
       }
     },
     {
       "sport": "soccer",
       "league": "Turkish Cup",
-      "home_team": "Galatasaray",
-      "away_team": "Musspor",
-      "kickoff_local": "17:30",
+      "home_team": "Goztepe",
+      "away_team": "Corum FK",
+      "kickoff_local": "14:00",
       "market": "Total",
       "pick": "Over (2.5)",
-      "odds": "1.25",
-      "confidence": 76,
-      "analysis": "League leaders Galatasaray face a third-tier side; they recently played out 3-3 and 3-2 scorelines, and Musspor have been scoring freely too.",
+      "odds": "1.58",
+      "confidence": 62,
+      "analysis": "Corum have lost six league games in a row, conceding 19 goals, and Goztepe won their last cup tie 3-2.",
       "id": "s7",
-      "result": {
-        "status": "won",
-        "final_score": "7-0",
-        "note": "Galatasaray scored seven."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Greek Super League",
-      "home_team": "Olympiacos",
-      "away_team": "AEK Athens",
-      "kickoff_local": "18:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.35",
-      "confidence": 69,
-      "analysis": "Second hosts third: Olympiacos have scored 30 and AEK 34 in 14 league games each.",
-      "id": "s8",
-      "result": {
-        "status": "won",
-        "final_score": "1-1",
-        "note": "Two goals were enough for over 1.5."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Liga Portugal 2",
-      "home_team": "Portimonense",
-      "away_team": "Lusitania Lourosa",
-      "kickoff_local": "18:00",
-      "market": "Total",
-      "pick": "Under (2.5)",
-      "odds": "1.70",
-      "confidence": 60,
-      "analysis": "None of Portimonense's six home league games has gone over 2.5 goals, and only three of their 14 overall.",
-      "id": "s9",
-      "result": {
-        "status": "won",
-        "final_score": "1-0",
-        "note": "Only one goal, under 2.5."
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Scottish Championship",
-      "home_team": "Arbroath",
-      "away_team": "Inverness CT",
-      "kickoff_local": "19:30",
-      "market": "Total",
-      "pick": "Over (2.5)",
-      "odds": "1.73",
-      "confidence": 58,
-      "analysis": "Six of Arbroath's last eight matches and all of Inverness's last five have had at least three goals.",
-      "id": "s10",
       "result": {
         "status": "lost",
         "final_score": "0-1",
-        "note": "Only one goal, a late penalty for Inverness."
+        "note": "Only one goal"
       }
     },
     {
       "sport": "soccer",
-      "league": "Scottish League One",
-      "home_team": "Ross County",
-      "away_team": "Montrose",
-      "kickoff_local": "19:45",
+      "league": "Egyptian Premier League",
+      "home_team": "Al Ittihad Alexandria",
+      "away_team": "ZED FC",
+      "kickoff_local": "15:00",
       "market": "Total",
-      "pick": "Over (3.5)",
-      "odds": "1.75",
-      "confidence": 56,
-      "analysis": "Ross County have won seven league games in a row and are 1.10 to win; Montrose are winless in nine.",
+      "pick": "Under (2.5)",
+      "odds": "1.50",
+      "confidence": 65,
+      "analysis": "An evenly matched game: Al Ittihad have drawn three of their last five, and bookmakers expect few goals.",
+      "id": "s8",
+      "result": {
+        "status": "won",
+        "final_score": "2-0",
+        "note": "Two goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "UAE Pro League",
+      "home_team": "Al Sharjah",
+      "away_team": "Al Ain",
+      "kickoff_local": "15:35",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.17",
+      "confidence": 79,
+      "analysis": "Al Ain are away favourites against an in-form Al Sharjah, and bookmakers make two or more goals very likely.",
+      "id": "s9",
+      "result": {
+        "status": "won",
+        "final_score": "1-2",
+        "note": "Three goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Turkish Cup",
+      "home_team": "Trabzonspor",
+      "away_team": "Sebat Genclikspor",
+      "kickoff_local": "16:00",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.14",
+      "confidence": 78,
+      "analysis": "Trabzonspor are huge favourites at home, and third-tier Sebat's last three games produced 7, 6 and 4 goals.",
+      "id": "s10",
+      "result": {
+        "status": "won",
+        "final_score": "4-1",
+        "note": "Five goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Turkish Cup",
+      "home_team": "Besiktas",
+      "away_team": "Eskisehirspor",
+      "kickoff_local": "17:30",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.14",
+      "confidence": 80,
+      "analysis": "Besiktas have scored at least three in four of their last five, and Eskisehirspor arrive in good scoring form.",
       "id": "s11",
       "result": {
-        "status": "lost",
-        "final_score": "0-0",
-        "note": "Montrose held the leaders to a goalless draw."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Boston Celtics",
-      "away_team": "Portland Trail Blazers",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "Boston Celtics",
-      "odds": "1.24",
-      "confidence": 77,
-      "analysis": "Boston are 21-8 with a six-game home winning run; Portland are without Damian Lillard and Shaedon Sharpe.",
-      "id": "n1",
-      "result": {
         "status": "won",
-        "final_score": "107-104",
-        "note": "Celtics won in overtime."
+        "final_score": "5-0",
+        "note": "Five goals"
       }
     },
     {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Brooklyn Nets",
-      "away_team": "San Antonio Spurs",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "San Antonio Spurs",
-      "odds": "1.17",
-      "confidence": 82,
-      "analysis": "The Spurs are 25-6 and 13-2 on the road; Brooklyn are only 4-10 at home, though San Antonio miss De'Aaron Fox.",
-      "id": "n2",
-      "result": {
-        "status": "won",
-        "final_score": "90-94",
-        "note": "Spurs won by four."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Miami Heat",
-      "away_team": "Chicago Bulls",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "Miami Heat",
-      "odds": "1.30",
-      "confidence": 72,
-      "analysis": "Miami are 20-9, on a three-game winning run and have beaten Chicago twice this month.",
-      "id": "n3",
-      "result": {
-        "status": "lost",
-        "final_score": "110-143",
-        "note": "Bulls won comfortably."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "New York Knicks",
-      "away_team": "Utah Jazz",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "New York Knicks",
-      "odds": "1.32",
-      "confidence": 68,
-      "analysis": "Utah have lost five in a row and are 4-11 on the road; New York are favourites even with Jalen Brunson questionable.",
-      "id": "n4",
-      "result": {
-        "status": "lost",
-        "final_score": "114-127",
-        "note": "Jazz won in New York."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Philadelphia 76ers",
-      "away_team": "Houston Rockets",
-      "kickoff_local": "00:30",
-      "market": "Moneyline",
-      "pick": "Houston Rockets",
-      "odds": "1.50",
+      "sport": "soccer",
+      "league": "Albanian Superliga",
+      "home_team": "Teuta",
+      "away_team": "Egnatia",
+      "kickoff_local": "17:30",
+      "market": "Total",
+      "pick": "Under (2.5)",
+      "odds": "1.62",
       "confidence": 61,
-      "analysis": "Houston are 21-8 and outscoring opponents by more than eight points a game; Philadelphia are 19-10 but with a negative points difference.",
-      "id": "n5",
-      "result": {
-        "status": "won",
-        "final_score": "97-124",
-        "note": "Rockets won by 27."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "Minnesota Timberwolves",
-      "kickoff_local": "01:00",
-      "market": "Moneyline",
-      "pick": "Minnesota Timberwolves",
-      "odds": "1.22",
-      "confidence": 75,
-      "analysis": "Milwaukee are 5-26 and on an eight-game losing run; Minnesota are 20-10 but are without Anthony Edwards.",
-      "id": "n6",
-      "result": {
-        "status": "won",
-        "final_score": "96-104",
-        "note": "Timberwolves won by eight."
-      }
-    },
-    {
-      "sport": "nba",
-      "league": "NBA",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Denver Nuggets",
-      "kickoff_local": "03:00",
-      "market": "Moneyline",
-      "pick": "Los Angeles Lakers",
-      "odds": "1.55",
-      "confidence": 63,
-      "analysis": "The Lakers are 23-6 and on a five-game winning run with Luka Doncic back; Denver are 15-12.",
-      "id": "n7",
+      "analysis": "Teuta's matches average under two goals, and both teams have scored in only 29% of them.",
+      "id": "s12",
       "result": {
         "status": "lost",
-        "final_score": "110-132",
-        "note": "Nuggets won by 22."
+        "final_score": "3-0",
+        "note": "Three goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Egyptian Premier League",
+      "home_team": "Ceramica Cleopatra",
+      "away_team": "Al Ahly",
+      "kickoff_local": "18:00",
+      "market": "Total",
+      "pick": "Under (3.5)",
+      "odds": "1.25",
+      "confidence": 74,
+      "analysis": "Second-placed Al Ahly visit fourth-placed Ceramica in a tight top-of-the-table match; four or more goals looks unlikely.",
+      "id": "s13",
+      "result": {
+        "status": "lost",
+        "final_score": "2-2",
+        "note": "Four goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Botola Pro",
+      "home_team": "Raja Casablanca",
+      "away_team": "Wydad Casablanca",
+      "kickoff_local": "18:00",
+      "market": "Total",
+      "pick": "Under (2.5)",
+      "odds": "1.50",
+      "confidence": 67,
+      "analysis": "The Casablanca derby is usually tight: the last two meetings produced one goal between them.",
+      "id": "s14",
+      "result": {
+        "status": "lost",
+        "final_score": "3-2",
+        "note": "Five goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Egyptian Premier League",
+      "home_team": "Petrojet",
+      "away_team": "Modern Sport",
+      "kickoff_local": "18:00",
+      "market": "Total",
+      "pick": "Under (2.5)",
+      "odds": "1.53",
+      "confidence": 65,
+      "analysis": "Petrojet are without a league win in six, and four of Modern Sport's last five games had one goal or none.",
+      "id": "s15",
+      "result": {
+        "status": "won",
+        "final_score": "0-1",
+        "note": "Only one goal"
       }
     }
   ],
   "summary": {
-    "won": 11,
-    "lost": 7,
+    "won": 9,
+    "lost": 6,
     "void": 0,
     "pending": 0,
-    "total": 18,
-    "win_rate": 61
+    "total": 15,
+    "win_rate": 60
   },
   "vip": {
     "legs": [
       {
         "sport": "soccer",
-        "league": "Indonesia Super League",
-        "home_team": "Persib Bandung",
-        "away_team": "Bhayangkara",
-        "kickoff_local": "12:00",
+        "league": "Turkish Cup",
+        "home_team": "Gaziantep FK",
+        "away_team": "Balikesirspor",
+        "kickoff_local": "10:00",
         "market": "Total",
         "pick": "Over (2.5)",
-        "odds": "1.55",
-        "confidence": 63,
-        "analysis": "Persib are unbeaten at home in 27 matches and won 6-3 at Arema recently; Bhayangkara have not won away in their last 10.",
+        "odds": "1.25",
+        "confidence": 74,
+        "analysis": "Gaziantep beat lower-division sides 4-0 and 6-0 in earlier rounds, and Balikesirspor have been scoring regularly too.",
         "id": "v1",
         "result": {
-          "status": "lost",
-          "final_score": "0-0",
-          "note": "Persib were held to a goalless draw."
-        }
-      },
-      {
-        "sport": "soccer",
-        "league": "Malaysia Super League",
-        "home_team": "Johor Darul Ta'zim",
-        "away_team": "Selangor",
-        "kickoff_local": "12:15",
-        "market": "Total",
-        "pick": "Over (2.5)",
-        "odds": "1.33",
-        "confidence": 72,
-        "analysis": "Johor have won all nine of their league matches and Selangor have won seven of their last ten, so there should be goals in this one.",
-        "id": "v2",
-        "result": {
           "status": "won",
-          "final_score": "4-0",
-          "note": "Four goals, all for Johor."
-        }
-      },
-      {
-        "sport": "soccer",
-        "league": "UAE Pro League",
-        "home_team": "Ajman",
-        "away_team": "Al Wasl",
-        "kickoff_local": "15:35",
-        "market": "Total",
-        "pick": "Over (2.5)",
-        "odds": "1.34",
-        "confidence": 71,
-        "analysis": "Al Wasl are clear away favourites and in good form; bookmakers strongly expect at least three goals.",
-        "id": "v3",
-        "result": {
-          "status": "won",
-          "final_score": "2-2",
-          "note": "Four goals after a late Ajman equaliser."
+          "final_score": "5-0",
+          "note": "Five goals"
         }
       },
       {
         "sport": "soccer",
         "league": "Turkish Cup",
-        "home_team": "Galatasaray",
-        "away_team": "Musspor",
-        "kickoff_local": "17:30",
+        "home_team": "Keciorengucu",
+        "away_team": "Kocaelispor",
+        "kickoff_local": "12:00",
         "market": "Total",
-        "pick": "Over (2.5)",
-        "odds": "1.25",
-        "confidence": 76,
-        "analysis": "League leaders Galatasaray face a third-tier side; they recently played out 3-3 and 3-2 scorelines, and Musspor have been scoring freely too.",
+        "pick": "Over (1.5)",
+        "odds": "1.19",
+        "confidence": 78,
+        "analysis": "Kocaelispor are unbeaten in ten, and Keciorengucu have scored in their last five home games.",
+        "id": "v2",
+        "result": {
+          "status": "won",
+          "final_score": "2-4",
+          "note": "Six goals"
+        }
+      },
+      {
+        "sport": "soccer",
+        "league": "Tunisian Ligue 1",
+        "home_team": "Olympique Beja",
+        "away_team": "CS Sfaxien",
+        "kickoff_local": "13:00",
+        "market": "Total",
+        "pick": "Under (2.5)",
+        "odds": "1.46",
+        "confidence": 68,
+        "analysis": "Sfaxien are unbeaten in ten and concede only 0.6 a game, while Beja score just 0.8 on average.",
+        "id": "v3",
+        "result": {
+          "status": "lost",
+          "final_score": "2-3",
+          "note": "Five goals"
+        }
+      },
+      {
+        "sport": "soccer",
+        "league": "UAE Pro League",
+        "home_team": "Al Sharjah",
+        "away_team": "Al Ain",
+        "kickoff_local": "15:35",
+        "market": "Total",
+        "pick": "Over (1.5)",
+        "odds": "1.17",
+        "confidence": 79,
+        "analysis": "Al Ain are away favourites against an in-form Al Sharjah, and bookmakers make two or more goals very likely.",
         "id": "v4",
         "result": {
           "status": "won",
-          "final_score": "7-0",
-          "note": "Galatasaray scored seven."
+          "final_score": "1-2",
+          "note": "Three goals"
         }
       },
       {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Boston Celtics",
-        "away_team": "Portland Trail Blazers",
-        "kickoff_local": "00:30",
-        "market": "Moneyline",
-        "pick": "Boston Celtics",
-        "odds": "1.24",
-        "confidence": 77,
-        "analysis": "Boston are 21-8 with a six-game home winning run; Portland are without Damian Lillard and Shaedon Sharpe.",
+        "sport": "soccer",
+        "league": "Egyptian Premier League",
+        "home_team": "Ceramica Cleopatra",
+        "away_team": "Al Ahly",
+        "kickoff_local": "18:00",
+        "market": "Total",
+        "pick": "Under (3.5)",
+        "odds": "1.25",
+        "confidence": 74,
+        "analysis": "Second-placed Al Ahly visit fourth-placed Ceramica in a tight top-of-the-table match; four or more goals looks unlikely.",
         "id": "v5",
         "result": {
-          "status": "won",
-          "final_score": "107-104",
-          "note": "Celtics won in overtime."
+          "status": "lost",
+          "final_score": "2-2",
+          "note": "Four goals"
         }
       },
       {
-        "sport": "nba",
-        "league": "NBA",
-        "home_team": "Brooklyn Nets",
-        "away_team": "San Antonio Spurs",
-        "kickoff_local": "00:30",
-        "market": "Moneyline",
-        "pick": "San Antonio Spurs",
-        "odds": "1.17",
-        "confidence": 82,
-        "analysis": "The Spurs are 25-6 and 13-2 on the road; Brooklyn are only 4-10 at home, though San Antonio miss De'Aaron Fox.",
+        "sport": "soccer",
+        "league": "Botola Pro",
+        "home_team": "Raja Casablanca",
+        "away_team": "Wydad Casablanca",
+        "kickoff_local": "18:00",
+        "market": "Total",
+        "pick": "Under (2.5)",
+        "odds": "1.50",
+        "confidence": 67,
+        "analysis": "The Casablanca derby is usually tight: the last two meetings produced one goal between them.",
         "id": "v6",
         "result": {
-          "status": "won",
-          "final_score": "90-94",
-          "note": "Spurs won by four."
+          "status": "lost",
+          "final_score": "3-2",
+          "note": "Five goals"
         }
       }
     ],
-    "total_odds": 5.01,
+    "total_odds": 4.76,
     "status": "lost"
   }
 }
