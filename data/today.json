@@ -210,6 +210,34 @@
       "confidence": 54,
       "analysis": "Luka Doncic and Joel Embiid are both ruled out, which takes a lot of scoring out of this game.",
       "id": "n3"
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "kickoff_local": "01:00",
+      "market": "Moneyline",
+      "pick": "Minnesota Timberwolves",
+      "odds": "1.63",
+      "confidence": 62,
+      "analysis": "Oklahoma City are 8-9 on the road and missing Chet Holmgren, Jalen Williams and Cason Wallace; Minnesota are 21-10 even without Anthony Edwards.",
+      "date": "2026-12-26",
+      "id": "n4"
+    },
+    {
+      "sport": "nba",
+      "league": "NBA",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "kickoff_local": "03:30",
+      "market": "Spread",
+      "pick": "Denver Nuggets -4.5",
+      "odds": "1.87",
+      "confidence": 54,
+      "analysis": "Denver just beat the Lakers by 22, while Golden State are without Jimmy Butler and Moses Moody and Stephen Curry is questionable.",
+      "date": "2026-12-26",
+      "id": "n5"
     }
   ],
   "vip": {
