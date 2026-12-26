@@ -323,9 +323,9 @@
       "date": "2026-12-26",
       "id": "n5",
       "result": {
-        "status": "pending",
-        "final_score": "",
-        "note": "Result not confirmed yet"
+        "status": "won",
+        "final_score": "108-116",
+        "note": "Nuggets won by eight"
       }
     },
     {
@@ -415,19 +415,19 @@
       "analysis": "Murray had five assists against the Clippers on Monday and seven against the Lakers on Wednesday, so this is a close call at a good price.",
       "id": "n10",
       "result": {
-        "status": "pending",
-        "final_score": "",
-        "note": "Box score not confirmed yet"
+        "status": "lost",
+        "final_score": "108-116",
+        "note": "Murray had 7 assists"
       }
     }
   ],
   "summary": {
-    "won": 15,
-    "lost": 6,
+    "won": 16,
+    "lost": 7,
     "void": 0,
-    "pending": 2,
+    "pending": 0,
     "total": 23,
-    "win_rate": 71
+    "win_rate": 70
   },
   "vip": {
     "legs": [
