@@ -323,9 +323,9 @@
       "analysis": "Memphis are 21-11 and favoured by 8.5 points. The Clippers are 6-23, have lost four of their last five and are without Darius Garland.",
       "id": "n4",
       "result": {
-        "status": "pending",
-        "final_score": "",
-        "note": "Late game, result to follow"
+        "status": "won",
+        "final_score": "100-122",
+        "note": "Memphis won"
       }
     },
     {
@@ -385,12 +385,12 @@
     }
   ],
   "summary": {
-    "won": 14,
+    "won": 15,
     "lost": 6,
     "void": 0,
-    "pending": 1,
+    "pending": 0,
     "total": 21,
-    "win_rate": 70
+    "win_rate": 71
   },
   "vip": {
     "legs": [
@@ -480,9 +480,9 @@
         "analysis": "Memphis are 21-11 and favoured by 8.5 points. The Clippers are 6-23, have lost four of their last five and are without Darius Garland.",
         "id": "v5",
         "result": {
-          "status": "pending",
-          "final_score": "",
-          "note": "Late game, result to follow"
+          "status": "won",
+          "final_score": "100-122",
+          "note": "Memphis won"
         }
       }
     ],
