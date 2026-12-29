@@ -307,9 +307,9 @@
       "analysis": "Denver have won four in a row. Minnesota are missing six players, including Anthony Edwards, and have lost five of their last six.",
       "id": "n4",
       "result": {
-        "status": "pending",
-        "final_score": "",
-        "note": "Late game, still being played"
+        "status": "lost",
+        "final_score": "101-113",
+        "note": "Minnesota won in Denver"
       }
     },
     {
@@ -353,11 +353,11 @@
   ],
   "summary": {
     "won": 16,
-    "lost": 2,
+    "lost": 3,
     "void": 0,
-    "pending": 1,
+    "pending": 0,
     "total": 19,
-    "win_rate": 89
+    "win_rate": 84
   },
   "vip": {
     "legs": [
