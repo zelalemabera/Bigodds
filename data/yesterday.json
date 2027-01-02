@@ -1,526 +1,535 @@
 {
-  "date": "2026-12-31",
-  "graded_at": "2027-01-01T06:01:10.050Z",
+  "date": "2027-01-01",
+  "graded_at": "2027-01-02T05:58:27.618Z",
   "picks": [
     {
       "sport": "soccer",
       "league": "A-League",
-      "home_team": "Central Coast Mariners",
-      "away_team": "Melbourne City",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Macarthur FC",
       "kickoff_local": "08:00",
-      "market": "Double chance",
-      "pick": "X2 (away or draw)",
-      "odds": "1.25",
-      "confidence": 76,
-      "analysis": "The Mariners have not won in eight home league games. Melbourne City have kept three clean sheets in a row.",
+      "market": "Total",
+      "pick": "Over (2.5)",
+      "odds": "1.44",
+      "confidence": 67,
+      "analysis": "Wanderers' five home league games have produced 27 goals, and Macarthur have scored in each of their last five matches.",
       "id": "s1",
       "result": {
         "status": "won",
-        "final_score": "2-5",
-        "note": "Melbourne City won 5-2 away"
+        "final_score": "3-1",
+        "note": "Four goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Taça de Portugal",
-      "home_team": "Felgueiras",
-      "away_team": "Estrela da Amadora",
-      "kickoff_local": "11:00",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.33",
-      "confidence": 71,
-      "analysis": "Felgueiras have scored in 11 home games in a row but concede often. Estrela lost 4-0 in their last match.",
+      "league": "Liga Leumit",
+      "home_team": "Bnei Yehuda",
+      "away_team": "Hapoel Acre",
+      "kickoff_local": "13:00",
+      "market": "Match result",
+      "pick": "W1 (home win)",
+      "odds": "1.20",
+      "confidence": 80,
+      "analysis": "First plays last. Bnei Yehuda have 40 points from 17 games and Acre have only 5.",
       "id": "s2",
       "result": {
         "status": "won",
-        "final_score": "2-0",
-        "note": "Two goals, over 1.5 landed"
+        "final_score": "3-2",
+        "note": "Late winner for Bnei Yehuda"
       }
     },
     {
       "sport": "soccer",
       "league": "Iraq Stars League",
-      "home_team": "Duhok",
-      "away_team": "Al Kahrabaa",
-      "kickoff_local": "11:15",
-      "market": "Total",
-      "pick": "Under (3.5)",
-      "odds": "1.20",
-      "confidence": 80,
-      "analysis": "Al Kahrabaa's last ten games average under one goal for and one against, and Duhok have rarely scored more than once lately.",
-      "id": "s3",
-      "result": {
-        "status": "won",
-        "final_score": "1-1",
-        "note": "Only two goals"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Cymru Premier",
-      "home_team": "Airbus UK Broughton",
-      "away_team": "Connah's Quay Nomads",
-      "kickoff_local": "12:30",
-      "market": "Double chance",
-      "pick": "X2 (away or draw)",
-      "odds": "1.14",
-      "confidence": 83,
-      "analysis": "Connah's Quay are third and have won four of their last five. They lead the head-to-head by 16 wins to 8.",
-      "id": "s4",
-      "result": {
-        "status": "won",
-        "final_score": "0-3",
-        "note": "Connah's Quay won 3-0 away"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Cymru Premier",
-      "home_team": "Cardiff Met",
-      "away_team": "Barry Town United",
-      "kickoff_local": "12:30",
-      "market": "Both teams to score",
-      "pick": "Yes",
-      "odds": "1.58",
-      "confidence": 61,
-      "analysis": "Fifth plays sixth. Cardiff Met average 2.6 goals in their last ten, and Barry have both scored and conceded about 1.6 a game.",
-      "id": "s5",
-      "result": {
-        "status": "lost",
-        "final_score": "4-0",
-        "note": "Barry Town did not score"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Egypt Cup",
-      "home_team": "Pyramids FC",
-      "away_team": "National Bank of Egypt",
-      "kickoff_local": "13:00",
-      "market": "Match result",
-      "pick": "W1 (home win)",
-      "odds": "1.36",
-      "confidence": 70,
-      "analysis": "Pyramids just beat Zamalek and have won seven of the last ten meetings. National Bank lost their latest match 1-0.",
-      "id": "s6",
-      "result": {
-        "status": "lost",
-        "final_score": "0-0 (1-0 after extra time)",
-        "note": "Level after 90 minutes, Pyramids won in extra time"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Egypt Cup",
-      "home_team": "Zamalek",
-      "away_team": "ENPPI",
-      "kickoff_local": "13:00",
+      "home_team": "Ghaz Al Shamal",
+      "away_team": "Diyala",
+      "kickoff_local": "13:30",
       "market": "Total",
       "pick": "Under (2.5)",
-      "odds": "1.53",
-      "confidence": 63,
-      "analysis": "The last two meetings finished 0-0 and 1-0. Four of Zamalek's last five games had two goals or fewer.",
-      "id": "s7",
+      "odds": "1.48",
+      "confidence": 65,
+      "analysis": "A low-scoring game is expected, and the bookmakers also make under 2.5 goals a clear favourite.",
+      "id": "s3",
       "result": {
-        "status": "won",
-        "final_score": "0-1",
-        "note": "Only one goal"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Tanzania Premier League",
-      "home_team": "Polisi Tanzania",
-      "away_team": "Simba SC",
-      "kickoff_local": "13:00",
-      "market": "Match result",
-      "pick": "W2 (away win)",
-      "odds": "1.10",
-      "confidence": 85,
-      "analysis": "Simba are second with 10 wins from 12 league games, and have won the last five meetings with Polisi.",
-      "id": "s8",
-      "result": {
-        "status": "won",
-        "final_score": "0-2",
-        "note": "Simba won 2-0 away"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Saudi Pro League",
-      "home_team": "Al Ettifaq",
-      "away_team": "Al Fayha",
-      "kickoff_local": "13:10",
-      "market": "Double chance",
-      "pick": "1X (home or draw)",
-      "odds": "1.28",
-      "confidence": 74,
-      "analysis": "Al Fayha are winless in eight away league games and sit 12th. Al Ettifaq are ninth and favourites at home.",
-      "id": "s9",
-      "result": {
-        "status": "won",
-        "final_score": "2-1",
-        "note": "Al Ettifaq won"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Cymru Premier",
-      "home_team": "Ammanford",
-      "away_team": "Trefelin BGC",
-      "kickoff_local": "14:30",
-      "market": "Total",
-      "pick": "Over (1.5)",
-      "odds": "1.20",
-      "confidence": 78,
-      "analysis": "Two of the weakest defences in the league: Ammanford concede 2.7 goals a game and Trefelin 2.3.",
-      "id": "s10",
-      "result": {
-        "status": "won",
+        "status": "lost",
         "final_score": "1-3",
         "note": "Four goals"
       }
     },
     {
       "sport": "soccer",
-      "league": "Saudi Pro League",
-      "home_team": "Al Kholood",
-      "away_team": "Al Hazem",
-      "kickoff_local": "15:10",
+      "league": "Cymru Premier",
+      "home_team": "Penybont",
+      "away_team": "Cambrian United",
+      "kickoff_local": "14:30",
+      "market": "At least one team will score",
+      "pick": "Over (1.5) - Yes",
+      "odds": "1.37",
+      "confidence": 75,
+      "analysis": "Second-placed Penybont average 3.4 goals over their last ten games. Cambrian average 1.9, so either side could reach two.",
+      "id": "s4",
+      "result": {
+        "status": "won",
+        "final_score": "4-0",
+        "note": "Penybont scored four"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Egypt Cup",
+      "home_team": "Al Ahly",
+      "away_team": "Petrojet",
+      "kickoff_local": "15:00",
+      "market": "Match result",
+      "pick": "W1 (home win)",
+      "odds": "1.33",
+      "confidence": 73,
+      "analysis": "Al Ahly have won eight of their last ten and are unbeaten in the last 19 meetings. Petrojet have lost five of their last six. Settled on 90 minutes.",
+      "id": "s5",
+      "result": {
+        "status": "lost",
+        "final_score": "0-0 (2-0 after extra time)",
+        "note": "0-0 after 90 minutes; Al Ahly only won in extra time"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Championship",
+      "home_team": "Middlesbrough",
+      "away_team": "Preston North End",
+      "kickoff_local": "15:00",
+      "market": "Match result",
+      "pick": "W1 (home win)",
+      "odds": "1.29",
+      "confidence": 75,
+      "analysis": "Leaders Middlesbrough have won four of their last five and beat Preston 3-1 away recently.",
+      "id": "s6",
+      "result": {
+        "status": "won",
+        "final_score": "7-1",
+        "note": "Big home win"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Championship",
+      "home_team": "Norwich City",
+      "away_team": "Lincoln City",
+      "kickoff_local": "15:00",
+      "market": "Double chance",
+      "pick": "1X (home or draw)",
+      "odds": "1.17",
+      "confidence": 83,
+      "analysis": "Norwich are unbeaten in 13 games. Lincoln are 20th with one win in their last five.",
+      "id": "s7",
+      "result": {
+        "status": "won",
+        "final_score": "3-0",
+        "note": "Norwich won"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "Championship",
+      "home_team": "Swansea City",
+      "away_team": "Charlton Athletic",
+      "kickoff_local": "15:00",
+      "market": "Total",
+      "pick": "Over (1.5)",
+      "odds": "1.20",
+      "confidence": 79,
+      "analysis": "Swansea are strong favourites at home and Charlton have lost six of their last seven away league games.",
+      "id": "s8",
+      "result": {
+        "status": "won",
+        "final_score": "3-1",
+        "note": "Four goals"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Sheffield Wednesday",
+      "away_team": "Huddersfield Town",
+      "kickoff_local": "15:00",
+      "market": "Double chance",
+      "pick": "X2 (away or draw)",
+      "odds": "1.32",
+      "confidence": 73,
+      "analysis": "Huddersfield are unbeaten in six and have lost only one of ten away games. Wednesday's last win was their first in seven.",
+      "id": "s9",
+      "result": {
+        "status": "won",
+        "final_score": "1-1",
+        "note": "Draw"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League One",
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Leicester City",
+      "kickoff_local": "15:00",
       "market": "Both teams to score",
       "pick": "Yes",
-      "odds": "1.62",
-      "confidence": 61,
-      "analysis": "Both teams scored in each of Al Kholood's last four league games. Al Hazem's recent matches include 6-2, 2-4 and 2-2.",
+      "odds": "1.50",
+      "confidence": 66,
+      "analysis": "Wycombe have failed to score only once all season. Leicester have scored 15 and conceded 14 in 11 away games.",
+      "id": "s10",
+      "result": {
+        "status": "lost",
+        "final_score": "0-2",
+        "note": "Wycombe did not score"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League Two",
+      "home_team": "Accrington Stanley",
+      "away_team": "Shrewsbury Town",
+      "kickoff_local": "15:00",
+      "market": "Double chance",
+      "pick": "1X (home or draw)",
+      "odds": "1.26",
+      "confidence": 77,
+      "analysis": "Accrington have lost only one of 11 home games. Shrewsbury have conceded 23 goals in 11 away games.",
       "id": "s11",
       "result": {
         "status": "won",
-        "final_score": "1-3",
-        "note": "Both teams scored"
+        "final_score": "1-0",
+        "note": "Accrington won"
+      }
+    },
+    {
+      "sport": "soccer",
+      "league": "League Two",
+      "home_team": "York City",
+      "away_team": "Salford City",
+      "kickoff_local": "15:00",
+      "market": "Double chance",
+      "pick": "1X (home or draw)",
+      "odds": "1.36",
+      "confidence": 72,
+      "analysis": "York are unbeaten in 11 home games, scoring 26 and conceding nine. Salford have drawn their last three.",
+      "id": "s12",
+      "result": {
+        "status": "lost",
+        "final_score": "1-2",
+        "note": "Salford came from behind"
       }
     },
     {
       "sport": "soccer",
       "league": "Saudi Pro League",
-      "home_team": "Al Ittihad",
-      "away_team": "Al Taawoun",
-      "kickoff_local": "17:00",
-      "market": "Match result",
-      "pick": "W1 (home win)",
+      "home_team": "Al Nassr",
+      "away_team": "Al Hilal",
+      "kickoff_local": "16:30",
+      "market": "Both teams to score",
+      "pick": "Yes",
       "odds": "1.50",
-      "confidence": 65,
-      "analysis": "Al Ittihad are fifth and unbeaten in eight home league games. Al Taawoun are 16th and have not won any of the last six meetings.",
-      "id": "s12",
-      "result": {
-        "status": "lost",
-        "final_score": "2-2",
-        "note": "Al Ittihad were held to a draw"
-      }
-    },
-    {
-      "sport": "soccer",
-      "league": "Jamaica Premier League",
-      "home_team": "Cavalier",
-      "away_team": "Mount Pleasant",
-      "kickoff_local": "20:00",
-      "market": "Double chance",
-      "pick": "X2 (away or draw)",
-      "odds": "1.20",
-      "confidence": 78,
-      "analysis": "Mount Pleasant have won nine of 13 and are on a six-game winning run. Cavalier are ninth.",
+      "confidence": 66,
+      "analysis": "The top two meet. Al Hilal have 45 league goals, Al Nassr have won all eight home league games, and their last meeting ended 1-1.",
       "id": "s13",
       "result": {
-        "status": "won",
-        "final_score": "0-0",
-        "note": "A draw was enough"
+        "status": "lost",
+        "final_score": "0-1",
+        "note": "Al Nassr did not score"
       }
     },
     {
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Charlotte Hornets",
+      "home_team": "Washington Wizards",
       "away_team": "San Antonio Spurs",
-      "kickoff_local": "18:00",
+      "kickoff_local": "22:00",
       "market": "Moneyline",
       "pick": "San Antonio Spurs",
-      "odds": "1.25",
-      "confidence": 74,
-      "analysis": "The Spurs are 29-6 with six wins in a row. Charlotte are in form but miss Coby White and Kon Knueppel.",
+      "odds": "1.11",
+      "confidence": 86,
+      "analysis": "The Spurs have the league's best record at 30-6 and have won seven in a row. Washington are 12-22 with several players out.",
       "id": "n1",
       "result": {
         "status": "won",
-        "final_score": "93-115",
-        "note": "Spurs won by 22"
+        "final_score": "101-120",
+        "note": "Spurs won"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Milwaukee Bucks",
-      "kickoff_local": "20:00",
+      "home_team": "Toronto Raptors",
+      "away_team": "LA Clippers",
+      "kickoff_local": "00:30",
       "market": "Moneyline",
-      "pick": "Atlanta Hawks",
-      "odds": "1.23",
-      "confidence": 78,
-      "analysis": "Milwaukee are 5-29 and 2-14 against top-ten defences. Atlanta are 19-13 with a top-ten defence, even without Jalen Johnson.",
+      "pick": "Toronto Raptors",
+      "odds": "1.31",
+      "confidence": 73,
+      "analysis": "The Clippers were 6-26 before losing in Cleveland last night. Toronto are still clear favourites without Scottie Barnes and Kawhi Leonard.",
       "id": "n2",
       "result": {
         "status": "won",
-        "final_score": "128-111",
-        "note": "Hawks won by 17"
+        "final_score": "130-95",
+        "note": "Raptors won"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "LA Clippers",
-      "kickoff_local": "20:00",
+      "home_team": "Detroit Pistons",
+      "away_team": "Orlando Magic",
+      "kickoff_local": "00:30",
       "market": "Moneyline",
-      "pick": "Cleveland Cavaliers",
-      "odds": "1.19",
-      "confidence": 80,
-      "analysis": "The Clippers are 6-26 and big underdogs. Donovan Mitchell averages 25 points for Cleveland.",
+      "pick": "Detroit Pistons",
+      "odds": "1.38",
+      "confidence": 70,
+      "analysis": "Orlando are missing Paolo Banchero and Franz Wagner. Detroit are 20-13 and also without Cade Cunningham, but are at home.",
       "id": "n3",
       "result": {
         "status": "won",
-        "final_score": "135-123",
-        "note": "Cavaliers won by 12"
+        "final_score": "119-104",
+        "note": "Pistons won"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Sacramento Kings",
-      "away_team": "Brooklyn Nets",
-      "kickoff_local": "23:00",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "kickoff_local": "01:00",
       "market": "Moneyline",
-      "pick": "Brooklyn Nets",
-      "odds": "1.58",
-      "confidence": 62,
-      "analysis": "The Kings are 4-27, have lost five in a row and are without Keegan Murray. Brooklyn are 8-2 against the league's weakest teams.",
+      "pick": "Philadelphia 76ers",
+      "odds": "1.19",
+      "confidence": 80,
+      "analysis": "Milwaukee lost by 17 in Atlanta last night, have only five wins, and are missing several rotation players.",
       "id": "n4",
       "result": {
         "status": "won",
-        "final_score": "105-129",
-        "note": "Nets won by 24"
+        "final_score": "101-113",
+        "note": "76ers won"
       }
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "Los Angeles Lakers",
-      "kickoff_local": "01:00",
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "kickoff_local": "01:30",
       "market": "Moneyline",
-      "pick": "Los Angeles Lakers",
-      "odds": "1.22",
-      "confidence": 79,
-      "analysis": "New Orleans lost 115-97 in Detroit last night and play again without rest. They have lost six in a row. The Lakers are 24-8.",
+      "pick": "Houston Rockets",
+      "odds": "1.08",
+      "confidence": 86,
+      "analysis": "Houston are 14-3 at home. Dallas are without Kyrie Irving and P.J. Washington, and Cooper Flagg is doubtful.",
       "id": "n5",
       "result": {
-        "status": "won",
-        "final_score": "111-116",
-        "note": "Lakers won by 5"
+        "status": "lost",
+        "final_score": "104-114",
+        "note": "Mavericks won"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Charlotte Hornets",
-      "away_team": "San Antonio Spurs",
-      "kickoff_local": "18:00",
-      "market": "Player points",
-      "pick": "Victor Wembanyama Over 24.5 points",
-      "odds": "1.45",
-      "confidence": 66,
-      "analysis": "Wembanyama averages 27.9 points over his last 20 games and scored 25 on Tuesday.",
+      "home_team": "Utah Jazz",
+      "away_team": "Boston Celtics",
+      "kickoff_local": "02:30",
+      "market": "Moneyline",
+      "pick": "Boston Celtics",
+      "odds": "1.35",
+      "confidence": 73,
+      "analysis": "Boston have won 13 in a row and allow only 104 points a game. Utah have several players out. Jayson Tatum is questionable.",
       "id": "n6",
       "result": {
         "status": "won",
-        "final_score": "93-115",
-        "note": "Wembanyama had 31 points"
+        "final_score": "107-121",
+        "note": "Celtics won"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Charlotte Hornets",
-      "away_team": "San Antonio Spurs",
-      "kickoff_local": "18:00",
-      "market": "Player points",
-      "pick": "Stephon Castle Over 14.5 points",
-      "odds": "1.54",
-      "confidence": 63,
-      "analysis": "Castle averages 18.5 points over his last 20 games, with De'Aaron Fox out again.",
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "kickoff_local": "01:30",
+      "market": "Player assists",
+      "pick": "Alperen Sengun Over 6.5 assists",
+      "odds": "1.80",
+      "confidence": 62,
+      "analysis": "Sengun has averaged 7.5 assists over his last 15 games and passed this line in 73% of them.",
       "id": "n7",
       "result": {
-        "status": "won",
-        "final_score": "93-115",
-        "note": "Castle had 28 points"
+        "status": "lost",
+        "final_score": "104-114",
+        "note": "Sengun had 3 assists"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "LA Clippers",
-      "kickoff_local": "20:00",
-      "market": "Player assists",
-      "pick": "James Harden Over 5.5 assists",
-      "odds": "1.33",
-      "confidence": 73,
-      "analysis": "Harden averages 6.6 assists this season and 7.4 over his last five games.",
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "kickoff_local": "01:30",
+      "market": "Player rebounds",
+      "pick": "Amen Thompson Over 6.5 rebounds",
+      "odds": "1.65",
+      "confidence": 61,
+      "analysis": "Thompson has averaged 7.2 rebounds over his last 15 games and passed this line in 60% of them.",
       "id": "n8",
       "result": {
         "status": "won",
-        "final_score": "135-123",
-        "note": "Harden had 6 assists"
+        "final_score": "104-114",
+        "note": "Thompson had 8 rebounds"
       }
     },
     {
+      "date": "2027-01-02",
       "sport": "nba",
       "league": "NBA",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Denver Nuggets",
-      "kickoff_local": "21:00",
-      "market": "Player points",
-      "pick": "Jamal Murray Over 19.5 points",
-      "odds": "1.22",
-      "confidence": 77,
-      "analysis": "Murray averages 26.3 points this season and 25.2 over his last 20 games. He is not on the injury report.",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "kickoff_local": "01:00",
+      "market": "Player assists",
+      "pick": "Tyrese Maxey Over 4.5 assists",
+      "odds": "1.71",
+      "confidence": 61,
+      "analysis": "Maxey averages 5.3 assists this season and has had 8, 9 and 8 in his last three games.",
       "id": "n9",
       "result": {
         "status": "won",
-        "final_score": "114-123",
-        "note": "Murray had at least 32 points"
+        "final_score": "101-113",
+        "note": "Maxey had 5 assists"
       }
     }
   ],
   "summary": {
-    "won": 19,
-    "lost": 3,
+    "won": 15,
+    "lost": 7,
     "void": 0,
     "pending": 0,
     "total": 22,
-    "win_rate": 86
+    "win_rate": 68
   },
   "vip": {
     "legs": [
       {
         "sport": "soccer",
-        "league": "Taça de Portugal",
-        "home_team": "Felgueiras",
-        "away_team": "Estrela da Amadora",
-        "kickoff_local": "11:00",
-        "market": "Total",
-        "pick": "Over (1.5)",
-        "odds": "1.33",
-        "confidence": 71,
-        "analysis": "Felgueiras have scored in 11 home games in a row but concede often. Estrela lost 4-0 in their last match.",
+        "league": "Championship",
+        "home_team": "Middlesbrough",
+        "away_team": "Preston North End",
+        "kickoff_local": "15:00",
+        "market": "Match result",
+        "pick": "W1 (home win)",
+        "odds": "1.29",
+        "confidence": 75,
+        "analysis": "Leaders Middlesbrough have won four of their last five and beat Preston 3-1 away recently.",
         "id": "v1",
         "result": {
           "status": "won",
-          "final_score": "2-0",
-          "note": "Two goals, over 1.5 landed"
+          "final_score": "7-1",
+          "note": "Big home win"
         }
       },
       {
         "sport": "soccer",
         "league": "Egypt Cup",
-        "home_team": "Pyramids FC",
-        "away_team": "National Bank of Egypt",
-        "kickoff_local": "13:00",
+        "home_team": "Al Ahly",
+        "away_team": "Petrojet",
+        "kickoff_local": "15:00",
         "market": "Match result",
         "pick": "W1 (home win)",
-        "odds": "1.36",
-        "confidence": 70,
-        "analysis": "Pyramids just beat Zamalek and have won seven of the last ten meetings. National Bank lost their latest match 1-0.",
+        "odds": "1.33",
+        "confidence": 73,
+        "analysis": "Al Ahly have won eight of their last ten and are unbeaten in the last 19 meetings. Petrojet have lost five of their last six. Settled on 90 minutes.",
         "id": "v2",
         "result": {
           "status": "lost",
-          "final_score": "0-0 (1-0 after extra time)",
-          "note": "Level after 90 minutes, Pyramids won in extra time"
+          "final_score": "0-0 (2-0 after extra time)",
+          "note": "0-0 after 90 minutes; Al Ahly only won in extra time"
         }
       },
       {
         "sport": "soccer",
-        "league": "Saudi Pro League",
-        "home_team": "Al Ittihad",
-        "away_team": "Al Taawoun",
-        "kickoff_local": "17:00",
-        "market": "Match result",
-        "pick": "W1 (home win)",
-        "odds": "1.50",
-        "confidence": 65,
-        "analysis": "Al Ittihad are fifth and unbeaten in eight home league games. Al Taawoun are 16th and have not won any of the last six meetings.",
+        "league": "Cymru Premier",
+        "home_team": "Penybont",
+        "away_team": "Cambrian United",
+        "kickoff_local": "14:30",
+        "market": "At least one team will score",
+        "pick": "Over (1.5) - Yes",
+        "odds": "1.37",
+        "confidence": 75,
+        "analysis": "Second-placed Penybont average 3.4 goals over their last ten games. Cambrian average 1.9, so either side could reach two.",
         "id": "v3",
         "result": {
-          "status": "lost",
-          "final_score": "2-2",
-          "note": "Al Ittihad were held to a draw"
+          "status": "won",
+          "final_score": "4-0",
+          "note": "Penybont scored four"
         }
       },
       {
+        "date": "2027-01-02",
         "sport": "nba",
         "league": "NBA",
-        "home_team": "Atlanta Hawks",
-        "away_team": "Milwaukee Bucks",
-        "kickoff_local": "20:00",
+        "home_team": "Utah Jazz",
+        "away_team": "Boston Celtics",
+        "kickoff_local": "02:30",
         "market": "Moneyline",
-        "pick": "Atlanta Hawks",
-        "odds": "1.23",
-        "confidence": 78,
-        "analysis": "Milwaukee are 5-29 and 2-14 against top-ten defences. Atlanta are 19-13 with a top-ten defence, even without Jalen Johnson.",
+        "pick": "Boston Celtics",
+        "odds": "1.35",
+        "confidence": 73,
+        "analysis": "Boston have won 13 in a row and allow only 104 points a game. Utah have several players out. Jayson Tatum is questionable.",
         "id": "v4",
         "result": {
           "status": "won",
-          "final_score": "128-111",
-          "note": "Hawks won by 17"
+          "final_score": "107-121",
+          "note": "Celtics won"
         }
       },
       {
+        "date": "2027-01-02",
         "sport": "nba",
         "league": "NBA",
-        "home_team": "Cleveland Cavaliers",
+        "home_team": "Toronto Raptors",
         "away_team": "LA Clippers",
-        "kickoff_local": "20:00",
+        "kickoff_local": "00:30",
         "market": "Moneyline",
-        "pick": "Cleveland Cavaliers",
-        "odds": "1.19",
-        "confidence": 80,
-        "analysis": "The Clippers are 6-26 and big underdogs. Donovan Mitchell averages 25 points for Cleveland.",
+        "pick": "Toronto Raptors",
+        "odds": "1.31",
+        "confidence": 73,
+        "analysis": "The Clippers were 6-26 before losing in Cleveland last night. Toronto are still clear favourites without Scottie Barnes and Kawhi Leonard.",
         "id": "v5",
         "result": {
           "status": "won",
-          "final_score": "135-123",
-          "note": "Cavaliers won by 12"
+          "final_score": "130-95",
+          "note": "Raptors won"
         }
       },
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "sport": "nba",
         "league": "NBA",
-        "home_team": "New Orleans Pelicans",
-        "away_team": "Los Angeles Lakers",
+        "home_team": "Milwaukee Bucks",
+        "away_team": "Philadelphia 76ers",
         "kickoff_local": "01:00",
         "market": "Moneyline",
-        "pick": "Los Angeles Lakers",
-        "odds": "1.22",
-        "confidence": 79,
-        "analysis": "New Orleans lost 115-97 in Detroit last night and play again without rest. They have lost six in a row. The Lakers are 24-8.",
+        "pick": "Philadelphia 76ers",
+        "odds": "1.19",
+        "confidence": 80,
+        "analysis": "Milwaukee lost by 17 in Atlanta last night, have only five wins, and are missing several rotation players.",
         "id": "v6",
         "result": {
           "status": "won",
-          "final_score": "111-116",
-          "note": "Lakers won by 5"
+          "final_score": "101-113",
+          "note": "76ers won"
         }
       }
     ],
-    "total_odds": 4.84,
+    "total_odds": 4.95,
     "status": "lost"
   }
 }
